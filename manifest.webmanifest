@@ -1,0 +1,32 @@
+{
+ "name": "Tafsir Berlapis — Ibnu Asyur",
+ "short_name": "Tafsir Berlapis",
+ "description": "Ringkasan At-Tahrir wa at-Tanwir: Al-Fatihah dan Juz Amma, bisa dibaca offline.",
+ "lang": "id",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#fbfaf6",
+ "theme_color": "#14532d",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

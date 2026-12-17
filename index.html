@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tafsir Berlapis — Ibnu Asyur</title>
+<meta name="description" content="Bacaan tafsir At-Tahrir wa at-Tanwir (Ibnu Asyur) dalam bahasa Indonesia: Al-Fatihah dan Juz Amma. Bisa dibaca offline.">
+<meta name="theme-color" content="#14532d">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Tafsir Berlapis">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<noscript><p style="padding:2rem">Aplikasi ini butuh JavaScript.</p></noscript>
+<header id="bar">
+  <button id="back" class="icon" aria-label="Kembali" hidden>‹</button>
+  <div id="bar-title">Tafsir Berlapis</div>
+  <div id="bar-tools">
+    <button id="btn-find" class="icon" aria-label="Cari">⌕</button>
+    <button id="btn-menu" class="icon" aria-label="Pengaturan">Aa</button>
+  </div>
+</header>
+
+<div id="sheet" hidden>
+  <div class="sheet-card">
+    <div class="row"><span>Ukuran huruf</span>
+      <span class="seg"><button data-fs="-1" aria-label="Kecilkan">A−</button><button data-fs="1" aria-label="Besarkan">A+</button></span></div>
+    <div class="row"><span>Tema</span>
+      <span class="seg"><button data-theme="light">Terang</button><button data-theme="sepia">Sepia</button><button data-theme="dark">Gelap</button></span></div>
+    <div class="row"><span>Catatan ⚠️ terbuka</span>
+      <span class="seg"><button data-notes="0">Tutup</button><button data-notes="1">Buka</button></span></div>
+    <div class="row"><span>Status offline</span><span id="off-status">memeriksa…</span></div>
+    <div class="row"><button id="btn-recache" class="wide">Unduh ulang semua untuk offline</button></div>
+    <div class="row"><a href="#/tentang" id="lnk-about">Tentang aplikasi dan label draf</a></div>
+    <button id="sheet-close" class="wide close">Tutup</button>
+  </div>
+</div>
+
+<main id="view" tabindex="-1"></main>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
