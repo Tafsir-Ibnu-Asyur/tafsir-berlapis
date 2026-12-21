@@ -132,19 +132,21 @@ async function viewHome() {
     ["Juz 'Amma · An-Naba' sampai An-Nas", idx.filter((s) => s.n >= 78)],
     ['Surat sebelum Juz Amma · Ash-Shaff sampai An-Nazi\u2019at tidak termasuk', []],
   ];
-  const before = idx.filter((s) => s.n > 1 && s.n < 78);
+  const before = idx.filter((s) => s.n > 1 && s.n < 78 && s.kind !== 'pilihan');
+  const pilihan = idx.filter((s) => s.kind === 'pilihan');
   const item = (s) => `<a class="item" href="#/s/${s.id}" data-n="${s.n}" data-name="${esc(s.name.toLowerCase())}">
     <span class="num">${s.n}</span>
-    <span class="nm">${esc(s.name)}<small>${s.segs} segmen${s.kind === 'adaptif' ? ' · gaya naratif' : ''}</small></span>
+    <span class="nm">${esc(s.name)}<small>${s.segs} segmen${s.kind === 'adaptif' ? ' · gaya naratif' : s.kind === 'pilihan' ? ' · ayat pilihan' : ''}</small></span>
     <span class="ara" lang="ar">${s.ar.replace(/^سُورَةُ\s*|^سورة\s*/, '')}</span></a>`;
   view.innerHTML = `
     <h1>Tafsir Berlapis</h1>
-    <p class="lead">Ringkasan At-Tahrir wa at-Tanwir karya Ibnu Asyur dalam bahasa Indonesia. Al-Fatihah dan Juz Amma, bisa dibaca tanpa internet.</p>
+    <p class="lead">Ringkasan At-Tahrir wa at-Tanwir karya Ibnu Asyur dalam bahasa Indonesia. Al-Fatihah, Juz Amma, dan ayat-ayat haji &amp; umrah pilihan. Bisa dibaca tanpa internet.</p>
     <div class="banner"><b>Draf.</b> Belum diperiksa Ustadz. Teksnya <b>ringkasan prosa</b>, bukan terjemahan penuh. Tanda ⚠️ menandai hadits, atsar, dan nukilan yang belum diverifikasi. <a href="#/tentang">Selengkapnya</a></div>
     ${last ? `<a class="resume" href="#/s/${last.id}/${last.seg}">Lanjutkan membaca<small>${esc(last.name)}${last.title ? ' · ' + esc(last.title) : ''}</small></a>` : ''}
     <form class="search" id="home-search"><input id="q" type="search" placeholder="Cari surat atau isi tafsir…" autocomplete="off" enterkeyhint="search"></form>
     <div id="lists">
       <div class="group">Pembuka</div><div class="list">${idx.filter((s) => s.n === 1).map(item).join('')}</div>
+      ${pilihan.length ? `<div class="group">Ayat haji &amp; umrah (pilihan)</div><div class="list">${pilihan.map(item).join('')}</div>` : ''}
       <div class="group">Juz 'Amma</div><div class="list">${idx.filter((s) => s.n >= 78).map(item).join('')}</div>
       <div class="group">Surat lain yang sudah tersedia</div><div class="list">${before.map(item).join('')}</div>
     </div>`;
@@ -179,7 +181,9 @@ async function viewSurah(id, seg, q) {
 
   let h = `<div class="surah-head"><div class="big" lang="ar">${s.ar}</div><h1>${esc(s.name)}</h1></div>
     <div class="src">${esc(s.source.replace(/\s*\(Shamela[^)]*\)/, ''))}</div>
-    <div class="banner">${adaptif
+    <div class="banner">${s.kind === 'pilihan'
+      ? '<b>Draf, ayat pilihan.</b> Hanya ayat haji dan umrah yang dipilih, bukan seluruh surat. Isinya terjemahan dekat dari Ibn Asyur (lebih rinci daripada ringkasan), dengan kata-kata penjelas ringan dari saya. Hadits dan atsar hanya ditandai ⚠️, tidak dinilai. Belum diperiksa Ustadz.'
+      : adaptif
       ? '<b>Draf, gaya naratif.</b> Ini narasi adaptif dari 22 segmen, bukan terjemahan penuh. Tiga butir masih menunggu pengecekan ke teks Arab.'
       : '<b>Draf, ringkasan prosa.</b> Isinya merangkum Ibnu Asyur dan sebagian bagian hanya diparafrasekan. Hadits dan atsar hanya ditandai ⚠️, tidak dinilai.'}</div>`;
   if (segs.length > 3) {
