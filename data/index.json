@@ -135,6 +135,14 @@
 "kind": "pilihan"
 },
 {
+"n": 32,
+"id": "032",
+"name": "As-Sajdah",
+"ar": "سُورَةُ السَّجْدَةِ",
+"segs": 10,
+"words": 3811
+},
+{
 "n": 48,
 "id": "048",
 "name": "Al-Fath (ayat pilihan)",
@@ -142,6 +150,14 @@
 "segs": 5,
 "words": 2651,
 "kind": "pilihan"
+},
+{
+"n": 60,
+"id": "060",
+"name": "Al-Mumtahanah",
+"ar": "سُورَةُ الْمُمْتَحِنَةِ",
+"segs": 10,
+"words": 3368
 },
 {
 "n": 61,
