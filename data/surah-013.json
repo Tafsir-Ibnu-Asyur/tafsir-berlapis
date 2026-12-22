@@ -1,0 +1,724 @@
+{
+"n": 13,
+"id": "013",
+"name": "Ar-Ra'd",
+"ar": "سُورَةُ الرَّعْدِ",
+"source": "Ibnu Asyur, At-Tahrir wa at-Tanwir, juz 13 (Shamela book_id 9776, page_id 4600–4701). Tafsir penuh satu surat, ditulis dalam bahasa ringan.",
+"sections": [
+{
+"type": "intro",
+"title": "Pengantar surat",
+"ref": "",
+"ayat": [],
+"blocks": [
+{
+"t": "p",
+"x": "Surat ini bernama **Ar-Ra'd** (guruh) sejak zaman awal para Salaf, karena menyebut guruh pada ayat 13. Tak ada nama lain yang dikenal."
+},
+{
+"t": "p",
+"x": "**Makkiyah atau Madaniyah?** Mujahid, Ibnu Abbas, Qatadah, dan Sa'id bin Jubair menyebutnya Makkiyah ⚠️. Ibnu Juraij, 'Ikrimah, dan Al-Hasan menyebutnya Madaniyah ⚠️. As-Suyuti mengecualikan beberapa ayat (dari ayat 12 sampai \"syadid al-mihal\", dan ayat 43) ⚠️. Ibnu 'Athiyyah menilai sebagian besar Madani, terutama yang menyangkut 'Amir bin Ath-Thufail dan Arbad bin Rabi'ah ⚠️. Ibnu Asyur: ayat yang paling mungkin Madani adalah 41 (\"mengurangi dari tepi-tepinya\") dan 30 (kata Muqatil dan Ibnu Juraij tentang Perjanjian Hudaibiyah ⚠️). Isinya mengikuti gaya Makkiyah, dan riwayat yang mendukung pendapat Madani lemah menurutnya. Jadi ia memperlakukannya sebagai surat Makkiyah. *(Itu penilaian Ibnu Asyur.)*"
+},
+{
+"t": "p",
+"x": "Urutan turun: menurut pendapat Madani, ke-97 setelah Al-Qital dan sebelum Ar-Rahman; menurut pendapat Makkiyah, setelah Yusuf dan sebelum Ibrahim. Jumlah ayat: 43 (Kufah), 44 (Madinah), 45 (Syam)."
+}
+]
+},
+{
+"type": "purpose",
+"title": "Tujuan surat",
+"ref": "",
+"ayat": [],
+"blocks": [
+{
+"t": "p",
+"x": "Tujuan utama: membuktikan kebenaran Nabi ﷺ. Ucapan orang kafir dikutip lima kali di sepanjang surat, terutama permintaan mukjizat. Dibahas juga kebenaran Al-Qur'an yang turun dari Allah dan jawaban atas tuntutan mereka bahwa Al-Qur'an saja belum cukup."
+},
+{
+"t": "p",
+"x": "Lalu bukti tauhid dari penciptaan dua alam (langit dan bumi), yang disisipi nikmat; bantahan bagi pengingkar kebangkitan; peringatan nasib umat terdahulu; mengingatkan nikmat Allah; bahwa hanya Allah yang tahu yang gaib sedangkan berhala tak tahu apa pun; ancaman bencana alam yang datang tiba-tiba; takut hari pembalasan; dan dunia bukan tempat menetap."
+},
+{
+"t": "p",
+"x": "Surat juga membahas keras kepalanya mereka meminta tanda pilihan sendiri dibanding keyakinan orang beriman dan balasan yang disiapkan bagi mereka; bahwa Nabi ﷺ mengalami apa yang dialami rasul sebelumnya; pujian bagi sebagian ahli kitab yang beriman; dan isyarat tentang takdir serta penghapusan dan penetapan (al-mahw wa al-itsbat)."
+}
+]
+},
+{
+"type": "segment",
+"title": "Ar-Ra'd 1 — Kitab ini benar, tetapi kebanyakan manusia tidak beriman",
+"ref": "Ar-Ra'd (page_id 4603–4604) · At-Tahrir wa at-Tanwir juz 13",
+"ayat": [
+"المر تِلْكَ آيَاتُ الْكِتَابِ وَالَّذِي أُنْزِلَ إِلَيْكَ مِنْ رَبِّكَ الْحَقُّ وَلَكِنَّ أَكْثَرَ النَّاسِ لَا يُؤْمِنُونَ (1)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Ayat 1.** \"Alif Lam Mim Ra. Itulah ayat-ayat Kitab. Dan apa yang diturunkan kepadamu dari Tuhanmu itu benar, tetapi kebanyakan manusia tidak beriman.\" Ibnu Asyur: huruf terpotong sudah dibahas di awal surat lain. \"Itulah\" menunjuk bagian Al-Qur'an yang telah turun; disebut \"ayat\" berarti tanda mukjizat, sehingga pasti diturunkan dari Allah. Kata \"yang benar\" memakai bentuk pembatasan. Menurutnya itu pembatasan relatif terhadap kitab yang mereka kenal, seperti kisah Rustam dan Isfandiyar yang dikenal An-Nadhr bin Al-Harits ⚠️, untuk membantah tuduhan \"dongeng orang dahulu\"; atau pembatasan yang menekankan bahwa hanya ia yang sempurna, sebab kitab-kitab lain bertahap menuju yang tertinggi lalu dihapus atau khusus untuk umat tertentu. Kata \"Tuhanmu\" (bukan nama Allah) dipakai untuk kelembutan. Kalimat \"tetapi kebanyakan manusia tidak beriman\" menerangkan mengapa pertikaian tentang kebenarannya terus ada: tabiat sombong dan berpaling dari seruan benar."
+}
+],
+"notes": [
+"Hubungan ayat 1 dengan perdebatan kitab-kitab lain adalah penuturan Ibnu Asyur."
+]
+},
+{
+"type": "segment",
+"title": "Ar-Ra'd 2 — Langit tanpa tiang yang terlihat, matahari dan bulan bergerak sampai waktu tertentu",
+"ref": "Ar-Ra'd (page_id 4604–4607) · At-Tahrir wa at-Tanwir juz 13",
+"ayat": [
+"اللَّهُ الَّذِي رَفَعَ السَّمَاوَاتِ بِغَيْرِ عَمَدٍ تَرَوْنَهَا ثُمَّ اسْتَوَى عَلَى الْعَرْشِ وَسَخَّرَ الشَّمْسَ وَالْقَمَرَ كُلٌّ يَجْرِي لِأَجَلٍ مُسَمًّى يُدَبِّرُ الْأَمْرَ يُفَصِّلُ الْآيَاتِ لَعَلَّكُمْ بِلِقَاءِ رَبِّكُمْ تُوقِنُونَ (2)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Ayat 2.** \"Allah-lah yang meninggikan langit tanpa tiang yang kamu lihat, lalu Dia bersemayam di atas 'Arsy, dan menundukkan matahari dan bulan; masing-masing berjalan sampai waktu yang ditentukan. Dia mengatur segala urusan, menjelaskan tanda-tanda, agar kamu yakin akan pertemuan dengan Tuhanmu.\" Ibnu Asyur: ini awal inti surat; ayat 1 seperti muqaddimah khutbah. Kalimat dibuka dengan nama \"Allah\" agar tak ada kemungkinan merujuk tuhan lain. \"Meninggikan\" berarti menciptakannya tinggi sejak awal, bukan dahulu rendah lalu diangkat. \"Tanpa tiang yang kamu lihat\" berarti tak ada keraguan bahwa tak ada penyangga. Ia merujuk pembahasan istiwa' ke Surat Al-A'raf dan Yunus. \"Berjalan\" adalah gerak cepat dalam lintasan, dan \"waktu yang ditentukan\" adalah lamanya tatanan tata surya sampai rusak lalu Kiamat. Pengaturan dan penjelasan disebut dengan bentuk kata kerja masa kini karena terus diperbarui, sedangkan meninggikan langit dan menundukkan matahari sudah selesai sekali jadi. Tujuannya agar yakin ada kehidupan sesudah dunia."
+}
+],
+"notes": [
+"Pembahasan istiwa' tidak diulang di sini; dirujuk ke Surat Al-A'raf dan Yunus."
+]
+},
+{
+"type": "segment",
+"title": "Ar-Ra'd 3 — Bumi dibentangkan, gunung, sungai, buah berpasangan, malam menutup siang",
+"ref": "Ar-Ra'd (page_id 4607–4610) · At-Tahrir wa at-Tanwir juz 13",
+"ayat": [
+"وَهُوَ الَّذِي مَدَّ الْأَرْضَ وَجَعَلَ فِيهَا رَوَاسِيَ وَأَنْهَارًا وَمِنْ كُلِّ الثَّمَرَاتِ جَعَلَ فِيهَا زَوْجَيْنِ اثْنَيْنِ يُغْشِي اللَّيْلَ النَّهَارَ إِنَّ فِي ذَلِكَ لَآيَاتٍ لِقَوْمٍ يَتَفَكَّرُونَ (3)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Ayat 3.** \"Dan Dialah yang membentangkan bumi dan menjadikan padanya gunung-gunung dan sungai-sungai, dan dari segala buah-buahan Dia jadikan padanya dua pasang. Dia menutupkan malam kepada siang. Sungguh pada yang demikian itu ada tanda-tanda bagi kaum yang berpikir.\" Ibnu Asyur: ayat 2 bicara alam atas, ayat ini alam bawah. Dibentangkan agar bumi bisa dilalui dan ditanami; andai berupa gunung-gunung bertumpuk, makhluk hidup sulit memanfaatkannya. \"Rawasi\" adalah gunung yang kokoh tertancap. Sungai berarti lembah besar. Kata \"dari segala buah\" ia kaitkan dengan penyebutan buah dan pohonnya sebagai nikmat; dan ia condong menghentikan bacaan setelah itu. Tafsir kebanyakan ulama mengaitkan \"dua pasang\" dengan buah-buahan; ia menilai itu jauh dan lebih memilih kalimat itu berdiri sendiri: Allah menciptakan makhluk hidup berpasangan jantan dan betina. \"Zauj\" dipakai untuk jantan dan betina dari hewan, dan di tempat lain (Qaf 7) untuk jenis. \"Zaujain itsnain\" untuk menguatkan nikmatnya."
+},
+{
+"t": "p",
+"x": "Malam dan siang disebut bersama alam bawah karena keduanya terjadi karena arah bumi terhadap matahari, bukan keadaan langit; ia menyebut ini ketepatan ilmiah. Qira'at: *yughsyi* ringan (jumhur) atau berat (Hamzah, Al-Kisa'i, Abu Bakr dari 'Ashim, Ya'qub, Khalaf). \"Kaum yang berpikir\": berpikir keras dan berulang menjadi sifat bawaan mereka; ia menyindir kaum alam-bendaan yang menafikan Pencipta yang berkehendak dengan pikiran yang tercampur khayalan."
+}
+],
+"notes": [
+"Penafsiran 'dua pasang' sebagai hewan berpasangan adalah pilihan Ibnu Asyur; sebagian besar mufassir mengaitkan dengan buah. Rujukan ilmu alam adalah pemahaman zamannya."
+]
+},
+{
+"type": "segment",
+"title": "Ar-Ra'd 4 — Tanah bersebelahan tapi berbeda, kebun, kurma bercabang, satu air, buah berbeda rasa",
+"ref": "Ar-Ra'd (page_id 4610–4613) · At-Tahrir wa at-Tanwir juz 13",
+"ayat": [
+"وَفِي الْأَرْضِ قِطَعٌ مُتَجَاوِرَاتٌ وَجَنَّاتٌ مِنْ أَعْنَابٍ وَزَرْعٌ وَنَخِيلٌ صِنْوَانٌ وَغَيْرُ صِنْوَانٍ يُسْقَى بِمَاءٍ وَاحِدٍ وَنُفَضِّلُ بَعْضَهَا عَلَى بَعْضٍ فِي الْأُكُلِ إِنَّ فِي ذَلِكَ لَآيَاتٍ لِقَوْمٍ يَعْقِلُونَ (4)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Ayat 4.** \"Dan di bumi ada petak-petak yang berdampingan, kebun-kebun anggur, tanaman, dan pohon kurma yang bercabang dan yang tidak bercabang, disirami dengan air yang sama; tetapi Kami lebihkan sebagian atas sebagian lainnya dalam hal buahnya. Sungguh pada yang demikian itu ada tanda-tanda bagi kaum yang berakal.\" Ibnu Asyur: gaya ayat berubah di sini; nikmat yang berkaitan dengan kerja manusia (mencangkul, menanam, merawat) tidak disandarkan langsung kepada Allah sampai kalimat \"Kami lebihkan\", karena kelebihan itu karena rahasia yang Allah titipkan. \"Petak\" (qitha') berdampingan, tetapi yang dimaksud keragaman warna dan tumbuhan padang rumput di dalamnya; keberagaman itu lebih menunjukkan kekuasaan justru karena berdekatan (seperti Fathir 27). *Shinwan* ialah pohon kurma yang tumbuh satu pangkal berpasangan atau banyak, dan *ghairu shinwan* yang tunggal. Ia menyebut pola jamaknya langka dalam bahasa Arab. Qira'at: \"zar'un wa nakhilun\" dengan rafa' (Ibnu Katsir, Abu 'Amr, Hafsh, Ya'qub) atau jar (lainnya), maknanya sama; *tusqa* (huruf ta) atau *yusqa* (huruf ya) oleh Ibnu 'Amir, 'Ashim, Ya'qub; *nufadhdhil* (kami) atau *yufadhdhil* oleh Hamzah, Al-Kisa'i, Khalaf. \"Buah\" (ukul) berarti yang dimakan. Kelebihan rasa dengan satu air dan satu asal hanya karena kekuatan tersembunyi yang Allah letakkan. Kaum \"berakal\": akal sudah menjadi watak mereka, sedangkan yang tak yakin dianggap seperti tak berakal."
+}
+],
+"notes": [
+"Ibnu Asyur membahas bentuk jamak 'shinwan' dan perbedaan qira'at secara ringkas."
+]
+},
+{
+"type": "segment",
+"title": "Ar-Ra'd 5 — Heran terhadap ucapan mereka: setelah jadi tanah, apakah kami diciptakan baru?",
+"ref": "Ar-Ra'd (page_id 4614–4616) · At-Tahrir wa at-Tanwir juz 13",
+"ayat": [
+"وَإِنْ تَعْجَبْ فَعَجَبٌ قَوْلُهُمْ أَإِذَا كُنَّا تُرَابًا أَإِنَّا لَفِي خَلْقٍ جَدِيدٍ أُولَئِكَ الَّذِينَ كَفَرُوا بِرَبِّهِمْ وَأُولَئِكَ الْأَغْلَالُ فِي أَعْنَاقِهِمْ وَأُولَئِكَ أَصْحَابُ النَّارِ هُمْ فِيهَا خَالِدُونَ (5)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Ayat 5.** \"Jika engkau heran, maka yang patut mengherankan ialah ucapan mereka: Apakah bila kami sudah menjadi tanah, apakah kami benar-benar akan menjadi makhluk baru? Mereka itulah yang kafir kepada Tuhan mereka; mereka itulah yang akan dipasang belenggu di leher mereka; dan mereka itulah penghuni neraka, kekal di dalamnya.\" Ibnu Asyur: setelah dalil tauhid, surat berpindah ke bantahan terhadap pengingkar kebangkitan. \"Jika engkau heran\" bukan menggantungkan keheranan pada syarat; maksudnya jika ada yang layak diherankan, ucapan merekalah yang paling pantas, sebab dalil penciptaan pertama sudah nyata. Pertanyaan mereka bernada pengingkaran dan anggapan mustahil; qira'at ada yang tanpa hamzah tanya (Ibnu 'Amir; juga Nafi' dan Abu Ja'far pada kalimat kedua). Tiga kali \"mereka itulah\" memberi tiga hukum: kafir kepada Tuhan (karena menganggap-Nya tak mampu mengulang penciptaan), belenggu di leher, dan penghuni neraka kekal. Belenggu di leher adalah hukuman paling menghinakan, digambarkan seperti tawanan."
+}
+],
+"notes": [
+"Peringatan neraka di sini adalah ancaman yang dibawa teks untuk pengingkar kebangkitan; tidak untuk dipakai menghukumi orang tertentu."
+]
+},
+{
+"type": "segment",
+"title": "Ar-Ra'd 6–7 — Mereka minta azab disegerakan dan minta mukjizat; engkau hanya pemberi peringatan",
+"ref": "Ar-Ra'd (page_id 4616–4621) · At-Tahrir wa at-Tanwir juz 13",
+"ayat": [
+"وَيَسْتَعْجِلُونَكَ بِالسَّيِّئَةِ قَبْلَ الْحَسَنَةِ وَقَدْ خَلَتْ مِنْ قَبْلِهِمُ الْمَثُلَاتُ وَإِنَّ رَبَّكَ لَذُو مَغْفِرَةٍ لِلنَّاسِ عَلَى ظُلْمِهِمْ وَإِنَّ رَبَّكَ لَشَدِيدُ الْعِقَابِ (6)",
+"وَيَقُولُ الَّذِينَ كَفَرُوا لَوْلَا أُنْزِلَ عَلَيْهِ آيَةٌ مِنْ رَبِّهِ إِنَّمَا أَنْتَ مُنْذِرٌ وَلِكُلِّ قَوْمٍ هَادٍ (7)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Ayat 6.** \"Dan mereka meminta kepadamu agar disegerakan keburukan sebelum kebaikan, padahal telah berlalu sebelum mereka berbagai hukuman teladan. Sungguh Tuhanmu pemilik ampunan bagi manusia walau mereka zalim, dan sungguh Tuhanmu keras hukuman-Nya.\" Ibnu Asyur: mereka mengejek ancaman azab, seperti permintaan \"hujanilah kami dengan batu dari langit\" (Al-Anfal 32), padahal telah ada bekas umat 'Ad dan Tsamud. \"Keburukan sebelum kebaikan\" artinya mereka memilih keburukan. *Matsulat* ialah hukuman keras yang menjadi pelajaran. Ampunan di sini ia pahami sementara: pengampunan dengan menunda hukuman (An-Nahl 34; Ad-Dukhan 15 tentang paceklik Quraisy) ⚠️. \"Zalim\" bisa syirik atau dosa lain; maka tidak bertentangan dengan An-Nisa 48 yang menyatakan syirik tak diampuni. Kalimat \"keras hukuman-Nya\" menjaga agar mereka tak mengira ampunan itu abadi. *(Pembahasan makna ampunan ini penuturan dan penjelasan Ibnu Asyur, bukan fatwa.)*"
+},
+{
+"t": "p",
+"x": "**Ayat 7.** \"Dan orang-orang kafir berkata: Mengapa tidak diturunkan kepadanya suatu tanda dari Tuhannya? Engkau hanyalah pemberi peringatan, dan bagi setiap kaum ada pemberi petunjuk.\" Ibnu Asyur: mereka terus meminta mukjizat sesuai selera, padahal mereka tak sungguh ingin beriman; andai diberi, mereka tetap kufur (Al-Isra 59). Jawabannya: engkau hanya pemberi peringatan, bukan pembuat keajaiban. Penutup \"bagi setiap kaum ada pemberi petunjuk\" menegaskan engkau bukan yang pertama; tiap rasul punya mukjizat sesuai keadaan kaumnya. Karena Arab ahli bahasa, mukjizat terbesar Nabi ﷺ adalah Al-Qur'an; ia menyebut hadits sahih bahwa setiap nabi diberi tanda yang membuat manusia beriman, dan yang diberikan kepadanya adalah wahyu ⚠️. Peringatan dan petunjuk saling mengandung (ihtibak). Qira'at: *hadin* tanpa ya (jumhur); Ibnu Katsir menambah ya ketika waqaf."
+}
+],
+"notes": [
+"Hadits tentang mukjizat para nabi hanya ⚠️. Makna 'ampunan' sementara adalah penjelasan Ibnu Asyur."
+]
+},
+{
+"type": "segment",
+"title": "Ar-Ra'd 8–9 — Allah tahu apa yang dikandung setiap betina dan segala ukuran sesuatu",
+"ref": "Ar-Ra'd (page_id 4621–4624) · At-Tahrir wa at-Tanwir juz 13",
+"ayat": [
+"اللَّهُ يَعْلَمُ مَا تَحْمِلُ كُلُّ أُنْثَى وَمَا تَغِيضُ الْأَرْحَامُ وَمَا تَزْدَادُ وَكُلُّ شَيْءٍ عِنْدَهُ بِمِقْدَارٍ (8)",
+"عَالِمُ الْغَيْبِ وَالشَّهَادَةِ الْكَبِيرُ الْمُتَعَالِ (9)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Ayat 8–9.** \"Allah mengetahui apa yang dikandung setiap betina, dan apa yang kurang dan bertambah dalam rahim. Dan segala sesuatu di sisi-Nya ada ukurannya. Dia Mahatahu yang gaib dan yang nyata, Mahabesar lagi Mahatinggi.\" Ibnu Asyur: setelah dalil penciptaan, surat beralih membuktikan ilmu Allah yang meliputi. Ini juga menjawab permintaan mukjizat: yang mengetahui sehalus ini mampu mendatangkan tanda apa pun, namun tujuan perutusan adalah mengajak merenung, bukan berdebat. Kalimat dengan kata kerja masa kini menunjukkan ilmu yang terus berhubungan dengan yang diketahui. Contoh yang dipilih adalah janin manusia dan hewan: apa yang dikandung (jantan atau betina, sempurna atau kurang, rupa, ukuran, warna). *Taghidh* berarti kurang; menurutnya mungkin kiasan bagi tertahannya haid saat terjadi kehamilan, dan *tazdad* kiasan datangnya kembali; atau kiasan bagi jumlah janin satu atau banyak. \"Ukuran\" berarti penetapan yang tepat tanpa kabur. Di sini ia menyatakan ayat ini membantah filsuf non-Muslim yang mengatakan Allah mengetahui hal umum tetapi tidak yang rinci, dan bahwa ulama kalam telah membantah mereka dengan sempurna. *(Ini penuturan Ibnu Asyur tentang perdebatan akidah, bukan fatwa.)* \"Gaib dan nyata\" mencakup seluruh yang ada; \"Mahabesar\" bermakna keagungan (kiasan dari ukuran); \"Mahatinggi\" bermakna ketinggian yang melekat pada Dzat-Nya, yaitu tak ada yang dapat mengalahkan-Nya, atau kesucian dari kekurangan. Huruf ya pada *al-muta'al* dibuang demi irama akhir ayat."
+}
+],
+"notes": [
+"Perdebatan dengan filsuf diringkas; rujuk kitab akidah untuk rincian."
+]
+},
+{
+"type": "segment",
+"title": "Ar-Ra'd 10 — Sama saja bagi Allah: yang berbisik, yang terang-terangan, yang bersembunyi",
+"ref": "Ar-Ra'd (page_id 4624–4625) · At-Tahrir wa at-Tanwir juz 13",
+"ayat": [
+"سَوَاءٌ مِنْكُمْ مَنْ أَسَرَّ الْقَوْلَ وَمَنْ جَهَرَ بِهِ وَمَنْ هُوَ مُسْتَخْفٍ بِاللَّيْلِ وَسَارِبٌ بِالنَّهَارِ (10)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Ayat 10.** \"Sama saja (bagi-Nya) di antara kamu, orang yang merahasiakan ucapan dan yang menampakkannya, orang yang bersembunyi di malam hari dan yang berjalan terang-terangan di siang hari.\" Ibnu Asyur: ini kesimpulan dari ilmu Allah yang meliputi yang gaib dan yang nyata. Kata ganti berubah menjadi \"kamu\" karena pelajaran ini berlaku bagi mukmin dan kafir, sekaligus sindiran ancaman bagi musyrik yang berkomplot melawan Nabi ﷺ. Bersembunyi disebut dengan malam karena malam lebih gelap, dan berjalan terang dengan siang karena lebih terang. Huruf ya pada kata *al-muta'al* di ayat 9 dihilangkan demi keselarasan akhir ayat (sebagaimana *wal*, *al-ashal*)."
+}
+],
+"notes": [
+"Pembahasan nahwu diringkas."
+]
+},
+{
+"type": "segment",
+"title": "Ar-Ra'd 11 — Malaikat penjaga, dan Allah tak mengubah nikmat kaum sampai mereka mengubah diri",
+"ref": "Ar-Ra'd (page_id 4625–4627) · At-Tahrir wa at-Tanwir juz 13",
+"ayat": [
+"لَهُ مُعَقِّبَاتٌ مِنْ بَيْنِ يَدَيْهِ وَمِنْ خَلْفِهِ يَحْفَظُونَهُ مِنْ أَمْرِ اللَّهِ إِنَّ اللَّهَ لَا يُغَيِّرُ مَا بِقَوْمٍ حَتَّى يُغَيِّرُوا مَا بِأَنْفُسِهِمْ وَإِذَا أَرَادَ اللَّهُ بِقَوْمٍ سُوءًا فَلَا مَرَدَّ لَهُ وَمَا لَهُمْ مِنْ دُونِهِ مِنْ وَالٍ (11)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Ayat 11.** \"Bagi setiap orang ada malaikat-malaikat yang bergantian menjaganya dari depan dan belakang atas perintah Allah. Sungguh Allah tidak mengubah keadaan suatu kaum sampai mereka mengubah apa yang ada pada diri mereka. Dan bila Allah menghendaki keburukan bagi suatu kaum, tak ada yang dapat menolaknya; dan tidak ada pelindung bagi mereka selain Dia.\" Ibnu Asyur: *mu'aqqibat* ialah malaikat yang terus mengikuti dan mengawasi setiap orang dalam keadaan rahasia atau terbuka, diam atau bergerak, dari semua arah; atau malaikat yang menjaga dari bahaya malam seperti pencuri dan binatang berbisa, dan bahaya siang seperti kerumunan dan perkelahian, sebagai bukti kelembutan Allah (Asy-Syura 19). \"Atas perintah Allah\" menunjukkan mereka bagian dari pasukan-Nya."
+},
+{
+"t": "p",
+"x": "Kalimat \"Allah tidak mengubah keadaan kaum\" ia lihat sebagai peringatan bagi musyrik yang hidup nyaman lalu menyombongkan nikmat dan mengejek rasul: nikmat hanya hilang karena perbuatan buruk mereka sendiri setelah diperingatkan. Yang diubah ialah keadaan nikmat; kata \"sampai mereka mengubah\" adalah penyebab, bukan pelaku langsung. Kalimat \"bila Dia menghendaki keburukan, tak ada yang menolak\" menegaskan tak ada celah mengandalkan berhala sebagai pelindung, dan menolak anggapan bahwa mereka bisa terus berbuat lalu beriman ketika azab tiba (seperti kaum Yunus, Yunus 98). Qira'at: *min wal* tanpa ya; Ibnu Katsir menambah ya saat waqaf."
+}
+],
+"notes": [
+"Penjelasan 'tak mengubah nikmat' khusus tentang kaum yang diberi nikmat lalu ingkar; Ibnu Asyur tidak menjadikannya aturan umum bagi semua musibah."
+]
+},
+{
+"type": "segment",
+"title": "Ar-Ra'd 12–13 — Kilat, awan berat, guruh bertasbih, petir menyambar",
+"ref": "Ar-Ra'd (page_id 4628–4632) · At-Tahrir wa at-Tanwir juz 13",
+"ayat": [
+"هُوَ الَّذِي يُرِيكُمُ الْبَرْقَ خَوْفًا وَطَمَعًا وَيُنْشِئُ السَّحَابَ الثِّقَالَ (12)",
+"وَيُسَبِّحُ الرَّعْدُ بِحَمْدِهِ وَالْمَلَائِكَةُ مِنْ خِيفَتِهِ وَيُرْسِلُ الصَّوَاعِقَ فَيُصِيبُ بِهَا مَنْ يَشَاءُ وَهُمْ يُجَادِلُونَ فِي اللَّهِ وَهُوَ شَدِيدُ الْمِحَالِ (13)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Ayat 12–13.** \"Dialah yang memperlihatkan kilat kepadamu sebagai ketakutan dan harapan, dan Dia menciptakan awan yang berat. Dan guruh bertasbih memuji-Nya, begitu pula para malaikat karena takut kepada-Nya. Dia mengirim petir lalu menimpakannya kepada siapa yang Dia kehendaki, padahal mereka berdebat tentang Allah, dan Dia keras tipu dayanya (mihal).\" Ibnu Asyur: ayat ini dalil lain tentang kekuasaan dan ilmu, dan contoh Allah mengatur nikmat dan siksa dalam satu peristiwa. Disebut kilat sebagai kabar gembira (hujan) dan ancaman (petir). Awan berat karena kelembapan di dalamnya, tanda dekatnya ke bumi dan lambatnya bergerak; yang ringan disebut *jahaman*. Guruh adalah suara besar yang pantas menjadi bukti kesucian Allah dari sekutu; tasbihnya ia pahami sebagai majaz, atau gambaran seolah ia manusia yang menyucikan-Nya, dan \"dengan memuji\" karena ia tanda dekatnya hujan sebagai nikmat. Malaikat bertasbih karena takut kepada-Nya, dan Allah tak butuh tasbih manusia (Az-Zumar 7; Ibrahim 8). Petir disebut hanya sebagai peringatan karena tak ada manfaat di dalamnya; ia mengaitkan dengan hadits bahwa matahari dan bulan tanda untuk menakut-nakuti hamba, maksudnya gerhana ⚠️. Orang Arab takut petir, dan Khuwailid bin Nufail dijuluki Ash-Sha'iq karena disambar ⚠️."
+},
+{
+"t": "p",
+"x": "\"Mereka berdebat tentang Allah\": tentang tauhid-Nya atau kuasa-Nya membangkitkan, seperti sanggahan \"siapa menghidupkan tulang yang telah hancur\" (Yasin 77–78). *Mihal* berarti tipu daya atau kekuatan hujah; atau dari akar kekuatan (haul). Bila tipu daya, itu dalam arti pembalasan yang setimpal (musyakalah, seperti Ali 'Imran 54). Ibnu Asyur menyebut riwayat Al-Wahidi dan Ath-Thabari dari Anas dan Ibnu Abbas ⚠️ tentang Amir bin Ath-Thufail dan Arbad bin Rabi'ah yang meminta syarat masuk Islam, lalu Arbad ingin membunuh Nabi ﷺ; Allah menghalanginya, lalu Arbad disambar petir dan Amir wafat karena bisul. Riwayat lain menyebut orang lain atau seorang Yahudi (Shuhar, Mujahid) ⚠️. Ibnu Asyur menilai riwayat-riwayat itu hanya pendapat yang berkaitan dengan sebab turun, tak ada yang sahih lagi tegas, sehingga tak mengubah status surat sebagai Makkiyah. Ia juga menyebut ucapan Amir yang jadi pepatah dan syair Labid untuk saudaranya, hanya dirujuk."
+}
+],
+"notes": [
+"Kisah Amir dan Arbad serta riwayat lainnya hanya ⚠️; Ibnu Asyur sendiri melemahkannya. Syair Labid hanya dirujuk."
+]
+},
+{
+"type": "segment",
+"title": "Ar-Ra'd 14 — Doa yang benar hanya kepada-Nya; yang lain seperti orang yang mengulurkan telapak ke air",
+"ref": "Ar-Ra'd (page_id 4632–4635) · At-Tahrir wa at-Tanwir juz 13",
+"ayat": [
+"لَهُ دَعْوَةُ الْحَقِّ وَالَّذِينَ يَدْعُونَ مِنْ دُونِهِ لَا يَسْتَجِيبُونَ لَهُمْ بِشَيْءٍ إِلَّا كَبَاسِطِ كَفَّيْهِ إِلَى الْمَاءِ لِيَبْلُغَ فَاهُ وَمَا هُوَ بِبَالِغِهِ وَمَا دُعَاءُ الْكَافِرِينَ إِلَّا فِي ضَلَالٍ (14)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Ayat 14.** \"Hanya bagi-Nya doa yang benar. Dan berhala-berhala yang mereka seru selain Dia tidak dapat mengabulkan sedikit pun bagi mereka, kecuali seperti orang yang membentangkan kedua telapak tangannya ke air agar sampai ke mulutnya, padahal air itu tak akan sampai. Dan doa orang-orang kafir hanyalah sia-sia.\" Ibnu Asyur: ini kesimpulan dari bukti-bukti ilmu dan kuasa: yang punya sifat itulah yang berhak disembah. \"Doa yang benar\" bisa berarti doa yang sesuai kenyataan (hanya Dia yang berhak) atau doa yang berasal dari keyakinan tauhid, berbeda dengan doa berhala yang berasal dari kebatilan. Susunan kalimat memberi pembatasan: doa yang benar milik-Nya, bukan milik selain-Nya. Berhala diberi kata ganti orang berakal karena bangsa Arab memperlakukannya demikian. Mereka tidak mampu menjawab bahkan sebatas janji atau alasan. Perumpamaannya: orang haus membentangkan telapak terbuka ke air, air tak bertahan dan tak sampai ke mulut, sehingga usahanya sia-sia; ia memberi contoh syair Arab tentang \"menggenggam air\", hanya dirujuk. Kalimat terakhir menegaskan kerugian si pendoa sendiri: mereka tersesat dengan sangat."
+}
+],
+"notes": [
+"Perumpamaan ini adalah balaghah; Ibnu Asyur menjelaskan bahwa ia kiasan dan tamlih."
+]
+},
+{
+"type": "segment",
+"title": "Ar-Ra'd 15 — Semua yang di langit dan bumi sujud kepada Allah, juga bayangan mereka",
+"ref": "Ar-Ra'd (page_id 4635–4637) · At-Tahrir wa at-Tanwir juz 13",
+"ayat": [
+"وَلِلَّهِ يَسْجُدُ مَنْ فِي السَّمَاوَاتِ وَالْأَرْضِ طَوْعًا وَكَرْهًا وَظِلَالُهُمْ بِالْغُدُوِّ وَالْآصَالِ (15)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Ayat 15.** \"Dan kepada Allah-lah bersujud siapa yang ada di langit dan di bumi, dengan suka rela atau terpaksa, begitu pula bayang-bayang mereka, di waktu pagi dan petang.\" Ibnu Asyur: setelah doa yang benar hanya milik Allah, sujud juga milik-Nya; itu syiar ketuhanan. Mukmin dan makhluk atas bersujud; musyrik tidak sujud kepada berhala maupun kepada Allah. \"Suka rela\" ialah sujud yang lahir dari hati karena cinta dan mengagungkan-Nya; \"terpaksa\" ialah merunduk ketika tertimpa kesulitan (An-Nahl 53). Ia menolak tafsir \"terpaksa\" sebagai paksaan, karena jauh dari maksud ayat. Bayang-bayang jatuh ke bumi seperti orang bersujud, bergantung pada tatanan sinar matahari dan padatnya permukaan bumi; andai ada dua matahari yang berhadapan, bayang-bayang lenyap. Pagi dan petang menyebut semua bagian waktu bayang-bayang. Ia juga berkata berhala biasa berada di rumah atau tempat khusus tempat bayang tak terlihat (seperti Al-'Uzza, Dzul Khalashah, Dzul Ka'bat) ⚠️. Ayat ini tempat sujud tilawah, sujud kedua dalam urutan mushaf menurut kesepakatan fuqaha, dan hikmahnya meletakkan diri dalam barisan yang bersujud dengan suka rela. *(Hukum sujud tilawah di sini penuturan Ibnu Asyur; rincian fiqih lihat kitab fiqih.)*"
+}
+],
+"notes": [
+"Penyebutan berhala-berhala Arab dan cara kerja bayangan adalah penuturan Ibnu Asyur."
+]
+},
+{
+"type": "segment",
+"title": "Ar-Ra'd 16 — Katakan: Siapa Tuhan langit dan bumi? Allah. Apakah sama yang buta dan yang melihat?",
+"ref": "Ar-Ra'd (page_id 4637–4641) · At-Tahrir wa at-Tanwir juz 13",
+"ayat": [
+"قُلْ مَنْ رَبُّ السَّمَاوَاتِ وَالْأَرْضِ قُلِ اللَّهُ قُلْ أَفَاتَّخَذْتُمْ مِنْ دُونِهِ أَوْلِيَاءَ لَا يَمْلِكُونَ لِأَنْفُسِهِمْ نَفْعًا وَلَا ضَرًّا قُلْ هَلْ يَسْتَوِي الْأَعْمَى وَالْبَصِيرُ أَمْ هَلْ تَسْتَوِي الظُّلُمَاتُ وَالنُّورُ أَمْ جَعَلُوا لِلَّهِ شُرَكَاءَ خَلَقُوا كَخَلْقِهِ فَتَشَابَهَ الْخَلْقُ عَلَيْهِمْ قُلِ اللَّهُ خَالِقُ كُلِّ شَيْءٍ وَهُوَ الْوَاحِدُ الْقَهَّارُ (16)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Ayat 16.** \"Katakanlah: Siapa Tuhan langit dan bumi? Katakanlah: Allah. Katakanlah: Apakah kamu mengambil pelindung selain Dia, padahal mereka tak kuasa mendatangkan manfaat dan mudarat bagi diri mereka sendiri? Katakanlah: Apakah sama orang buta dan orang yang melihat, atau apakah sama gelap dan terang? Ataukah mereka menjadikan sekutu bagi Allah yang menciptakan seperti ciptaan-Nya sehingga ciptaan itu serupa bagi mereka? Katakanlah: Allah pencipta segala sesuatu, dan Dia Yang Maha Esa lagi Maha Perkasa.\" Ibnu Asyur: setelah banyak dalil, tibalah saat menekan musyrik dengan pengakuan dan celaan mereka sendiri. Pertanyaan \"siapa Tuhan langit dan bumi\" dijawab langsung oleh penanya karena jawabannya sudah diakui mereka. Lalu pertanyaan kedua membongkar kebodohan mengambil pelindung yang tak mampu menolong diri sendiri; \"memiliki\" di sini kuasa, dan mudarat disebut karena lebih mudah daripada manfaat."
+},
+{
+"t": "p",
+"x": "Perumpamaan buta dan melihat, gelap dan terang menunjukkan perbedaan mukmin dan musyrik (cahaya satu, gelap banyak). Lalu \"ataukah mereka menjadikan sekutu yang menciptakan seperti ciptaan-Nya\": sindiran, seakan bila ada sekutu yang mencipta, mereka punya alasan keliru; padahal tak ada. Penutupnya \"Allah pencipta segala sesuatu\": berhala hanyalah sebagian dari \"segala sesuatu\" itu, maka juga ciptaan. \"Maha Esa dalam mencipta, Maha Perkasa atas semua.\" Qira'at: *tastawi* (ta) jumhur; *yastawi* oleh Hamzah, Al-Kisa'i, Abu Bakr, Khalaf."
+}
+],
+"notes": [
+"Gaya tanya-jawab ayat ini adalah balaghah; kesimpulan tauhid tegas dari teks."
+]
+},
+{
+"type": "segment",
+"title": "Ar-Ra'd 17 — Air dari langit, lembah-lembah, buih yang hilang dan logam yang bertahan",
+"ref": "Ar-Ra'd (page_id 4641–4646) · At-Tahrir wa at-Tanwir juz 13",
+"ayat": [
+"أَنْزَلَ مِنَ السَّمَاءِ مَاءً فَسَالَتْ أَوْدِيَةٌ بِقَدَرِهَا فَاحْتَمَلَ السَّيْلُ زَبَدًا رَابِيًا وَمِمَّا يُوقِدُونَ عَلَيْهِ فِي النَّارِ ابْتِغَاءَ حِلْيَةٍ أَوْ مَتَاعٍ زَبَدٌ مِثْلُهُ كَذَلِكَ يَضْرِبُ اللَّهُ الْحَقَّ وَالْبَاطِلَ فَأَمَّا الزَّبَدُ فَيَذْهَبُ جُفَاءً وَأَمَّا مَا يَنْفَعُ النَّاسَ فَيَمْكُثُ فِي الْأَرْضِ كَذَلِكَ يَضْرِبُ اللَّهُ الْأَمْثَالَ (17)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Ayat 17.** \"Dia menurunkan air dari langit, maka mengalirlah lembah-lembah menurut ukurannya, lalu arus membawa buih yang mengambang. Dan dari apa yang mereka lebur dalam api untuk membuat perhiasan atau perkakas, ada pula buih seperti itu. Demikianlah Allah membuat perumpamaan bagi yang benar dan yang batil. Adapun buih, ia hilang sebagai sampah; adapun yang bermanfaat bagi manusia, ia tinggal di bumi. Demikianlah Allah membuat perumpamaan.\" Ibnu Asyur: ini perumpamaan; air dari langit seperti Al-Qur'an yang turun dari langit; arus melewati bukit dan lembah, masing-masing mengambil menurut daya tampungnya. Ada hati yang mengambil manfaat sesuai kekuatan iman dan amalnya; ada yang tak merasakannya (para pengingkar); ada yang malah menemukan syubhat dan penyimpangan (seperti mengikuti ayat mutasyabih, Ali 'Imran 7). Buih melambangkan kebatilan yang tak berguna dan hilang; air murni melambangkan kebenaran yang tinggal."
+},
+{
+"t": "p",
+"x": "Ia mengutip hadits perumpamaan petunjuk dan ilmu seperti hujan lebat yang jatuh ke tiga jenis tanah: yang subur menumbuhkan, yang menahan air agar diminum dan disiram, dan yang gersang yang tak menahan air maupun menumbuhkan ⚠️. *Qadar* berarti ukuran: lembah-lembah menampung air sesuai kemampuannya, tanda manfaat tanpa bahaya (tidak semua banjir merusak). Perumpamaan kedua, peleburan emas dan perak untuk perhiasan atau perkakas, ia nilai ditujukan khusus kepada penduduk Mekah yang jarang melihat banjir lembah tetapi melihat tukang logam (ia merujuk hadits idzkhir) ⚠️; buih logam adalah kotorannya, seperti hadits besi tukang pandai ⚠️. Bandingannya ia sebut dari syair Labid, hanya dirujuk. Hanya yang bermanfaat yang tinggal; buih hilang sebagai *jufa'* (barang yang dibuang). Ini ancaman bagi musyrik bahwa mereka binasa dan mukmin tertinggal (seperti Al-Anbiya 105–106). Qira'at: *tuqiduna* (ta) oleh jumhur atau *yuqiduna* (ya) oleh Hamzah, Al-Kisa'i, Hafsh, Khalaf."
+}
+],
+"notes": [
+"Hadits tentang tiga jenis tanah, hadits idzkhir, dan hadits besi tukang pandai hanya ⚠️. Syair hanya dirujuk."
+]
+},
+{
+"type": "segment",
+"title": "Ar-Ra'd 18 — Kebaikan bagi yang menjawab seruan Tuhannya; siksa bagi yang tidak",
+"ref": "Ar-Ra'd (page_id 4647–4648) · At-Tahrir wa at-Tanwir juz 13",
+"ayat": [
+"لِلَّذِينَ اسْتَجَابُوا لِرَبِّهِمُ الْحُسْنَى وَالَّذِينَ لَمْ يَسْتَجِيبُوا لَهُ لَوْ أَنَّ لَهُمْ مَا فِي الْأَرْضِ جَمِيعًا وَمِثْلَهُ مَعَهُ لَافْتَدَوْا بِهِ أُولَئِكَ لَهُمْ سُوءُ الْحِسَابِ وَمَأْوَاهُمْ جَهَنَّمُ وَبِئْسَ الْمِهَادُ (18)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Ayat 18.** \"Bagi orang-orang yang memenuhi seruan Tuhan mereka ada pahala yang terbaik. Dan orang-orang yang tidak memenuhi seruan-Nya, andaikan mereka memiliki semua yang ada di bumi dan sebanyak itu lagi bersamanya, niscaya mereka akan menebus diri dengannya. Mereka itulah yang mendapat hisab yang buruk, tempat tinggalnya Jahanam, dan itu seburuk-buruk tempat.\" Ibnu Asyur: ini penjelasan faedah perumpamaan sebelumnya: mukmin yang memahami perumpamaan dibalas \"al-husna\"; musyrik yang berpaling tak memahaminya (seperti Al-'Ankabut 43) dan dibalas siksa. \"Al-husna\" menjadi subjek yang didahului predikat sebagai penghormatan bagi yang menjawab seruan. Pemakaian dua kata penghubung \"orang yang menjawab\" dan \"orang yang tidak\" menandakan sebabnya. \"Hisab yang buruk\" adalah hisab yang berujung ke Jahanam."
+}
+],
+"notes": [
+"Ayat 18 menjelaskan ayat 17; tidak ada tambahan hukum."
+]
+},
+{
+"type": "segment",
+"title": "Ar-Ra'd 19 — Tidak sama orang yang tahu Al-Qur'an benar dengan yang buta",
+"ref": "Ar-Ra'd (page_id 4648–4649) · At-Tahrir wa at-Tanwir juz 13",
+"ayat": [
+"أَفَمَنْ يَعْلَمُ أَنَّمَا أُنْزِلَ إِلَيْكَ مِنْ رَبِّكَ الْحَقُّ كَمَنْ هُوَ أَعْمَى إِنَّمَا يَتَذَكَّرُ أُولُو الْأَلْبَابِ (19)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Ayat 19.** \"Apakah orang yang mengetahui bahwa apa yang diturunkan kepadamu dari Tuhanmu itu benar sama dengan orang yang buta? Hanya orang yang berakal yang dapat mengambil pelajaran.\" Ibnu Asyur: ini lanjutan ayat 18, yaitu penegasan bahwa mukmin dan kafir tidak sama. \"Buta\" adalah kiasan bagi orang yang tak tahu hal jelas, jadi tak tahu bahwa Al-Qur'an benar. Kalimat \"hanya yang berakal\" menjelaskan sebabnya: mereka bukan ahli mengambil pelajaran, sebuah sindiran bahwa akal musyrik tak berfungsi. Ayat ini mengait ke ayat 1 tentang kebenaran apa yang diturunkan."
+},
+{
+"t": "p",
+"x": "Ayat 18 menurut Ibnu Asyur juga menjadi dasar menerangkan keadaan orang yang tidak menjawab seruan: andai mereka memiliki seisi bumi dan sebanyak itu lagi, niscaya mereka tebus dirinya. \"Hisab yang buruk\" adalah keras dan menghinakan, bukan sekadar perhitungan, sebab perhitungan itu adil."
+}
+],
+"notes": [
+"Ibnu Asyur membaca ayat 18 dan 19 sebagai satu rangkaian."
+]
+},
+{
+"type": "segment",
+"title": "Ar-Ra'd 20–22 — Sifat orang berakal: menepati janji, menyambung yang diperintah, sabar, shalat, infak",
+"ref": "Ar-Ra'd (page_id 4649–4656) · At-Tahrir wa at-Tanwir juz 13",
+"ayat": [
+"الَّذِينَ يُوفُونَ بِعَهْدِ اللَّهِ وَلَا يَنْقُضُونَ الْمِيثَاقَ (20)",
+"وَالَّذِينَ يَصِلُونَ مَا أَمَرَ اللَّهُ بِهِ أَنْ يُوصَلَ وَيَخْشَوْنَ رَبَّهُمْ وَيَخَافُونَ سُوءَ الْحِسَابِ (21)",
+"وَالَّذِينَ صَبَرُوا ابْتِغَاءَ وَجْهِ رَبِّهِمْ وَأَقَامُوا الصَّلَاةَ وَأَنْفَقُوا مِمَّا رَزَقْنَاهُمْ سِرًّا وَعَلَانِيَةً وَيَدْرَءُونَ بِالْحَسَنَةِ السَّيِّئَةَ أُولَئِكَ لَهُمْ عُقْبَى الدَّارِ (22)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Ayat 20–22.** \"Yaitu orang-orang yang memenuhi janji Allah dan tidak melanggar perjanjian; yang menyambung apa yang Allah perintahkan untuk disambung, takut kepada Tuhannya, dan takut hisab yang buruk; yang bersabar karena mencari wajah Tuhannya, menegakkan shalat, menginfakkan sebagian rezeki yang Kami berikan secara sembunyi dan terang-terangan, dan menolak keburukan dengan kebaikan. Mereka itulah yang mendapat tempat kesudahan yang baik.\" Ibnu Asyur: ini sifat \"ulul albab\" (ayat 19), atau kalimat baru yang menjelaskan sebab beda antara dua kelompok. *Ahd* ialah janji yang dikuatkan; ia menafsirkan \"janji Allah\" sebagai iman yang Allah ambil dari manusia sejak awal (Al-A'raf 172; Yasin 60–61 ⚠️) yaitu fitrah untuk mengakui Allah dan hanya menyembah-Nya. Syirik adalah pembatalan perjanjian itu. \"Mitsaq\" (semua perjanjian, termasuk antar manusia) menambah cakupan."
+},
+{
+"t": "p",
+"x": "Sifat-sifat berikutnya: **menyambung** apa yang diperintahkan Allah untuk disambung. Ibnu Asyur menyatakan ulama sepakat ini mencakup silaturahim (juga ikatan iman), dan itu bagian dari menepati janji ketaatan. Ayat ini menyindir musyrik yang memutus kerabat dengan Nabi ﷺ dan menulis lembar pemboikotan Bani Hasyim ⚠️. **Takut kepada Allah** (khasyyah, takut disertai pengagungan) dan **takut hisab buruk**. **Sabar** karena Allah (bukan pamer), sebagai kunci amal; **shalat** sebagai tiang agama; **infak** (asalnya zakat) secara sembunyi dan terang-terangan. **Menolak keburukan dengan kebaikan**: mengiringi dosa dengan amal baik (hadits Mu'adz \"ikutilah keburukan dengan kebaikan, niscaya menghapusnya\" ⚠️), tidak membalas keburukan dengan keburukan tetapi dengan kebaikan (Fushshilat 34), dan membatalkan niat buruk (hadits \"siapa berniat buruk lalu tak melakukannya, dicatat satu kebaikan\" ⚠️). *(Pembahasan makna-makna ini adalah penuturan Ibnu Asyur, bukan fatwa.)* Bentuk kata kerja masa kini dipakai untuk sifat yang berulang, dan bentuk lampau untuk sabar, shalat, infak yang sudah tertanam. \"Uqba ad-dar\" artinya negeri akhir yang baik; \"ad-dar\" sifat bagi \"uqba\" sebagaimana \"sayyi'ah ad-dar\" lawannya."
+}
+],
+"notes": [
+"Hadits Mu'adz dan hadits niat buruk hanya ⚠️. Penafsiran 'janji Allah' sebagai perjanjian fitrah adalah penjelasan Ibnu Asyur."
+]
+},
+{
+"type": "segment",
+"title": "Ar-Ra'd 23–24 — Surga 'Adn, malaikat masuk dari setiap pintu, salam karena kesabaran",
+"ref": "Ar-Ra'd (page_id 4656–4657) · At-Tahrir wa at-Tanwir juz 13",
+"ayat": [
+"جَنَّاتُ عَدْنٍ يَدْخُلُونَهَا وَمَنْ صَلَحَ مِنْ آبَائِهِمْ وَأَزْوَاجِهِمْ وَذُرِّيَّاتِهِمْ وَالْمَلَائِكَةُ يَدْخُلُونَ عَلَيْهِمْ مِنْ كُلِّ بَابٍ (23)",
+"سَلَامٌ عَلَيْكُمْ بِمَا صَبَرْتُمْ فَنِعْمَ عُقْبَى الدَّارِ (24)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Ayat 23–24.** \"(yaitu) surga 'Adn yang mereka masuki bersama orang-orang saleh dari nenek moyang, istri-istri, dan keturunan mereka; dan malaikat masuk menemui mereka dari setiap pintu: Salam sejahtera atas kamu karena kesabaranmu. Maka alangkah baiknya tempat kesudahan itu.\" Ibnu Asyur: surga 'Adn adalah penjelasan \"tempat kesudahan\". 'Adn berarti menetap. Orang saleh dari orang tua, istri, dan anak ikut bersama; yang derajatnya lebih rendah disusulkan ke derajat mereka, dan yang lebih tinggi menyusul mereka, sehingga keduanya mendapat karunia. Ini kabar gembira bagi yang punya leluhur, pasangan, atau keturunan saleh (lihat At-Thur 21). \"Orang tua\" mencakup ibu juga. Malaikat masuk dari setiap pintu menunjukkan banyak dan berulangnya kedatangan mereka. \"Salam\" adalah ucapan penghormatan, dan \"karena kesabaranmu\" menunjukkan sebabnya: sabar menghadapi beratnya taklif dan jihad. Pujian \"nikmatlah\" menutupnya, dengan subjek pujian yang dihilangkan."
+}
+],
+"notes": [
+"Ibnu Asyur menyebut ayat ini kabar gembira dan syarat 'yang saleh'; bukan jaminan bagi semua keluarga."
+]
+},
+{
+"type": "segment",
+"title": "Ar-Ra'd 25–26 — Orang yang melanggar janji dilaknat; Allah melapangkan dan menyempitkan rezeki",
+"ref": "Ar-Ra'd (page_id 4658–4659) · At-Tahrir wa at-Tanwir juz 13",
+"ayat": [
+"وَالَّذِينَ يَنْقُضُونَ عَهْدَ اللَّهِ مِنْ بَعْدِ مِيثَاقِهِ وَيَقْطَعُونَ مَا أَمَرَ اللَّهُ بِهِ أَنْ يُوصَلَ وَيُفْسِدُونَ فِي الْأَرْضِ أُولَئِكَ لَهُمُ اللَّعْنَةُ وَلَهُمْ سُوءُ الدَّارِ (25)",
+"اللَّهُ يَبْسُطُ الرِّزْقَ لِمَنْ يَشَاءُ وَيَقْدِرُ وَفَرِحُوا بِالْحَيَاةِ الدُّنْيَا وَمَا الْحَيَاةُ الدُّنْيَا فِي الْآخِرَةِ إِلَّا مَتَاعٌ (26)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Ayat 25.** \"Dan orang-orang yang melanggar janji Allah setelah diteguhkan, memutus apa yang Allah perintahkan untuk disambung, dan berbuat kerusakan di bumi, mereka itulah yang mendapat laknat dan tempat tinggal yang buruk.\" Ibnu Asyur: ini lawan dari ayat 20–22, bagian penjelasan \"buta\" di ayat 19. \"Setelah diteguhkan\" memperburuk pelanggaran. Laknat berarti jauh dari rahmat dan terhina. \"Sū' ad-dar\" lawan \"uqba ad-dar\"."
+},
+{
+"t": "p",
+"x": "**Ayat 26.** \"Allah melapangkan rezeki bagi siapa yang Dia kehendaki dan menyempitkan. Mereka bergembira dengan kehidupan dunia, padahal kehidupan dunia dibanding akhirat hanyalah kesenangan sebentar.\" Ibnu Asyur: ini menjawab keheranan dua pihak. Mukmin bertanya mengapa musyrik dilapangkan rezekinya hingga makin durhaka (seperti doa Musa, Yunus 88), dan musyrik justru mengejek ancaman karena nikmat. Jawabannya: Allah melapangkan dan menyempitkan sesuai hikmah yang tak dapat diketahui siapa pun, tanpa menjadikan kelapangan tanda ridha. Ia tidak menjadikannya pembatasan, sebab tak ada yang menganggap ada sekutu Allah dalam hal ini. \"Melapangkan\" kiasan bagi banyak dan terus, \"menyempitkan\" kiasan bagi sedikit. Kegembiraan musyrik adalah gembira yang menyombongkan diri dan lalai akhirat, seperti kaum Qarun (Al-Qashash 76). Dunia hanyalah kesenangan sesaat dibanding akhirat."
+}
+],
+"notes": [
+"Ayat 26 tidak dijadikan ukuran iman seseorang dari kekayaan atau kemiskinannya."
+]
+},
+{
+"type": "segment",
+"title": "Ar-Ra'd 27 — Mereka minta tanda lagi; Allah menyesatkan siapa yang Dia kehendaki dan memberi petunjuk kepada yang kembali",
+"ref": "Ar-Ra'd (page_id 4660–4661) · At-Tahrir wa at-Tanwir juz 13",
+"ayat": [
+"وَيَقُولُ الَّذِينَ كَفَرُوا لَوْلَا أُنْزِلَ عَلَيْهِ آيَةٌ مِنْ رَبِّهِ قُلْ إِنَّ اللَّهَ يُضِلُّ مَنْ يَشَاءُ وَيَهْدِي إِلَيْهِ مَنْ أَنَابَ (27)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Ayat 27.** \"Orang-orang kafir berkata: Mengapa tidak diturunkan kepadanya suatu tanda dari Tuhannya? Katakanlah: Sungguh Allah menyesatkan siapa yang Dia kehendaki dan memberi petunjuk kepada-Nya orang yang kembali (anaba).\" Ibnu Asyur: ini mengulang ucapan mereka di ayat 7, seperti pembicara yang mengulang satu kata lalu melanjutkan bagian yang tertinggal. Setelah panjang menjelaskan bahwa Allah mampu menyegerakan azab tetapi hikmah-Nya menunda, surat kembali ke pokok: Al-Qur'an adalah tanda dan bukti kebenaran Rasul. Jawaban \"Allah menyesatkan\" adalah kalimat takjub atas parahnya kesesatan mereka, padahal sebab petunjuk sudah jelas. Di bawah ketakjuban itu ada tiga makna: bukti kebenaran sudah terang tetapi akal mereka rusak; tanda indrawi sudah datang kepada umat lain dan mereka tetap kafir (Al-Isra 59); dan sebab ketidakimanan mereka tersembunyi dan hanya Allah yang tahu, sedangkan sebagiannya diisyaratkan oleh lawannya, \"kembali\" (anaba). *Inabah* aslinya kembali; di sini berarti mengakui kebenaran ketika dalilnya tampak, lawan dari berpaling. *(Soal hidayah dan kehendak Allah ini penuturan Ibnu Asyur; ia menegaskan sebab-sebab kesesatan ada pada kesombongan mereka.)*"
+}
+],
+"notes": [
+"Tema 'Allah menyesatkan siapa yang Dia kehendaki' disajikan Ibnu Asyur bersama sebab kesombongan mereka."
+]
+},
+{
+"type": "segment",
+"title": "Ar-Ra'd 28–29 — Hati tenang dengan mengingat Allah; kabar gembira bagi yang beriman dan beramal saleh",
+"ref": "Ar-Ra'd (page_id 4662–4663) · At-Tahrir wa at-Tanwir juz 13",
+"ayat": [
+"الَّذِينَ آمَنُوا وَتَطْمَئِنُّ قُلُوبُهُمْ بِذِكْرِ اللَّهِ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ (28)",
+"الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ طُوبَى لَهُمْ وَحُسْنُ مَآبٍ (29)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Ayat 28–29.** \"(Yaitu) orang-orang yang beriman, dan hati mereka menjadi tenteram dengan mengingat Allah. Ingatlah, hanya dengan mengingat Allah hati menjadi tenteram. Orang-orang yang beriman dan beramal saleh, bagi mereka *thuba* dan tempat kembali yang baik.\" Ibnu Asyur: kalimat ini menjadi lawan keadaan orang yang disesatkan; tanda mereka ialah hati yang tak tenteram dengan Al-Qur'an. Ketenteraman (ithmi'nan) dipinjam untuk keyakinan tanpa ragu, karena ragu seperti guncang. \"Dzikir Allah\" bisa berarti rasa takut dan pengawasan kepada Allah dengan berhenti di perintah dan larangan-Nya, atau Al-Qur'an (az-Zukhruf 44; Az-Zumar 22–23), atau dzikir dengan lisan karena menggerakkannya menyadarkan hati. Kata kerja masa kini memberi arti ketenteraman yang terus diperbarui. Kata \"ingatlah\" menarik perhatian, dan \"hati\" bersifat umum sehingga ini penutup yang menyeluruh; secara halus ia memanggil yang masih kufur agar ikut tenteram. *Thuba* berasal dari *thaba* (baik), artinya kebaikan sempurna, yaitu ketenteraman di dunia dan nikmat kekal di akhirat. \"Ma'ab\" (tempat kembali) pas karena ruh berasal dari urusan Allah, alam malakut, sehingga kembali ke alam abadi adalah kembali ke asalnya. *(Pernyataan tentang asal ruh ini penuturan Ibnu Asyur sebagai penjelasan bahasa; tidak dijadikan rukun akidah.)* Ini lawan dari \"tempat yang buruk\" bagi musyrik."
+}
+],
+"notes": [
+"Dzikir bisa bermakna Al-Qur'an atau dzikir lisan; Ibnu Asyur membuka ketiga kemungkinan."
+]
+},
+{
+"type": "segment",
+"title": "Ar-Ra'd 30 — Demikian Kami mengutusmu pada umat yang telah didahului umat-umat",
+"ref": "Ar-Ra'd (page_id 4664–4667) · At-Tahrir wa at-Tanwir juz 13",
+"ayat": [
+"كَذَلِكَ أَرْسَلْنَاكَ فِي أُمَّةٍ قَدْ خَلَتْ مِنْ قَبْلِهَا أُمَمٌ لِتَتْلُوَ عَلَيْهِمُ الَّذِي أَوْحَيْنَا إِلَيْكَ وَهُمْ يَكْفُرُونَ بِالرَّحْمَنِ قُلْ هُوَ رَبِّي لَا إِلَهَ إِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَإِلَيْهِ مَتَابِ (30)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Ayat 30.** \"Demikianlah Kami mengutus engkau kepada suatu umat yang sebelumnya telah berlalu umat-umat, agar engkau membacakan kepada mereka apa yang Kami wahyukan kepadamu, padahal mereka kafir kepada Ar-Rahman. Katakanlah: Dialah Tuhanku, tidak ada tuhan selain Dia; kepada-Nya aku bertawakal dan kepada-Nya aku bertobat.\" Ibnu Asyur: ini jawaban sebenarnya atas permintaan mukjizat; \"demikian\" berarti pengutusan yang jelas, sama dengan pengutusan para rasul sebelumnya (seperti Al-Ahqaf 9; Al-Furqan 20). Tujuannya \"membacakan\" Al-Qur'an, bukan menampilkan keajaiban, dan itulah mukjizatnya (seperti Al-'Ankabut 51); ia kembali mengutip hadits bahwa mukjizat yang diberikan kepadanya adalah wahyu ⚠️. \"Telah berlalu umat-umat\" juga mengancam mereka dengan nasib umat terdahulu. Kata ganti \"mereka kafir\" kembali kepada musyrik, bukan seluruh umat, karena ada mukmin di dalamnya."
+},
+{
+"t": "p",
+"x": "Allah memakai nama \"Ar-Rahman\" karena kekufuran mereka paling keras terhadap nama ini (Al-Furqan 60). Ibnu Asyur menyebut riwayat Muqatil dan Ibnu Juraij bahwa ayat ini turun pada Perjanjian Hudaibiyah ketika Suhail menolak \"Ar-Rahman\" ⚠️, lalu menilai hal itu jauh karena surat ini Makkiyah; ia juga menyebut riwayat Ibnu Abbas tentang Quraisy yang menolak sujud kepada Ar-Rahman ⚠️. Perintah \"Dialah Tuhanku\" membantah dua kekufuran: menolak tauhid dan menolak nama Ar-Rahman. \"Kepada-Nya aku bertawakal dan bertobat\": didahulukan untuk pembatasan; tawakal karena Dia satu-satunya Rabb, bertobat karena sifat Rahman-Nya mengharap diterimanya tobat. *Matab* adalah tobat; huruf ya dihilangkan dengan kasrah sebagai penanda."
+}
+],
+"notes": [
+"Riwayat Hudaibiyah dan riwayat Ibnu Abbas hanya ⚠️; Ibnu Asyur sendiri menilai Hudaibiyah jauh dari kemungkinan."
+]
+},
+{
+"type": "segment",
+"title": "Ar-Ra'd 31 — Andai ada Al-Qur'an yang menggerakkan gunung; bukankah mukmin yakin Allah mampu memberi petunjuk semua",
+"ref": "Ar-Ra'd (page_id 4667–4672) · At-Tahrir wa at-Tanwir juz 13",
+"ayat": [
+"وَلَوْ أَنَّ قُرْآنًا سُيِّرَتْ بِهِ الْجِبَالُ أَوْ قُطِّعَتْ بِهِ الْأَرْضُ أَوْ كُلِّمَ بِهِ الْمَوْتَى بَلْ لِلَّهِ الْأَمْرُ جَمِيعًا أَفَلَمْ يَيْأَسِ الَّذِينَ آمَنُوا أَنْ لَوْ يَشَاءُ اللَّهُ لَهَدَى النَّاسَ جَمِيعًا وَلَا يَزَالُ الَّذِينَ كَفَرُوا تُصِيبُهُمْ بِمَا صَنَعُوا قَارِعَةٌ أَوْ تَحُلُّ قَرِيبًا مِنْ دَارِهِمْ حَتَّى يَأْتِيَ وَعْدُ اللَّهِ إِنَّ اللَّهَ لَا يُخْلِفُ الْمِيعَادَ (31)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Ayat 31.** \"Dan kalau ada suatu bacaan yang dengannya gunung-gunung dapat digerakkan, atau bumi terbelah, atau orang mati diajak bicara (tentu itulah Al-Qur'an ini). Tetapi segala urusan milik Allah. Maka tidakkah orang-orang yang beriman tahu bahwa seandainya Allah menghendaki, niscaya Dia memberi petunjuk kepada semua manusia? Dan orang-orang kafir senantiasa ditimpa bencana karena perbuatan mereka, atau bencana itu turun dekat tempat tinggal mereka, sampai datang janji Allah. Sungguh Allah tidak menyalahi janji.\" Ibnu Asyur: jawab \"lau\" dihilangkan, artinya andai ada kitab semacam itu, tentu Al-Qur'an ini; tetapi memang bukan sifat kitab-kitab Allah. Ini sindiran bagi mereka: justru tak beriman pada petunjuknya. Mengapa tiga hal ini (gunung, bumi, orang mati)? Ia mengutip riwayat Al-Wahidi dan Ath-Thabari dari Ibnu Abbas tentang pemuka Quraisy yang meminta Nabi ﷺ menggeser gunung Mekah agar tanah luas, mendekatkan Syam, atau menghidupkan Qushay untuk berbicara ⚠️, dan bahwa ini kata-kata olok-olok. *Quthi'at bihi al-ardh* artinya jarak perjalanan dipotong (An'am 94)."
+},
+{
+"t": "p",
+"x": "\"Tetapi segala urusan milik Allah\": bukan sifat Al-Qur'an atau siapa pun mengadakan keajaiban yang diminta, tetapi Allah yang menciptakan. Dijawab dengan gaya hikmah (ucapan Al-Hajjaj dan Al-Qaba'tsari tentang \"al-adham\" disebut sebagai perumpamaan, hanya dirujuk). Lalu pertanyaan ingkar: apakah mukmin belum yakin (ya'asu = yakin dan tahu) bahwa seandainya Allah menghendaki, niscaya semua manusia diberi petunjuk? Ini penguat ayat 27. Ibnu Asyur menyebut makna *ya'asu* sebagai \"tahu\" disebut dalam bahasa Hawazin atau Nakha' ⚠️, tetapi tidak perlu dipaksakan. Terakhir, ancaman: orang kafir akan terus ditimpa *qari'ah* (bencana mendadak) karena perbuatan mereka, atau bencana itu turun dekat rumah mereka sehingga mereka ketakutan, hingga datang janji Allah (Badar atau Fathu Makkah). *Qari'ah* aslinya mengetuk; makna sebenarnya kejutan; dalam ayat ini bukan perang, sehingga tak menjadi bukti ayat ini Madaniyyah. Ia menduga ayat ini turun saat Quraisy ditimpa kelaparan tujuh tahun ⚠️ (rujukan Al-Baqarah 155)."
+}
+],
+"notes": [
+"Riwayat sebab turun dan tahun-tahun kelaparan hanya ⚠️. Penjelasan 'tahu' bagi ya'asu mengikuti Ibnu Asyur."
+]
+},
+{
+"type": "segment",
+"title": "Ar-Ra'd 32 — Rasul-rasul sebelum engkau juga diolok-olok",
+"ref": "Ar-Ra'd (page_id 4672–4673) · At-Tahrir wa at-Tanwir juz 13",
+"ayat": [
+"وَلَقَدِ اسْتُهْزِئَ بِرُسُلٍ مِنْ قَبْلِكَ فَأَمْلَيْتُ لِلَّذِينَ كَفَرُوا ثُمَّ أَخَذْتُهُمْ فَكَيْفَ كَانَ عِقَابِ (32)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Ayat 32.** \"Sungguh rasul-rasul sebelum engkau pun telah diperolok-olokkan, lalu Aku menangguhkan (azab) bagi orang-orang kafir, kemudian Aku menyiksa mereka. Maka bagaimana siksa-Ku?\" Ibnu Asyur: ayat ini menyambung permintaan mukjizat tadi, dan menjadi hiburan bagi Nabi ﷺ dan mukmin sekaligus ancaman bagi musyrik. Ia mencontohkan olok-olok kaum Nuh, 'Ad terhadap Hud, Tsamud terhadap Shalih, kaum Syu'aib, dan Fir'aun terhadap Musa (Hud 38, Asy-Syu'ara 187, Al-A'raf 66, Hud 87, Az-Zukhruf 52). *Imla'* berarti menangguhkan dalam waktu yang panjang (Al-A'raf 182). Pertanyaan \"bagaimana siksa-Ku\" bernada takjub. Pemakaian *'iqab* tanpa huruf ya mengikuti pola *matab* (ayat 30). Ayat 31 menyebut kemungkinan *tahullu* ditujukan kepada Nabi ﷺ yang mendatangi mereka bersama pasukan, dan *wa'dullah* artinya yang dijanjikan, seperti hari Badar, Hunain, dan Fathu Makkah ⚠️."
+}
+],
+"notes": [
+"Rujukan tiga peristiwa kemenangan itu penafsiran Ibnu Asyur atas 'janji Allah' pada ayat 31."
+]
+},
+{
+"type": "segment",
+"title": "Ar-Ra'd 33 — Apakah Dia yang menegakkan setiap jiwa dengan apa yang diperbuatnya sama dengan sekutu?",
+"ref": "Ar-Ra'd (page_id 4673–4679) · At-Tahrir wa at-Tanwir juz 13",
+"ayat": [
+"أَفَمَنْ هُوَ قَائِمٌ عَلَى كُلِّ نَفْسٍ بِمَا كَسَبَتْ وَجَعَلُوا لِلَّهِ شُرَكَاءَ قُلْ سَمُّوهُمْ أَمْ تُنَبِّئُونَهُ بِمَا لَا يَعْلَمُ فِي الْأَرْضِ أَمْ بِظَاهِرٍ مِنَ الْقَوْلِ بَلْ زُيِّنَ لِلَّذِينَ كَفَرُوا مَكْرُهُمْ وَصُدُّوا عَنِ السَّبِيلِ وَمَنْ يُضْلِلِ اللَّهُ فَمَا لَهُ مِنْ هَادٍ (33)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Ayat 33.** \"Maka apakah (Tuhan) yang berdiri mengawasi setiap jiwa atas apa yang diperbuatnya (sama dengan yang bukan demikian)? Namun mereka menjadikan sekutu bagi Allah. Katakanlah: Sebutkanlah nama mereka! Atau kamu hendak memberi tahu-Nya sesuatu yang tidak Dia ketahui di bumi, atau sekadar ucapan yang tampak (kosong)? Bahkan dihiasi bagi orang-orang kafir tipu daya mereka, dan mereka dihalangi dari jalan (yang benar). Barang siapa disesatkan Allah, tidak ada baginya pemberi petunjuk.\" Ibnu Asyur: ini kalimat tanya ingkar yang kata kerjanya dihilangkan. Maksudnya: apakah Dia yang mengawasi setiap jiwa dan semua urusannya (penciptaan, ajal, rezeki, ilmu atas amalnya) sama dengan sekutu-sekutu itu? Mereka sendiri mengakui hanya Allah pengatur; tetapi tak menjaga pengakuan itu dalam ibadah. *Qa'im* berarti pengawas yang mencakup menjaga, mengekalkan, memberi; juga mengandung ilmu atas keadaan tiap jiwa, sehingga ada isyarat kabar gembira bagi yang baik dan ancaman bagi yang buruk (Al-Nahl 97; An-Nur 55)."
+},
+{
+"t": "p",
+"x": "\"Katakanlah: sebutkan nama mereka\": bukan perintah sungguhan; maksudnya silakan sebut mereka sekutu, mereka tidak punya apa pun selain nama (Yusuf 40; An-Najm 23), tanda sepelenya klaim mereka. Lalu \"atau kamu memberi tahu-Nya sesuatu yang tak Dia ketahui di bumi\": sesuatu yang tak diketahui Allah berarti tak ada; ia menekankan \"di bumi\" untuk menertawakan mereka. \"Atau sekadar ucapan yang tampak\" ia pahami sebagai ucapan kosong yang akan lenyap, bukan \"jelas\" (syair Abu Dzu'aib dan Sabrah hanya dirujuk). Lalu \"dihiasi bagi mereka tipu daya mereka\": para pemuka kekafiran seperti 'Amr bin Luhay menghiasi penyembahan berhala di mata orang Arab sebagai kebenaran dan manfaat, padahal tujuan mereka menjadi pemimpin. Ibnu Asyur merangkum enam gaya bantahan di ayat ini, termasuk qiyas yang batal, nama tanpa hakikat, dan tipu daya. Qira'at: *shuddu* dengan fathah (jumhur) atau dhammah pada huruf shad (Ashim, Hamzah, Al-Kisa'i, Khalaf)."
+}
+],
+"notes": [
+"Pemaknaan 'zhahir min al-qaul' dan penyebutan 'Amr bin Luhay adalah penafsiran Ibnu Asyur; syair hanya dirujuk."
+]
+},
+{
+"type": "segment",
+"title": "Ar-Ra'd 34–35 — Azab di dunia dan akhirat; sifat surga yang dijanjikan bagi orang bertakwa",
+"ref": "Ar-Ra'd (page_id 4679–4681) · At-Tahrir wa at-Tanwir juz 13",
+"ayat": [
+"لَهُمْ عَذَابٌ فِي الْحَيَاةِ الدُّنْيَا وَلَعَذَابُ الْآخِرَةِ أَشَقُّ وَمَا لَهُمْ مِنَ اللَّهِ مِنْ وَاقٍ (34)",
+"مَثَلُ الْجَنَّةِ الَّتِي وُعِدَ الْمُتَّقُونَ تَجْرِي مِنْ تَحْتِهَا الْأَنْهَارُ أُكُلُهَا دَائِمٌ وَظِلُّهَا تِلْكَ عُقْبَى الَّذِينَ اتَّقَوْا وَعُقْبَى الْكَافِرِينَ النَّارُ (35)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Ayat 34.** \"Bagi mereka azab dalam kehidupan dunia, dan sungguh azab akhirat lebih berat; dan mereka tak punya pelindung dari (azab) Allah.\" Ibnu Asyur: ini kelanjutan ancaman ayat 31 dan 33. Azab dunia berupa pembunuhan, kehinaan, dan tawanan; azab akhirat lebih berat. *Waqin* berarti penghalang dari bahaya, dan \"dari Allah\" berarti dari azab-Nya."
+},
+{
+"t": "p",
+"x": "**Ayat 35.** \"Perumpamaan surga yang dijanjikan kepada orang-orang bertakwa: mengalir sungai-sungai di bawahnya, buahnya tak putus dan naungannya (pun begitu). Itulah kesudahan orang-orang yang bertakwa, dan kesudahan orang-orang kafir adalah neraka.\" Ibnu Asyur: ayat ini mengait ke ayat 29 dan menjadi lawan ayat 34. *Matsal* di sini berarti sifat yang menakjubkan. Naungan yang kekal adalah kiasan bagi pepohonan yang rimbun saling berpilin sehingga matahari tak menembus (An-Naba 16). \"Itulah kesudahan\" menunjuk surga yang sudah dikenal sifatnya pada ayat 20–24. Orang bertakwa ialah mukmin saleh; tingkat paling awal takwa adalah iman. \"Kesudahan orang kafir adalah neraka\" ia sebut sebagai bentuk *musyakalah* (penyesuaian kata) dengan kesudahan yang baik."
+}
+],
+"notes": [
+"Ayat 35 hanya menyebut sifat surga secara ringkas; Ibnu Asyur tidak menambah rincian di luar teks."
+]
+},
+{
+"type": "segment",
+"title": "Ar-Ra'd 36 — Ahli kitab yang bergembira dengan Al-Qur'an dan golongan yang menolak sebagiannya",
+"ref": "Ar-Ra'd (page_id 4681–4683) · At-Tahrir wa at-Tanwir juz 13",
+"ayat": [
+"وَالَّذِينَ آتَيْنَاهُمُ الْكِتَابَ يَفْرَحُونَ بِمَا أُنْزِلَ إِلَيْكَ وَمِنَ الْأَحْزَابِ مَنْ يُنْكِرُ بَعْضَهُ قُلْ إِنَّمَا أُمِرْتُ أَنْ أَعْبُدَ اللَّهَ وَلَا أُشْرِكَ بِهِ إِلَيْهِ أَدْعُو وَإِلَيْهِ مَآبِ (36)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Ayat 36.** \"Dan orang-orang yang telah Kami berikan kitab bergembira dengan apa yang diturunkan kepadamu, dan di antara golongan-golongan (al-ahzab) ada yang mengingkari sebagiannya. Katakanlah: Aku hanya diperintah menyembah Allah dan tidak mempersekutukan-Nya. Kepada-Nya aku menyeru, dan kepada-Nya tempat kembaliku.\" Ibnu Asyur: setelah menyebut keadaan musyrik, surat memuji sebagian ahli kitab dalam sambutan mereka terhadap Al-Qur'an. Dua kelompok: yang membenarkan dan bergembira (seperti Waraqah bin Naufal dari kalangan Nasrani; juga yang disebut di Al-Ma'idah 83), dan yang tidak, yaitu kebanyakan Yahudi dan Nasrani yang jauh dari Mekah; mereka baru menolak setelah tahu dakwah Islam bersifat umum. Pemilihan kata \"bergembira\" (bukan \"beriman\") ia sesuaikan dengan pandangan bahwa surat ini Makkiyah, turun sebelum Abdullah bin Salam dan Salman masuk Islam; jika ayat ini Madaniyyah, tidak ada masalah. Siapa yang dimaksud \"yang diberi kitab\"? Mereka yang menerima kitab dengan sempurna dan bebas fanatik serta dengki (Al-Baqarah 121). \"Al-ahzab\" ialah golongan-golongan ahli kitab; yang mengingkari sebagian mungkin pemimpin cerdik mereka yang melihat Al-Qur'an membatalkan pokok akidah mereka, seperti penghambaan Isa dan kenabian Isa menurut Yahudi. *(Ini penuturan Ibnu Asyur tentang kelompok yang dimaksud; tidak dijadikan penilaian terhadap seluruh pemeluk agama tertentu.)*"
+},
+{
+"t": "p",
+"x": "Lalu perintah \"katakan: aku hanya diperintah menyembah Allah\": jawaban bagi kedua pihak, sama dengan Ali 'Imran 64. Yang gembira ditambah gembiranya, yang menolak sebagian diminta mengambil bagian yang tidak ditolaknya, yakni tidak mempersekutukan Allah. Susunannya bertahap: \"menyembah Allah\" yang tak diperselisihkan, lalu \"tidak mempersekutukan\" yang menyindir musyrik dan secara halus keyakinan ketuhanan Isa. \"Kepada-Nya aku menyeru dan kepada-Nya tempat kembali\" menjelaskan bahwa perintah itu mengandung dakwah."
+}
+],
+"notes": [
+"Pembagian ahli kitab ke dalam dua kelompok adalah tafsir Ibnu Asyur, bukan hukum atas orang tertentu."
+]
+},
+{
+"type": "segment",
+"title": "Ar-Ra'd 37 — Al-Qur'an sebagai hukum (hikmah) berbahasa Arab, dan peringatan agar tak mengikuti hawa nafsu mereka",
+"ref": "Ar-Ra'd (page_id 4684–4686) · At-Tahrir wa at-Tanwir juz 13",
+"ayat": [
+"وَكَذَلِكَ أَنْزَلْنَاهُ حُكْمًا عَرَبِيًّا وَلَئِنِ اتَّبَعْتَ أَهْوَاءَهُمْ بَعْدَ مَا جَاءَكَ مِنَ الْعِلْمِ مَا لَكَ مِنَ اللَّهِ مِنْ وَلِيٍّ وَلَا وَاقٍ (37)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Ayat 37.** \"Dan demikianlah Kami turunkan Al-Qur'an sebagai hukum (hikmah) dalam bahasa Arab. Dan sungguh jika engkau mengikuti keinginan mereka setelah datang ilmu kepadamu, tidak ada bagimu dari Allah pelindung dan penjaga.\" Ibnu Asyur: setelah menyebut sambutan ahli kitab, ayat ini beralih ke orang Arab, dengan sindiran bahwa sebenarnya merekalah yang paling berhak menyambut Al-Qur'an yang turun dalam bahasa mereka. \"Hukm\" di sini berarti hikmah (Maryam 12), sehingga Al-Qur'an punya dua kesempurnaan: makna (hikmah) dan lafaz (bahasa Arab yang paling fasih dan mudah; Asy-Syu'ara 192–195). Penggunaan bahasa mereka juga nikmat dan kehormatan, \"di dalamnya ada sebutan kalian\" (Al-Anbiya 10); ia mengutip penafsiran Malik: bertahannya sebutan mereka ⚠️."
+},
+{
+"t": "p",
+"x": "Lalu peringatan keras kepada Nabi ﷺ: \"jika engkau mengikuti keinginan mereka\" (bisa berupa mengabulkan permintaan mukjizat di luar Al-Qur'an, atau mengikuti agama mereka) \"tak ada pelindung maupun penjaga bagimu dari Allah\", ucapan itu kiasan bagi hukuman. Maksudnya bukan bahwa Nabi ﷺ akan melakukannya, tetapi menegaskan kaum muslimin agar tidak condong kepada tipu daya musyrik dan membuat mereka putus asa meminta tanda sesuai selera (seperti Az-Zumar 65). *Wali* ialah penolong dan *waqin* ialah pembela."
+}
+],
+"notes": [
+"Kalimat peringatan kepada Nabi ﷺ bersifat pengajaran, bukan tuduhan; Ibnu Asyur menegaskannya sebagai pengetatan bagi umat."
+]
+},
+{
+"type": "segment",
+"title": "Ar-Ra'd 38 — Rasul-rasul sebelummu punya istri dan keturunan; tak ada mukjizat kecuali dengan izin Allah",
+"ref": "Ar-Ra'd (page_id 4686–4688) · At-Tahrir wa at-Tanwir juz 13",
+"ayat": [
+"وَلَقَدْ أَرْسَلْنَا رُسُلًا مِنْ قَبْلِكَ وَجَعَلْنَا لَهُمْ أَزْوَاجًا وَذُرِّيَّةً وَمَا كَانَ لِرَسُولٍ أَنْ يَأْتِيَ بِآيَةٍ إِلَّا بِإِذْنِ اللَّهِ لِكُلِّ أَجَلٍ كِتَابٌ (38)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Ayat 38.** \"Dan sungguh Kami telah mengutus rasul-rasul sebelum engkau, dan Kami berikan kepada mereka istri-istri dan keturunan. Tidak patut bagi seorang rasul mendatangkan suatu tanda kecuali dengan izin Allah. Bagi setiap masa ada ketetapan tertulis.\" Ibnu Asyur: ayat ini kembali membantah tuntutan mukjizat, dengan menegaskan bahwa rasul tak membawa tanda kecuali atas izin Allah, bukan menurut usul kaumnya. Di dalamnya diselipkan penghapusan syubhat: sebagian orang mencela kenabian Muhammad ﷺ karena menikah. Ia menyebut keterangan Al-Baghawi bahwa orang Yahudi atau musyrik berkata orang ini hanya sibuk dengan perempuan ⚠️, tetapi karena surat Makkiyah, yang berkata pastilah musyrik. Ia juga mencatat bahwa Nabi ﷺ menikahi Khadijah dan Saudah di Mekah. Syubhat ini juga dipakai misionaris Nasrani untuk menaikkan Isa atas Muhammad dengan alasan Isa tak menikah. Ibnu Asyur menjawab: itu hanya hal mubah yang tak menjadi ukuran keutamaan; keutamaan terletak pada kesempurnaan amal; dan tak ada yang tahu hikmah Isa tak menikah, mungkin seperti Yahya yang *hashur*. Ia menegaskan sifat *hashur* pada Yahya bukan dimaksudkan sebagai keutamaan, tetapi pemberitahuan kepada Zakariya bahwa Yahya tak berketurunan agar ia tahu doanya dikabulkan. *(Ini penjelasan dan dugaan Ibnu Asyur, bukan penetapan sejarah yang pasti.)* Banyak rasul beristri dan berketurunan (Nuh, Ibrahim, Luth, Musa, Daud, Sulaiman). \"Izin Allah\" berarti izin pengadaan (takwin) dan pemberitahuan bahwa tanda akan terjadi."
+}
+],
+"notes": [
+"Penjelasan tentang Isa dan Yahya adalah dugaan Ibnu Asyur; riwayat Al-Baghawi hanya ⚠️."
+]
+},
+{
+"type": "segment",
+"title": "Ar-Ra'd 39 — Allah menghapus dan menetapkan apa yang Dia kehendaki; di sisi-Nya Ummul Kitab",
+"ref": "Ar-Ra'd (page_id 4688–4693) · At-Tahrir wa at-Tanwir juz 13",
+"ayat": [
+"يَمْحُو اللَّهُ مَا يَشَاءُ وَيُثْبِتُ وَعِنْدَهُ أُمُّ الْكِتَابِ (39)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Ayat 39.** \"Allah menghapus apa yang Dia kehendaki dan menetapkan (apa yang Dia kehendaki), dan di sisi-Nya ada Ummul Kitab.\" Ibnu Asyur: ayat ini menyimpulkan bahwa setiap hal punya ajal, termasuk saat datangnya tanda dan azab. Tertundanya ancaman tidak berarti ancaman itu dusta (Al-'Ankabut 53; Al-Anfal 32). \"Ajal\" ialah waktu yang telah ditentukan; \"kitab\" kiasan untuk penetapan yang rapi. Lalu \"menghapus dan menetapkan\" agar manusia tidak putus asa: tobat diterima. *Mahw* ialah menghilangkan, dan dipakai majaz untuk mengubah keadaan, kabar, dan kewajiban; *itsbat* ialah menetapkan atau membiarkan. Makna ayat luas: Allah menghapus sebagian yang ada dan mengekalkan sebagian; memaafkan sebagian ancaman dan menetapkan sebagian; menghapus (naskh) sebagian hukum dan mengekalkan sebagian. Semuanya tampak dari hikmah, ilmu, dan kuasa-Nya. Apa yang dihapus dan ditetapkan sengaja tak disebutkan agar akal merenungkannya. Misalnya Allah mengilhamkan tobat kepada pendosa sehingga ancaman terhapus; seperti penjahat perang yang bertobat sebelum tertangkap diterima kembali; atau musuh jadi sahabat (Hindun binti 'Utbah ⚠️). Ia mencatat Allah menghapus ancaman terhadap sisa penduduk Mekah ketika Fathu Makkah sehingga pedang diangkat."
+},
+{
+"t": "p",
+"x": "Lalu *Ummul Kitab*. Ibnu Asyur menimbang beberapa kemungkinan: (1) yang ada di Ummul Kitab tidak dapat dihapus, lawan dari yang dihapus dan ditetapkan; (2) ia adalah rincian yang dihapus dan ditetapkan itu sendiri, hanya ada di sisi Allah dan tak seorang pun tahu; (3) ia adalah kitab ajal pada \"bagi setiap ajal ada kitab\"; atau (4) ia ilmu Allah, bahwa sesuatu akan dihapus atau ditetapkan, sehingga tak ada yang mengejutkan-Nya. *Ummu* di sini berarti asal, seperti ibu bagi anak. Ia mengutip hadits sahih tentang orang yang beramal penghuni surga hingga tinggal sehasta lalu ketetapan mendahuluinya ⚠️. Ia juga menyebut riwayat Ibnu Umar, Mujahid, dan Ibnu Abbas bahwa yang tidak terhapus adalah kebahagiaan, kesengsaraan, dan kematian ⚠️, serta riwayat dari Umar dan Ibnu Mas'ud yang menunjukkan keduanya dapat berubah ⚠️. Ia mencatat ada pendapat Al-Asy'ari dan Al-Maturidi tentang itu. *(Perdebatan akidah ini penuturan Ibnu Asyur; kitab akidah memberi rincian dan tidak untuk fatwa.)* Qira'at: *yutsbit* dengan tasydid (jumhur) atau ringan (Ibnu Katsir, Abu 'Amr, 'Ashim, Ya'qub)."
+}
+],
+"notes": [
+"Hadits dan atsar tentang takdir hanya ⚠️. Ayat ini sering dikutip untuk topik takdir; Ibnu Asyur menimbang beberapa makna, bukan satu."
+]
+},
+{
+"type": "segment",
+"title": "Ar-Ra'd 40 — Tugasmu menyampaikan; hisab di tangan Kami",
+"ref": "Ar-Ra'd (page_id 4694–4695) · At-Tahrir wa at-Tanwir juz 13",
+"ayat": [
+"وَإِنْ مَا نُرِيَنَّكَ بَعْضَ الَّذِي نَعِدُهُمْ أَوْ نَتَوَفَّيَنَّكَ فَإِنَّمَا عَلَيْكَ الْبَلَاغُ وَعَلَيْنَا الْحِسَابُ (40)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Ayat 40.** \"Dan jika Kami perlihatkan kepadamu sebagian dari (azab) yang Kami ancamkan kepada mereka, atau Kami wafatkan engkau, maka sesungguhnya tugasmu hanya menyampaikan, dan Kami-lah yang menghisab.\" Ibnu Asyur: ayat ini bersambung ke \"Allah menghapus dan menetapkan\": Nabi ﷺ tak diperintahkan sibuk menunggu kapan ancaman jatuh; ia penyampai dan hisab milik Allah, baik beliau menyaksikannya maupun tidak. \"Sebagian\" memberi isyarat bahwa beliau akan melihat sebagian. Ancaman tetap turun walau tertunda, dan agama ini berlanjut setelah wafat beliau, sebab jika ancamannya saja terjadi sesudah wafat, tentu syariat yang menjadi sebab ancaman lebih lagi. Ia mencatat bahwa Allah memperlihatkan sebagian ancaman pada Badar, Fathu Makkah, dan Hunain, dan tidak memperlihatkan sebagian lain seperti pembalasan atas kaum murtad (misalnya pengikut Musailamah) ⚠️. \"Hanya\" membatasi tugas pada penyampaian, bukan menurunkan mukjizat atau menyegerakan azab. Penggabungan \"in\" dan \"ma\" serta nun penegas hanya untuk penguatan yang sangat."
+}
+],
+"notes": [
+"Rujukan ke peristiwa murtad dan peperangan hanya penjelasan Ibnu Asyur."
+]
+},
+{
+"type": "segment",
+"title": "Ar-Ra'd 41 — Kami mendatangi bumi dan mengurangi dari tepi-tepinya; tak ada yang mengubah hukum-Nya",
+"ref": "Ar-Ra'd (page_id 4695–4698) · At-Tahrir wa at-Tanwir juz 13",
+"ayat": [
+"أَوَلَمْ يَرَوْا أَنَّا نَأْتِي الْأَرْضَ نَنْقُصُهَا مِنْ أَطْرَافِهَا وَاللَّهُ يَحْكُمُ لَا مُعَقِّبَ لِحُكْمِهِ وَهُوَ سَرِيعُ الْحِسَابِ (41)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Ayat 41.** \"Tidakkah mereka melihat bahwa Kami mendatangi bumi dan mengurangi dari tepi-tepinya? Allah menetapkan hukum, tidak ada yang dapat menolak ketetapan-Nya, dan Dia sangat cepat hisab-Nya.\" Ibnu Asyur: ayat ini mengingatkan pendusta bahwa tanda-tanda kemenangan Nabi ﷺ sudah tampak, agar mereka tak mengira azab itu lambat atau tak akan terjadi; sekaligus kabar gembira bagi Nabi ﷺ agar tak putus asa melihat pertolongan Allah. Pertanyaan bernada ingkar, dan penglihatannya bisa dengan mata atau pengetahuan. \"Bumi\" bisa berarti penduduknya (seperti \"tanyalah desa\", Yusuf 82), karena yang berkurang adalah manusia di atasnya. Banyak mufasir menafsirkan \"bumi\" sebagai tanah kaum Quraisy yang makin berkurang karena dikuasai kaum Muslim, sehingga mereka menganggap ayat ini Madaniyyah dan surat ini Madaniyyah; jika Madaniyyah, \"tepi-tepi\" dapat diartikan dua sisi tanah Arab: Mekah di sisi Yaman dan Madinah di sisi Syam, dan jumlah kafir terus berkurang hingga Madinah dan kemudian Mekah murni Islam setelah Fathu Makkah. Ibnu Asyur menyatakan bahwa apa pun tafsir, sebab, dan tempat turunnya, ayat ini ancaman bahwa mereka menuju kehancuran dan bukan pemenang (Al-Anbiya 44 bernada serupa; Muhammad 18). Ini juga penundaan sebagai kesempatan bagi mereka memperbaiki diri. *(Penilaian Makkiyah-Madaniyyah di sini termasuk ijtihad Ibnu Asyur.)*"
+},
+{
+"t": "p",
+"x": "\"Allah menetapkan hukum, tak ada yang menolak\" adalah inti: ancaman yang telah ditetapkan tak bisa dibatalkan siapa pun, entah sekutu, pemberi syafaat, atau penebus. *Mu'aqqib* ialah yang menyusul dan membatalkan karya orang. Penyebutan nama \"Allah\" kembali setelah kata \"Kami\" menambah wibawa dan menjadikan kalimat itu seperti hikmah yang berdiri sendiri. \"Cepat hisab\": penundaan seberapa pun lama tetap cepat karena kepastian terjadinya."
+}
+],
+"notes": [
+"Status Makkiyah atau Madaniyyah ayat ini diperdebatkan; Ibnu Asyur tidak menjadikannya alasan mengubah status surat."
+]
+},
+{
+"type": "segment",
+"title": "Ar-Ra'd 42 — Orang-orang sebelum mereka pun berbuat makar; semua makar milik Allah",
+"ref": "Ar-Ra'd (page_id 4698–4699) · At-Tahrir wa at-Tanwir juz 13",
+"ayat": [
+"وَقَدْ مَكَرَ الَّذِينَ مِنْ قَبْلِهِمْ فَلِلَّهِ الْمَكْرُ جَمِيعًا يَعْلَمُ مَا تَكْسِبُ كُلُّ نَفْسٍ وَسَيَعْلَمُ الْكُفَّارُ لِمَنْ عُقْبَى الدَّارِ (42)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Ayat 42.** \"Dan sungguh orang-orang sebelum mereka telah berbuat makar, tetapi semua makar milik Allah. Dia mengetahui apa yang diusahakan setiap jiwa, dan orang-orang kafir kelak akan tahu bagi siapa kesudahan yang baik.\" Ibnu Asyur: ayat ini mengandung ancaman, karena ucapan mereka meminta tanda hanyalah bentuk makar, tampak mencari bukti padahal bertekad mendustakan. Makar mereka dibandingkan dengan makar umat terdahulu, dan nasib mereka seperti nasib itu (Al-Anbiya 6). Berkurangnya bumi dari tepinya adalah \"makar Allah\" sebagai balasan. *Lillahi al-makr jami'an*: semua makar bagi Allah, sebab makar-Nya tak dapat dicegah, sedangkan makar selain-Nya seperti tak ada; ini sama dengan \"Allah sebaik-baik pembuat makar\". Dan \"Dia mengetahui apa yang diusahakan setiap jiwa\" adalah alasannya: karena Dia tahu yang tampak dan tersembunyi, balasan-Nya lebih dahsyat dari makar siapa pun. Lalu \"orang kafir akan tahu bagi siapa kesudahan itu\" ancaman bahwa kesudahan baik untuk mukmin. Qira'at: *al-kafir* tunggal (jumhur) atau *al-kuffar* jamak (Ibnu 'Amir, 'Ashim, Hamzah, Al-Kisa'i, Khalaf)."
+}
+],
+"notes": [
+"Kata 'makar' bagi Allah dipahami sebagai balasan yang setimpal, bukan sifat tercela."
+]
+},
+{
+"type": "segment",
+"title": "Ar-Ra'd 43 — Mereka berkata: engkau bukan rasul. Cukuplah Allah dan orang yang berilmu kitab sebagai saksi",
+"ref": "Ar-Ra'd (page_id 4700–4701) · At-Tahrir wa at-Tanwir juz 13",
+"ayat": [
+"وَيَقُولُ الَّذِينَ كَفَرُوا لَسْتَ مُرْسَلًا قُلْ كَفَى بِاللَّهِ شَهِيدًا بَيْنِي وَبَيْنَكُمْ وَمَنْ عِنْدَهُ عِلْمُ الْكِتَابِ (43)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Ayat 43.** \"Dan orang-orang kafir berkata: Engkau bukan rasul. Katakanlah: Cukuplah Allah menjadi saksi antara aku dan kamu, dan (juga) orang yang memiliki ilmu Kitab.\" Ibnu Asyur: setelah makar yang terselubung, kini mereka terang-terangan, \"engkau bukan rasul\". Kata kerja masa kini menunjukkan ucapan itu berulang. Jawaban Nabi ﷺ adalah jawaban orang yang yakin: mengadukan perkara kepada Allah. Bersaksi dengan nama Allah serupa dengan sumpah atas kebenaran (seperti ucapan Hud, Hud 54). Susunan \"cukuplah Allah\" memakai huruf *ba'* sebagai penguat. \"Orang yang memiliki ilmu Kitab\" bisa bermakna siapa pun yang berilmu tentang Taurat, termasuk ulama Yahudi yang sebelum hijrah mengharap datangnya nabi pembenar Taurat; atau tertentu: Waraqah bin Naufal, yang bersaksi bahwa wahyu itu adalah *namus* yang turun kepada Musa (hadits bermulanya wahyu dalam Shahih ⚠️), dan beritanya dikenal Quraisy. Ada yang mengatakan Abdullah bin Salam, tetapi Ibnu Asyur menilai itu jauh karena surat ini Makkiyah. Ulama kitab bersaksi karena menemukan kabar tentang nabi penutup dan melihat Al-Qur'an cocok dengan sunnah syariat dan menafsirkan isyarat dalam Taurat dan Injil (Asy-Syu'ara 197). Ia memakai ungkapan \"orang yang memiliki ilmu kitab\" dan bukan \"ahli kitab\" karena hanya ulama yang dapat mencocokkannya."
+}
+],
+"notes": [
+"Hadits Waraqah (bermulanya wahyu) hanya ⚠️; identitas 'orang yang berilmu kitab' masih beberapa kemungkinan menurut Ibnu Asyur."
+]
+},
+{
+"type": "verify",
+"title": "Catatan sebelum dipakai",
+"ref": "",
+"ayat": [],
+"blocks": [
+{
+"t": "p",
+"x": "Ini draf. Belum dibaca dan disetujui Ustadz. Jangan dipakai sebagai kutipan atau bahan ajar sebelum diperiksa; jangan menyebutnya \"terverifikasi\"."
+},
+{
+"t": "p",
+"x": "Hadits, atsar, dan sebab turun hanya ditandai ⚠️, tidak dinilai. Ringkasan akidah (takdir, hidayah, ilmu Allah, asal ruh) dan fiqih (sujud tilawah) adalah penuturan Ibnu Asyur, bukan fatwa; ijtihad beliau diberi tanda. Syair hanya dirujuk, tidak disalin. Pembahasan nahwu, balaghah, dan qira'at diringkas."
+},
+{
+"t": "p",
+"x": "Rentang halaman Shamela bisa meleset satu atau dua halaman. Nama dan riwayat sahabat dikutip dari Ibnu Asyur tanpa verifikasi."
+}
+]
+}
+]
+}
