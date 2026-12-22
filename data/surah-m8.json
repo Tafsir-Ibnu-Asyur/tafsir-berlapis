@@ -1,8 +1,8 @@
 {
-"n": -1,
+"n": -2,
 "name": "Muqaddimah 8: Nama, ayat, dan surah Al-Qur'an",
 "ar": "المقدمة الثامنة",
-"source": "Ibnu Asyur, At-Tahrir wa at-Tanwir, juz 1 (Shamela book_id 9776, page_id 101–112 (belum selesai); hlm. cetak = page_id − 31)",
+"source": "Ibnu Asyur, At-Tahrir wa at-Tanwir, juz 1 (Shamela book_id 9776, page_id 101–123; hlm. cetak = page_id − 31)",
 "sections": [
 {
 "type": "intro",
@@ -205,6 +205,183 @@
 "Saya hanya menyalin perkiraan jumlah ayat sebagaimana disebut dan tidak memeriksa sumber Ad-Dani.",
 "Pada keterangan ‘ayat ke-280’, teks Arab (page_id 109) menyebut ‘ra's tsamanin wa mi'atain’ (dua ratus delapan puluh); saya tidak meluruskan angkanya.",
 "Kalimat terakhir terpotong di akhir halaman 112; lanjutan dibaca dari page_id 113."
+]
+},
+{
+"type": "segment",
+"title": "Muqaddimah 8 — Tempat berhenti (waqaf) dalam Al-Qur'an",
+"ref": "Muqaddimah 8 · hlm. cetak 82–84 (page_id 113–115)",
+"ayat": [],
+"blocks": [
+{
+"t": "p",
+"x": "**Lanjutan Ali Imran: 72–73.** Kalimat ‘Katakanlah, sesungguhnya petunjuk itu petunjuk Allah’ adalah *jumlah mu'taridhah* (sisipan) di tengah ucapan Ahli Kitab."
+},
+{
+"t": "p",
+"x": "**Apa itu waqaf.** Memutus suara pada satu kata selama waktu yang biasa dipakai orang untuk bernapas. Berhenti di akhir kalimat kadang menentukan makna, karena makna bisa berubah menurut tempat berhenti. Tiga contoh Ibnu Asyur:"
+},
+{
+"t": "p",
+"x": "**(1) Ali Imran: 146 (‘berapa banyak nabi yang berperang bersama mereka *ribbiyyun* yang banyak’).** Jika berhenti pada ‘qatala’ (dibaca *qutila*), maknanya: banyak nabi dibunuh oleh kaum dan musuhnya, sedangkan para pengikut mereka tidak goyah karena terbunuhnya nabi. Tujuannya mematahkan harapan musyrikin bahwa kaum muslimin akan lemah seandainya Nabi ﷺ terbunuh, seperti Ali Imran: 144. Jika disambung sampai ‘katsir’, maknanya: bersama banyak nabi terbunuh sejumlah orang bertakwa, lalu yang tersisa tidak lemah; searti dengan Ali Imran: 169–170 tentang orang yang gugur di jalan Allah. *(Ini penjelasan Ibnu Asyur tentang dua kemungkinan makna sesuai tempat berhenti, tanpa memilih satu.)*"
+},
+{
+"t": "p",
+"x": "**(2) Ali Imran: 7 (‘tidak ada yang mengetahui takwilnya kecuali Allah dan *ar-rasikhun fil 'ilm*’).** Jika berhenti pada ‘illallah’, maknanya ayat mutasyabih adalah yang tak terjangkau pemahaman manusia, dan ilmunya khusus bagi Allah seperti ilmu hari kiamat dan lima perkara gaib; para *rasikhun* menyerahkan pemahamannya kepada Allah. Jika tersambung, maknanya para *rasikhun* mengetahui takwil ayat mutasyabih seraya berkata ‘kami beriman’. *(Ibnu Asyur hanya memaparkan konsekuensi makna keduanya di sini.)*"
+},
+{
+"t": "p",
+"x": "**(3) Ath-Thalaq: 4 (‘perempuan yang tidak lagi haid… tiga bulan, dan yang belum haid’).** Jika orang berhenti pada ‘tsalatsatu asyhur’ lalu memulai ‘wal-la'i lam yahidhna’, kalimat ‘perempuan hamil, masa iddahnya sampai melahirkan’ menjadi ‘athaf kepada ‘yang belum haid’, sehingga ‘masa iddah mereka sampai melahirkan’ menjadi kabar bagi ‘yang belum haid’ dan ‘perempuan hamil’. Itu tidak masuk akal, karena bagaimana yang belum haid punya kehamilan? *(Ini contoh logis yang ia tunjukkan, bukan pembahasan fiqih iddah.)*"
+},
+{
+"t": "p",
+"x": "**Tak ada waqaf yang wajib atau haram.** Ibnu Asyur menukil Ibnu Al-Jazari dalam *Urjuzah*-nya bahwa tak ada tempat di Al-Qur'an yang wajib atau haram berhenti di sana, tetapi waqaf terbagi menjadi *akid*, *hasan*, dan di bawahnya, berdasarkan makna. Sebagian ulama menyukai berhenti di akhir kalimat dan mengganti yang menuntut berhenti sebelum selesai makna dengan *saktah* (jeda lebih pendek). Karena bahasa Arab jelas dan konteks menjaga dari salah paham, maka contoh ‘mereka mengusir Rasul dan kalian karena kalian beriman kepada Allah, Tuhan kalian’ (Al-Mumtahanah: 1) bila berhenti di ‘Ar-Rasul’ tidak akan terlintas bahwa ‘kalian’ ditakut-takuti agar tidak beriman, sebab ia disifati ‘Tuhan kalian’. Begitu pula An-Nazi'at: 27: bila disambung ‘amis-sama'u banaha’, tak terlintas ‘banaha’ bagian dari ‘as-sama'’, karena padanan hamzah istifham itu mufrad."
+},
+{
+"t": "p",
+"x": "**Waqaf bisa memperbanyak makna seperti qira'at.** Contoh Al-Insan: 15–16, ‘qawarira... qawarira min fidhdhah’: bila berhenti di ‘qawarira’ yang pertama, yang kedua adalah penegas untuk menepis kemungkinan majaz; bila berhenti di yang kedua, maknanya tertib dan berkelompok (seperti ‘membaca buku bab demi bab’)."
+},
+{
+"t": "p",
+"x": "**Mengapa waqaf kurang diperhatikan salaf.** Al-Qur'an turun di tengah ahli bahasa, sehingga pemahaman makna sudah beres pada mereka. Tantangan mukjizat mengenai kekhususan balaghah yang hanya dikuasai para fasih mereka (orator dan penyair), termasuk fashilah ayat yang mirip qafiyah dan saj'. Maka tidak berhenti pada fashilah berarti mengabaikan tujuan. Ibnu Asyur menyebut penukilan Ibnu An-Nahhas soal wajibnya menjaga waqaf, dengan ucapan Abdullah bin Umar, kurang jelas sebagai dalil (rujuk *Al-Itqan*). Ketika banyak orang awam Arab dan bangsa lain masuk Islam, perhatian ahli Al-Qur'an tertuju pada penetapan waqaf demi memudahkan pemahaman, sehingga ia menjadi pengantar bagi makna menurut penetapnya. Tokoh yang terkenal: Abu Muhammad Ibnu Al-Anbari, Abu Ja'far Ibnu An-Nahhas, An-Nakzawi (kitab *Al-Waqf*), dan dari Maghrib belakangan Muhammad bin Abi Jum'ah Al-Habathi (w. 930 H)."
+}
+],
+"notes": [
+"Daftar tokoh waqaf dan kitabnya hanya saya sampaikan sesuai ucapan Ibnu Asyur; tahunnya (930 H) perlu dicek.",
+"Contoh-contoh waqaf di atas bersifat penjelasan Ibnu Asyur; saya tidak memberikan fatwa soal cara membaca."
+]
+},
+{
+"type": "segment",
+"title": "Muqaddimah 8 — Surah: arti kata, jumlah ayat minimal, dan asal nama",
+"ref": "Muqaddimah 8 · hlm. cetak 84–85 (page_id 115–116)",
+"ayat": [],
+"blocks": [
+{
+"t": "p",
+"x": "**Definisi surah.** Potongan Al-Qur'an yang punya awal dan akhir tetap, punya nama khusus, terdiri dari tiga ayat atau lebih, dengan satu tujuan utuh yang menjadi tumpuan makna ayat-ayatnya; lahir dari sebab turun atau tuntutan makna yang saling cocok."
+},
+{
+"t": "p",
+"x": "**Mengapa minimal tiga ayat.** Diambil dari penelusuran surah-surah dan riwayat Abu Dawud dari Az-Zubair ⚠️: Al-Harits bin Khuzaimah (dalam riwayat lain Khuzaimah atau Abu Khuzaimah) datang dengan dua ayat akhir Surah Bara'ah dan berkata ‘aku bersaksi aku mendengarnya dari Rasulullah’. Umar berkata ‘aku pun bersaksi’, lalu: ‘Seandainya itu tiga ayat, niscaya kujadikan surah tersendiri.’ Itu menunjukkan Umar mengetahui bahwa tiga ayat adalah batas terkecil surah."
+},
+{
+"t": "p",
+"x": "**Istilah khas Al-Qur'an.** Penamaan ‘surah’ untuk potongan tertentu adalah istilah Al-Qur'an dan sudah dikenal orang Arab, termasuk musyrikin, karena tantangan ‘datangkanlah sepuluh surah semisalnya’ (Hud: 13) dan ‘satu surah’ (Al-Baqarah: 23) hanya masuk akal dengan nama yang dikenal. Dalam Al-Qur'an, Surah An-Nur disebut ‘surah’ (An-Nur: 1). Bagian-bagian Taurat, Injil, dan Zabur tidak disebut ‘surah’ di jahiliyah maupun Islam."
+},
+{
+"t": "p",
+"x": "**Asal kata.** Ada dua pendapat: (1) dari *sur* (dinding yang mengelilingi kota atau permukiman), dengan tambahan *ta' marbuthah* karena maknanya sepotong ucapan seperti *khuthbah*, *risalah*, *maqamah*. (2) Dari *su'r* (sisa minum), karena surah adalah bagian dari Al-Qur'an; hamzah diringankan menjadi wau setelah dhammah. Ibnu Athiyyah: tidak menghamzah *surah* adalah logat Quraisy dan tetangganya (Hudzail, Kinanah, Hawazin, Sa'd bin Bakr), sedangkan menghamzah logat Tamim; salah satu logat tidak membuktikan asal katanya, karena orang Arab punya dua cara dalam meringankan hamzah dan menghamzahkan yang bukan hamzah (contoh *dzi'b* dan *dzib*). Jamaknya *suwar*; ada yang menukil *suwr* dari Al-Kura'."
+},
+{
+"t": "p",
+"x": "**Pembagian ke dalam 114 surah sudah ada sejak zaman Nabi ﷺ.** Hanya Ibnu Mas'ud yang berbeda: ia tidak menetapkan Al-Mu'awwidzatain sebagai bagian Al-Qur'an dan berkata ‘itu hanya ta'awwudz yang Allah perintahkan Rasul-Nya mengucapkannya’; ia menetapkan doa qunut subuh sebagai surah (disebut ‘surah Al-Khal' wal-Khan'’) dan menggabungkan Al-Fil dan Quraisy menjadi satu surah, berdasarkan pemahamannya tentang turunnya wahyu. Jumhur sahabat saat mengumpulkan Al-Qur'an tidak ragu dan tidak berbeda bahwa jumlahnya 114 surah. Dari Ibnu Abbas (riwayat ahli sunan ⚠️): Rasulullah apabila turun ayat bersabda: ‘Letakkan ia di surah yang disebutkan di dalamnya begini.’ Ukuran surah sudah dikenal dan dihafal sejak zaman Nabi dalam bacaan shalat dan penyetoran Al-Qur'an, sehingga urutan ayat dalam surah itu tauqifi."
+}
+],
+"notes": [
+"Pendapat Ibnu Mas'ud tentang Al-Mu'awwidzatain dan qunut saya sampaikan sebagai rujukan sejarah Ibnu Asyur; jumhur sahabat tidak mengikutinya.",
+"Riwayat Az-Zubair dan Ibnu Abbas ditandai ⚠️; derajatnya tidak saya nilai.",
+"Kalimat penutup berlanjut di page_id 117 (urutan surah)."
+]
+},
+{
+"type": "segment",
+"title": "Muqaddimah 8 — Urutan surah: ditetapkan Nabi atau ijtihad sahabat?",
+"ref": "Muqaddimah 8 · hlm. cetak 86–89 (page_id 117–120)",
+"ayat": [],
+"blocks": [
+{
+"t": "p",
+"x": "**Batas surah juga tauqifi.** Ibnu Athiyyah menisbatkan kepada Makki dan Ibnu Asyur menyetujui As-Suyuthi: urutan ayat dalam surah itu dari Nabi ﷺ, sehingga gabungan ayat sebuah surah pun tauqifi. Buktinya Shahih menyebut Nabi membaca surah ini dan itu dalam shalat (panjang dan pendek), termasuk shalat gerhana ⚠️, dan hadits lelaki yang meminta dinikahkan, lalu ditanya apa yang ia hafal dari Al-Qur'an, ia menyebut beberapa surah, dan Nabi menikahkannya ‘dengan apa yang ada padamu dari Al-Qur'an’ ⚠️. *(Ini hadits yang ia sebut sebagai dalil bahwa surah-surah sudah bernama; bukan pembahasan fiqih mahar.)*"
+},
+{
+"t": "p",
+"x": "**Faedah pembagian surah.** Menurut Az-Zamakhsyari: jenis yang di bawahnya ada macam-macam lebih indah daripada satu jenis yang menyatu. Pembaca yang menamatkan satu surah atau bab lalu memulai yang lain lebih bersemangat, seperti musafir yang tahu telah menempuh satu mil atau farsakh."
+},
+{
+"t": "p",
+"x": "**Urutan antar-surah.** Al-Baqillani: mungkin urutan itu atas perintah Nabi, mungkin ijtihad sahabat. Ad-Dani: Jibril menunjukkan kepada Rasulullah tempat ayat dan tempat surah. Dalam *Al-Mustadrak* dari Zaid bin Tsabit ⚠️: ‘Kami di sisi Rasulullah menyusun Al-Qur'an dari potongan-potongan’; Al-Baihaqi menakwilkan: menyusun ayat-ayat dalam surah. Ibnu Athiyyah menukil Al-Baqillani bahwa urutan surah adalah penempatan Zaid bin Tsabit bersama Utsman; menurut Ibnu Athiyyah, secara lahir atsar menunjukkan *As-Sab'ut Thiwal*, *Al-Hawamim*, dan *Al-Mufashshal* sudah tersusun pada zaman Nabi, dan sebagian surah belum tersusun, itulah yang disusun saat penulisan mushaf."
+},
+{
+"t": "p",
+"x": "**Pendapat Ibnu Asyur.** Tak diragukan sebagian kelompok surah sudah tersusun pada zaman Nabi seperti dalam mushaf kita (salinan dari Mushaf Imam yang dikumpulkan di masa Abu Bakar dan dibagikan di masa Utsman). Surah-surah *Mufashshal* adalah akhir Al-Qur'an, karena itu sunnahnya dalam shalat fardhu dibaca dari *thiwal*, *awsath*, atau *qishar* Mufashshal; surah-surah panjang pertama sudah berada di awal pada zaman Nabi; yang lain adalah kemungkinan. Zaid bin Tsabit dan Utsman berusaha semampunya mengikuti urutan bacaan Nabi dan para penghafal. Pada masa Abu Bakar, Al-Qur'an tidak dikumpulkan dalam mushaf yang tersusun, tetapi tiap surah di lembaran (*shuhuf*) tersendiri. Dalam *Muwaththa' Ibnu Wahb* dari Malik: Ibnu Umar berkata ‘Abu Bakar mengumpulkan Al-Qur'an di *qarathis*’ ⚠️. Lembaran itu pada Abu Bakar, lalu Umar, lalu Hafshah, sampai Utsman memintanya dan menyalin ke satu mushaf lalu mengembalikannya. Dalam *Fathul Bari* ada riwayat ‘Umarah bin Ghaziyyah bahwa Umar menulisnya dalam satu lembar; yang lebih sahih: dikumpulkan satu mushaf sejak Abu Bakar. *(Ini ijtihad Ibnu Asyur.)*"
+},
+{
+"t": "p",
+"x": "**Isyarat dari ayat.** Ada ayat yang menunjukkan satu surah turun lebih dahulu: ‘kepada orang Yahudi Kami haramkan apa yang telah Kami ceritakan kepadamu dahulu’ (An-Nahl: 118) menunjuk Al-An'am: 146, sehingga Al-An'am turun sebelum An-Nahl, dan begitu pula urutannya di mushaf. Tetapi ayat yang terakhir turun (di Al-Baqarah, An-Nisa', atau Bara'ah) berada di surah-surah yang urutannya di depan banyak surah lain. Mushaf-mushaf pribadi sahabat di masa Nabi berbeda urutan, seperti Ibnu Mas'ud dan Ubay. Dikatakan orang pertama yang mengumpulkannya dalam satu mushaf adalah Salim maula Abu Hudzaifah. Menurut *Al-Itqan*: sebagian sahabat menyusun menurut urutan turun (sebatas pengetahuannya); mushaf Ali dimulai ‘Iqra'’, lalu Al-Muddatstsir, Al-Muzzammil, At-Takwir, dan seterusnya hingga akhir yang Makkiyah lalu Madaniyyah. Sebagian menyusun menurut panjang-pendek, seperti Ubay dan Ibnu Mas'ud: dimulai Al-Baqarah, lalu An-Nisa', lalu Ali Imran; Utsman menyusun Mushaf Imam dengan cara ini."
+},
+{
+"t": "p",
+"x": "**Kisah Al-Anfal dan Bara'ah.** Dari At-Tirmidzi dan Abu Dawud, Ibnu Abbas ⚠️ bertanya kepada Utsman mengapa Al-Anfal (Matsani) dan Bara'ah (Mi'in) digabung tanpa basmalah dan diletakkan di *As-Sab'ut Thiwal*. Utsman menjawab: Rasulullah sering menerima surah-surah banyak ayat; bila turun sesuatu beliau memanggil penulis dan berkata ‘letakkan ayat-ayat ini di surah yang disebut di dalamnya begini’. Al-Anfal termasuk yang pertama turun di Madinah, Bara'ah di akhir Al-Qur'an, dan kisahnya mirip, maka Utsman mengira Bara'ah bagian darinya; Rasulullah wafat tanpa menjelaskan; maka ia menggabungkan keduanya dan tidak menulis basmalah di antaranya. Menurut Ibnu Asyur ini menunjukkan basmalah dipakai sebagai pemisah surah, dan mereka tidak menulisnya di sana karena tidak yakin Bara'ah surah tersendiri, walau itu yang lebih kuat."
+},
+{
+"t": "p",
+"x": "**Dari Shahih Al-Bukhari** (bab *Ta'lifil Qur'an*): Ibnu Mas'ud menyebut *an-nazha'ir* yang Nabi baca tiap rakaat; Alqamah menyebut dua puluh surah dari awal Mufashshal menurut susunan Ibnu Mas'ud ⚠️. Jumhur menegaskan banyak surah sudah tersusun di zaman Nabi. Hadits Aisyah di Al-Bukhari ⚠️: seorang Irak meminta melihat mushafnya untuk menyusun mushaf; ia menjawab ‘apa ruginya ayat mana yang dibaca lebih dahulu’, dan menjelaskan yang turun pertama adalah surah tentang surga dan neraka, lalu halal-haram setelah manusia kembali kepada Islam. Dalam Shahih Muslim dari Hudzaifah ⚠️: Nabi shalat membaca Al-Baqarah, lalu An-Nisa', lalu Ali Imran dalam satu rakaat. Iyadh: itu dalil bahwa urutan surah adalah ijtihad sahabat, pendapat Malik dan jumhur. Ibnu Asyur menilai Ali Imran mendahului An-Nisa' di Mushaf Imam kemungkinan mengikuti bacaan Nabi: mungkin karena Ali Imran turun lebih dahulu, atau karena kesesuaian pembuka *Alif Lam Mim*, atau karena Nabi menyebut keduanya sebagai *Az-Zahrawain* ⚠️ dan keutamaannya pada hari kiamat (hadits Abu Umamah dan An-Nawwas bin Sam'an, Shahih Muslim) ⚠️."
+},
+{
+"t": "p",
+"x": "**Tawatur susunan.** Mahmud Al-Ashfahani (*tafsir*-nya) menyatakan Al-Qur'an wajib mutawatir pada asal dan bagian-bagiannya, juga tempat dan urutan menurut para peneliti Ahlus Sunnah; ia melemahkan pendapat yang mengatakan tawatur hanya syarat pada asal, bukan tempat dan urutan. Ibnu Asyur memahami maksudnya urutan lafaz ayat dan tempatnya, bukan urutan surah. Ibnu Baththal: tak ada yang mewajibkan membaca menurut urutan surah, boleh membaca Al-Kahfi sebelum Al-Baqarah; larangan salaf membaca ‘terbalik’ maksudnya dari akhir surah ke awal; Ibnu Asyur: atau larangan itu makruh. Terakhir ia mengingatkan: ‘panjang’ dan ‘pendek’ surah dilihat dari jumlah ayat, bukan jumlah kata."
+}
+],
+"notes": [
+"Hadits shalat gerhana, hadits mahar, riwayat Zaid bin Tsabit, Ibnu Umar, Ibnu Abbas–Utsman, Ibnu Mas'ud, Aisyah, Hudzaifah, Abu Umamah, dan An-Nawwas ditandai ⚠️; derajatnya tidak saya nilai.",
+"Pendapat bahwa urutan surah ijtihad sahabat atau sebagian taufiqi adalah rujukan pendapat ulama menurut Ibnu Asyur; ini bukan fatwa.",
+"Isi lengkap perbedaan penyusunan mushaf Ibnu Mas'ud dan Ali di sini diringkas; rinciannya di kitab Ulumul Qur'an.",
+"Kalimat terakhir halaman 120 terpotong; lanjutan dibaca dari page_id 121."
+]
+},
+{
+"type": "segment",
+"title": "Muqaddimah 8 — Urutan turun surah, nama surah, dan cara surah turun",
+"ref": "Muqaddimah 8 · hlm. cetak 90–92 (page_id 121–123)",
+"ayat": [],
+"blocks": [
+{
+"t": "p",
+"x": "**Makkiyah dan Madaniyyah.** Perbedaan ulama dalam menentukan surah Makkiyah dan Madaniyyah tidak banyak. Dalam urutan mushaf, surah Makkiyah dan Madaniyyah bercampur. Urutan turunnya ada tiga riwayat: (1) Mujahid dari Ibnu Abbas, (2) Atha' Al-Khurasani dari Ibnu Abbas, (3) Jabir bin Zaid, yang tentu juga dari Ibnu Abbas. Yang ketiga dipakai Al-Ja'bari dalam nazhamnya *Taqribul Ma'mul fi Tartibin Nuzul* dan disebut As-Suyuthi dalam *Al-Itqan*. **Ibnu Asyur memakai riwayat ketiga dalam tafsirnya.**"
+},
+{
+"t": "p",
+"x": "**Nama surah.** Nama-nama surah sudah dipakai sejak zaman turunnya wahyu, tujuannya memudahkan rujukan dan murajaah. Dari hadits Ibnu Abbas ‘letakkan ia di surah yang disebut di dalamnya begini’ ⚠️, Al-Baqarah misalnya dahulu dikenal sebagai ‘surah yang disebut di dalamnya sapi betina’. Lama-lama kata penghubung dibuang, diganti idhafah, hingga menjadi ‘Surah Al-Baqarah’. Dalam Shahih Al-Bukhari ⚠️ ada ucapan Aisyah ‘ketika turun ayat-ayat akhir Al-Baqarah’, dan ucapan Ibnu Mas'ud ‘Rasulullah membaca An-Najm’ serta Ibnu Abbas ‘Nabi sujud dalam An-Najm’."
+},
+{
+"t": "p",
+"x": "**Larangan menyebut ‘Surah Al-Baqarah’?** Ada hadits marfu' dari Anas yang melarang berkata ‘Surah Al-Baqarah’ dan menyuruh berkata ‘surah yang disebut di dalamnya Al-Baqarah’ ⚠️. Ahmad bin Hanbal menyebutnya munkar, Ibnul Jauzi memasukkannya ke *Al-Maudhu'at*, tetapi Ibnu Hajar menetapkan kesahihannya (menurut keterangan Ibnu Asyur). Dari Ibnu Umar ada ucapan serupa tanpa marfu' (Al-Baihaqi, *Syu'abul Iman*), dan Al-Hajjaj bin Yusuf melarang orang berkata ‘Surah begini’. Yang menganggap sahih menakwilkan bahwa larangan itu di Makkah ketika musyrikin mengejek jika kaum muslimin berkata ‘Surah Al-Fil’ atau ‘Surah Al-Ankabut’, dan dikatakan itu sebab turun ‘Kami cukupkan engkau dari para pengejek’ (Al-Hijr: 95); setelah hijrah sebab larangan hilang. Al-Bukhari menulis bab ‘siapa yang tidak memandang masalah mengatakan Surah Al-Baqarah’ dan membawa hadits yang menunjukkan sahabat berkata ‘Surah Al-Baqarah, Al-Fath, An-Nisa', Al-Furqan, Bara'ah’, sebagiannya lafaz Nabi sendiri. Maka boleh berkata ‘Surah Al-Baqarah’ atau ‘yang disebut di dalamnya Al-Baqarah’; ‘Surah An-Najm’ atau ‘Wan-Najm’. *(Pandangan Ibnu Asyur: yang mengikuti Al-Bukhari.)*"
+},
+{
+"t": "p",
+"x": "**Siapa yang menamai.** Yang tampak, sahabat menamai dengan yang mereka hafal dari Nabi atau nama paling terkenal; bila tak ada riwayat, ia ijtihad sendiri (seperti Ibnu Mas'ud menamai qunut ‘Surah Al-Khal' wal-Khan'’). Beberapa nama terkenal pada zaman Nabi, beliau mendengar dan menyetujuinya, dan itu cukup menyahihkan."
+},
+{
+"t": "p",
+"x": "**Jenis nama surah.** (1) Berupa sifat seperti *Al-Fatihah* atau *Al-Hamd*. (2) Disandarkan kepada sesuatu yang khusus disebut di dalamnya seperti *Luqman*, *Yusuf*, *Al-Baqarah*. (3) Disandarkan kepada yang pembicaraannya paling lengkap seperti *Hud* dan *Ibrahim*. (4) Disandarkan kepada kata yang ada di dalamnya seperti *Bara'ah*, *Ha Mim 'Ain Sin Qaf*, *Ha Mim As-Sajdah*, *Fathir*. Surah-surah yang diawali *Ha Mim* disebut *Alu Ha Mim*. Dua surah kadang disebut dengan satu sifat, seperti *Al-Kafirun* dan *Al-Ikhlash* disebut *Al-Muqasyqisyatain* (‘dua yang membersihkan dari syirik’)."
+},
+{
+"t": "p",
+"x": "**Nama surah tidak ditulis di mushaf awal.** Para sahabat tidak menulis nama surah di mushaf, cukup basmalah di awal surah sebagai pemisah, karena enggan menulis di tengah Al-Qur'an sesuatu yang bukan ayat Al-Qur'an, maka mereka memilih basmalah yang cocok untuk pembuka sekaligus ayat. Menurut *Al-Itqan*, Surah Al-Bayyinah dinamai ‘Surah Ahlil Kitab’ di mushaf Ubay, menunjukkan ia memberi nama di mushafnya. Nama-nama surah ditulis di mushaf secara konsisten sejak zaman tabi'in tanpa diingkari. Al-Mazari dari Al-Baqillani: ketika mushaf ditulis, nama surah ditulis dengan tulisan berbeda agar terpisah dari Al-Qur'an, sedangkan basmalah ditulis dengan tulisan yang sama dengan Al-Qur'an."
+},
+{
+"t": "p",
+"x": "**Cara surah turun.** Turunnya berangsur (*tanjim*) sudah diketahui. Kadang surah turun sekaligus seperti *Al-Fatihah* dan *Al-Mursalat* (surah pendek); kadang berturut-turut seperti *Al-An'am*. Dari Al-Bara' bin Azib dalam Shahih Al-Bukhari ⚠️: surah terakhir yang turun lengkap adalah Bara'ah. Kadang satu surah atau dua surah turun terpisah di waktu yang saling bertumpang tindih; At-Tirmidzi meriwayatkan dari Ibnu Abbas dari Utsman ⚠️ bahwa Rasulullah menerima surah-surah banyak ayat, lalu memerintahkan penulis menempatkan ayat-ayat di surah tertentu. Karena itu satu surah bisa sebagian Makkiyah dan sebagian Madaniyyah."
+},
+{
+"t": "p",
+"x": "**Akhir surah juga tauqifi.** Akhir tiap surah diketahui, sebagaimana tampak dari hadits ‘siapa membaca sepuluh ayat terakhir Ali Imran’ dan ucapan Zaid bin Tsabit ‘aku kehilangan akhir Surah Bara'ah’ ⚠️. Rasulullah wafat dalam keadaan Al-Qur'an sudah tersusun dalam surah-surah tertentu, ditunjukkan oleh perselisihan Umar dan Hisyam bin Hakim tentang ayat Al-Furqan di masa Nabi (sebagaimana di Muqaddimah 6). Ibnu Mas'ud tentang Al-Isra', Al-Kahfi, Maryam, Thaha, dan Al-Anbiya': ‘itu termasuk yang pertama dan terbaik, dan itu peninggalan lamaku’ ⚠️."
+},
+{
+"t": "p",
+"x": "**Para penghimpun seluruh Al-Qur'an di masa Nabi:** Zaid bin Tsabit, Mu'adz bin Jabal, Abu Zaid, Ubay bin Ka'b, Abu Ad-Darda', Abdullah bin Umar, Ubadah bin Ash-Shamit, Abu Ayyub, Sa'd bin Ubaid, Mujammi' bin Jariyah, dan Abu Musa Al-Asy'ari; banyak sahabat lain menghafal sebagian besar dengan tingkat berbeda. *(Daftar menurut Ibnu Asyur; daftar yang ada di sumber lain bisa berbeda.)*"
+},
+{
+"t": "p",
+"x": "**Hadits Hunain ⚠️.** Ketika kaum muslimin tercerai-berai, Nabi berkata kepada Al-Abbas: ‘Serulah wahai kaum Anshar, wahai pemilik pohon, wahai para pemilik Surah Al-Baqarah.’ Mungkin Anshar tekun menghafal yang turun dari Al-Baqarah karena ia surah pertama turun di Madinah. Dalam *Ahkamul Qur'an* Ibnu Al-Arabi dari Ibnu Wahb dari Malik: semboyan mereka di Hunain ‘wahai para pemilik Surah Al-Baqarah’."
+}
+],
+"notes": [
+"Riwayat dan hadits (Ibnu Abbas, Aisyah, Ibnu Mas'ud, Anas, Ibnu Umar, Al-Bara', Utsman, Zaid, Hunain) ditandai ⚠️; derajatnya tidak saya nilai.",
+"Keterangan bahwa Ibnu Hajar menyahihkan hadits larangan adalah ucapan Ibnu Asyur; belum saya cek ke Fathul Bari.",
+"Daftar penghimpun Al-Qur'an saya sampaikan sebagaimana disebut.",
+"Tiga riwayat urutan turun tidak saya rinci; rujuk Al-Itqan bila ingin urutannya."
 ]
 }
 ],
