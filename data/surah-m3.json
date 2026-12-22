@@ -1,8 +1,8 @@
 {
-"n": -1,
+"n": -6,
 "name": "Muqaddimah 3: Menafsir dengan ilmu, bukan hanya riwayat",
 "ar": "المقدمة الثالثة",
-"source": "Ibnu Asyur, At-Tahrir wa at-Tanwir, juz 1 (Shamela book_id 9776, page_id 59–67; hlm. cetak = page_id − 31)",
+"source": "Ibnu Asyur, At-Tahrir wa at-Tanwir, juz 1 (Shamela book_id 9776, page_id 59–68; hlm. cetak = page_id − 31)",
 "sections": [
 {
 "type": "intro",
@@ -137,6 +137,29 @@
 "Penilaian terhadap Batiniyyah/Isma'iliyyah dan Mu'tazilah adalah uraian Ibnu Asyur, bukan hasil pemeriksaan saya; ini bukan fatwa dan tidak untuk menyudutkan kelompok masa kini.",
 "Riwayat 'zhahr dan bathn', hadits 'tidak masuk malaikat rumah yang ada anjing', dan kisah Al-Ghazali–Ibnu Al-Arabi ditandai ⚠️ atau dinukil; derajatnya tidak saya nilai.",
 "Pembagian tiga jenis isyarat adalah ijtihad Ibnu Asyur."
+]
+},
+{
+"type": "segment",
+"title": "Muqaddimah 3 — Penutup: nasihat agar tidak sembarangan menafsir",
+"ref": "Muqaddimah 3 · hlm. cetak 37 (page_id 68)",
+"ayat": [],
+"blocks": [
+{
+"t": "p",
+"x": "**Satu catatan tentang ayat tentang orang kafir.** Ibnu Asyur menukil *Al-Kasysyaf*: banyak ayat turun tentang orang kafir, tetapi bagian terbesar manfaatnya justru untuk orang beriman yang merenunginya dan mengambil pelajaran dari sebab turunnya. Maksudnya: bagi orang kafir ayat itu ditunjukkan oleh *dalalat al-'ibarah* (makna langsung), dan bagi orang beriman oleh *dalalat al-isyarah* (makna isyarat)."
+},
+{
+"t": "p",
+"x": "**Nasihat tegas.** Ia merasa wajib mengingatkan umat tentang **bahayanya** menafsirkan Al-Qur'an tanpa sandaran riwayat sahih dari para tokoh mufasir, atau tanpa kecakapan dalam ilmu-ilmu yang ia sebut di Muqaddimah 2. Ia melihat banyak orang tergesa-gesa terjun menafsir. Ada yang berusaha menjelaskan makna ayat seperti kitab tafsir. Ada pula yang menaruh sebuah ayat lalu berlari ke gaya pidato dan nasihat, meninggalkan makna ayat. Bukti keadaan menunjukkan lemahnya kecakapan sebagian mereka."
+},
+{
+"t": "p",
+"x": "**Pesan untuk dua pihak.** Yang berakal hendaknya tahu kadar diri dan mengembalikan urusan kepada ahlinya, agar yang kental tidak bercampur dengan yang encer. Dan diamnya para ulama justru memperparah keadaan, jadi ulama wajib meluruskan yang menyimpang dan membedakan yang manis dari yang pahit, sebagai peringatan bagi pembaca."
+}
+],
+"notes": [
+"Ini nasihat Ibnu Asyur pada masanya; saya tidak menyebut pihak mana pun yang ia maksud."
 ]
 }
 ],
