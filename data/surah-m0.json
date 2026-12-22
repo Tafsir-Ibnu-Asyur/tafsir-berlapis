@@ -1,0 +1,99 @@
+{
+"n": -4,
+"name": "Pembuka kitab: penulis dan alasan menulis",
+"ar": "المقدمة",
+"source": "Ibnu Asyur, At-Tahrir wa at-Tanwir, juz 1 (Shamela book_id 9776, page_id 3, 36–40; hlm. cetak = page_id − 31)",
+"sections": [
+{
+"type": "intro",
+"title": "Pengantar",
+"ref": "",
+"ayat": [],
+"blocks": [
+{
+"t": "p",
+"x": "Bagian ini membuka kitab: siapa Ibnu Asyur, dan mengapa ia menulis tafsir ini. Bahasa dibuat ringan agar enak dibaca di perjalanan."
+}
+]
+},
+{
+"type": "segment",
+"title": "Mengenal penulisnya: Ibnu Asyur",
+"ref": "Biografi oleh Mustafa Asyur · hlm. cetak 1 (page_id 3). Catatan: bagian ini tambahan penyusun Shamela, tidak ada di buku cetak",
+"ayat": [],
+"blocks": [
+{
+"t": "p",
+"x": "**Siapa dia?** Muhammad ath-Thahir bin Asyur lahir di Tunis tahun 1296 H (1879 M) dan wafat 13 Rajab 1393 H (12 Agustus 1973 M). Usianya lebih dari 90 tahun. Keluarganya keluarga ulama yang akarnya dari Andalusia; mereka menetap di Tunisia setelah kaum muslimin Andalusia ditekan dan diadili lewat pengadilan inkuisisi."
+},
+{
+"t": "p",
+"x": "**Belajar di Zaitunah.** Ia hafal Al-Qur'an, belajar bahasa Prancis, lalu masuk Masjid Jami' Zaitunah di usia 14 tahun (1310 H). Ia lulus tahun 1317 H dan langsung mengajar. Ia juga mengajar di Madrasah Shadiqiyah yang lebih modern. Dari dua dunia itu, Zaitunah yang tradisional dan Shadiqiyah yang modern, ia belajar bahwa keduanya harus dijembatani."
+},
+{
+"t": "p",
+"x": "**Pembaru yang tetap berpijak pada Islam.** Ia bertemu Syekh Muhammad Abduh saat Abduh berkunjung ke Tunis, dan Abduh menjulukinya ‘duta dakwah’ di Zaitunah. Ia menulis di majalah Al-Manar. Ia berkali-kali menjadi anggota tim pembaruan pendidikan Zaitunah, sempat menjadi syekh Zaitunah (1351 H), lalu mengundurkan diri karena rencananya dihalangi. Tahun 1364 H ia diangkat lagi dan banyak membenahi kurikulum. Ia mengurangi hafalan dan ceramah satu arah, dan menambah latihan agar murid bisa belajar sendiri."
+},
+{
+"t": "p",
+"x": "**Dua karya besar.** Pertama, tafsir ini, At-Tahrir wa at-Tanwir, yang ia kerjakan hampir 50 tahun. Kedua, *Maqashid asy-Syari'ah*, buku tentang tujuan-tujuan syariat. Ia memandang bahwa ilmu ushul fiqih terlalu lama mengabaikan tujuan syariat. Ia juga menulis *Alaisash-Shubhu bi-Qarib?* dan *Ushul an-Nizham al-Ijtima'i fil-Islam*."
+},
+{
+"t": "p",
+"x": "**Dua kisah yang sering diceritakan.** (1) Fatwa naturalisasi: tahun 1933 ia memimpin dewan fatwa mazhab Maliki, dan dewan itu menetapkan bahwa orang Tunisia yang mengambil kewarganegaraan Prancis harus mengucap dua kalimat syahadat dan melepas kewarganegaraan itu. Pemerintah penjajah menyembunyikan fatwa tersebut, lalu menyerang nama baiknya. (2) Tahun 1961 Presiden Bourguiba meminta ia memberi fatwa bolehnya pekerja tidak berpuasa Ramadan demi produktivitas. Ia menolak, membaca ayat puasa di radio, lalu berkata: ‘Allah benar, dan Bourguiba salah.’ (Dua kisah ini dari penulis biografi itu, belum saya cocokkan dengan sumber lain.)"
+},
+{
+"t": "p",
+"x": "**Cara pandangnya terhadap tafsir.** Menurut penulis biografi, ia menilai salah satu sebab mandeknya tafsir adalah kebiasaan hanya menukil, bahkan nukilan yang lemah, dan takut pada pendapat baru walaupun benar. Di tafsirnya ia ingin menjadi ‘hakim’ di antara para mufasir: kadang membela mereka, kadang mengoreksi."
+}
+],
+"notes": [
+"Biografi ini ditulis orang lain, bukan oleh Ibnu Asyur. Tahun, kisah, dan angka saya ringkas dari sana dan belum diperiksa ke sumber lain.",
+"Halaman cetak 4–35 pada Shamela memuat biografi lain dan bahasan tentang tafsir ini; tidak saya ringkas di sini."
+]
+},
+{
+"type": "segment",
+"title": "Kata pembuka Ibnu Asyur: mengapa menulis tafsir ini",
+"ref": "Pembuka kitab · hlm. cetak 5–9 (page_id 36–40)",
+"ayat": [],
+"blocks": [
+{
+"t": "p",
+"x": "**Pujian pada Allah dan pada Al-Qur'an.** Ibnu Asyur membuka dengan puji dan salawat. Ia menggambarkan Al-Qur'an sebagai aturan umum yang terjaga, mukjizat yang keajaibannya makin tampak dari hari ke hari, pembenar kitab sebelumnya, dan penjaganya. Menurutnya, orang yang adil, beriman maupun menolak, pada akhirnya akan mengakui keagungannya. Salawat ia tujukan kepada Nabi, keluarga, dan para sahabat yang ia sebut sebagai bintang-bintang penunjuk jalan bagi orang yang berjalan di darat dan di laut. (Catatan kakinya merujuk pada sabda ‘sahabatku seperti bintang’ ⚠️; derajat riwayatnya tidak saya nilai.)"
+},
+{
+"t": "p",
+"x": "**Cita-cita lama.** Sejak lama ia ingin menafsirkan Al-Qur'an, kitab yang menghimpun kemaslahatan dunia dan agama, pokok-pokok ilmu, dan keindahan bahasa. Tetapi ia ragu dan berkali-kali menunda, karena takut pada beratnya tugas dan takut salah paham."
+},
+{
+"t": "p",
+"x": "**Dua jabatan yang mengubah keadaannya.** Ia menyebut tanggal 26 Ramadan 1331 H ketika diangkat menjadi qadhi, dan 26 Rajab 1341 H ketika pindah ke tugas fatwa. Ia mengaitkan keinginannya dengan perumpamaan Ibnu Rusyd Al-Jadd yang tertunda menulis *Al-Bayan wat-Tahshil* karena menjadi qadhi, dan dengan hadits tentang orang yang diberi hikmah, ia mengamalkannya, dan mengajarkannya ⚠️. Setelah itu ia bulat bertekad. Ia berkata bahwa ia maju seperti orang berani memasuki lembah singa, dan siap menanggung kemungkinan salah selama sudah berusaha sungguh-sungguh."
+},
+{
+"t": "p",
+"x": "**Sikapnya terhadap para ulama terdahulu.** Ia menolak dua sikap yang sama-sama merugikan: hanya duduk menjaga bangunan lama tanpa menambah, atau datang membawa kapak untuk menghancurkan semuanya. Jalannya ketiga: mengambil yang telah dibangun, merapikannya, menambahkannya, dan tidak merobohkannya. Ia mengingatkan bahwa mengabaikan jasa para pendahulu itu kufur nikmat. Tetapi ia juga berkata bahwa hanya mengulang pembicaraan lama menghalangi limpahan Al-Qur'an yang tak habis-habisnya."
+},
+{
+"t": "p",
+"x": "**Tafsir-tafsir yang ia pakai.** Ia menyebut Al-Kasysyaf (Az-Zamakhsyari), Al-Muharrar al-Wajiz (Ibnu Athiyyah), Mafatih al-Ghaib (Ar-Razi), Tafsir Al-Baidhawi, Tafsir Al-Alusi, catatan-catatan para ulama atas Al-Kasysyaf dan Al-Baidhawi, Tafsir Abu As-Su'ud, Tafsir Al-Qurthubi, Tafsir Ibnu Arafah dari catatan muridnya Al-Ubbi, tafsir-tafsir ahkam, dan Tafsir Ath-Thabari. Demi ringkas, ia tidak selalu menyebut sumber. Hal baru yang ia tulis, ia tandai sebagai yang tidak ia temukan dalam kitab-kitab itu, tanpa mengaku pasti tidak ada yang mendahuluinya."
+},
+{
+"t": "p",
+"x": "**Apa yang ia tonjolkan.** Ia melihat makna Al-Qur'an itu beragam: hukum, adab, kisah. Satu bidang menyentuh hampir setiap ayat, yaitu **kehalusan balaghah**, tetapi belum ada mufasir yang menulis khusus tentangnya. Maka ia bertekad menunjukkannya sebisanya. Ia juga memperhatikan **hubungan antarayat**, seperti Ar-Razi dan Al-Biqa'i, walau ia menilai hasil mereka sering belum memuaskan. Hubungan urutan antarsurah, menurutnya, bukan kewajiban mufasir. Di tiap surah ia menjelaskan **tujuan-tujuan pokoknya**, agar pembaca tidak melihat ayat-ayat seperti potongan terpisah. Ia juga berusaha menjelaskan **makna kata bahasa Arab dengan teliti**, karena banyak kamus kurang cermat."
+},
+{
+"t": "p",
+"x": "**Judul.** Ia menamainya *Tahrir al-Ma'na as-Sadid wa Tanwir al-'Aql al-Jadid min Tafsir al-Kitab al-Majid* (‘Meluruskan makna yang tepat dan menerangi akal yang baru dari tafsir Kitab yang mulia’), disingkat *At-Tahrir wa at-Tanwir min at-Tafsir*. Lalu ia berkata akan mulai dengan sejumlah muqaddimah yang membantu orang yang meneliti tafsir dan menghemat pengulangan."
+}
+],
+"notes": [
+"Kalimat 'tafsir ini sepadan dengan yang panjang-panjang' dan klaim keunggulan adalah ucapan Ibnu Asyur sendiri tentang kitabnya; bukan penilaian saya.",
+"Dua bait syair dalam catatan kaki hanya dirujuk, tidak dikutip.",
+"Hadits 'sahabatku seperti bintang' dan hadits 'tidak boleh iri kecuali pada dua orang' ditandai ⚠️; derajatnya tidak saya nilai."
+]
+}
+],
+"id": "m0",
+"kind": "muqaddimat"
+}

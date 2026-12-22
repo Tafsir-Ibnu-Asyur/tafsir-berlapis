@@ -1,5 +1,41 @@
 [
 {
+"n": -4,
+"id": "m0",
+"name": "Pembuka kitab: penulis dan alasan menulis",
+"ar": "المقدمة",
+"segs": 2,
+"words": 827,
+"kind": "muqaddimat"
+},
+{
+"n": -3,
+"id": "m1",
+"name": "Muqaddimah 1: Apa itu tafsir dan takwil",
+"ar": "المقدمة الأولى",
+"segs": 3,
+"words": 1448,
+"kind": "muqaddimat"
+},
+{
+"n": -2,
+"id": "m2",
+"name": "Muqaddimah 2: Bekal untuk menafsir",
+"ar": "المقدمة الثانية",
+"segs": 3,
+"words": 1863,
+"kind": "muqaddimat"
+},
+{
+"n": -1,
+"id": "m3",
+"name": "Muqaddimah 3: Menafsir dengan ilmu, bukan hanya riwayat",
+"ar": "المقدمة الثالثة",
+"segs": 3,
+"words": 2063,
+"kind": "muqaddimat"
+},
+{
 "n": 1,
 "id": "001",
 "name": "Al-Fatihah",
