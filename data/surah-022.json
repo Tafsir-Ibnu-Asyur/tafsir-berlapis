@@ -250,11 +250,132 @@
 ]
 },
 {
+"type": "segment",
+"title": "Al-Hajj 34–35 — Satu tempat ibadah bagi satu Tuhan, dan sifat orang-orang yang tunduk",
+"ref": "Al-Hajj: 34–35 · At-Tahrir wa at-Tanwir juz 17, hlm. 259–261 (Shamela page_id 6088–6090)",
+"ayat": [
+"وَلِكُلِّ أُمَّةٍ جَعَلْنَا مَنْسَكًا لِيَذْكُرُوا اسْمَ اللَّهِ عَلَى مَا رَزَقَهُمْ مِنْ بَهِيمَةِ الْأَنْعَامِ فَإِلَهُكُمْ إِلَهٌ وَاحِدٌ فَلَهُ أَسْلِمُوا وَبَشِّرِ الْمُخْبِتِينَ (34)",
+"الَّذِينَ إِذَا ذُكِرَ اللَّهُ وَجِلَتْ قُلُوبُهُمْ وَالصَّابِرِينَ عَلَى مَا أَصَابَهُمْ وَالْمُقِيمِي الصَّلَاةِ وَمِمَّا رَزَقْنَاهُمْ يُنْفِقُونَ (35)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Setiap umat punya tempat berkurban, tetapi satu saja.** Menurut Ibnu Asyur, \"umat\" di sini adalah penganut satu agama. Kaum muslimin punya satu tempat ibadah kurban, yaitu Baitul Atiq. Tujuan ayat ini membantah kaum musyrik yang membuat tempat-tempat ibadah bagi berhala mereka, lengkap dengan waktu dan tempat sembelih yang menyerupai manasik haji, misalnya Al-Ghabghab, tempat sembelih untuk berhala Al-Uzza. Kata *mansakan* dalam bentuk tunggal memberi makna \"satu, tidak berbilang\". Intinya ada pada penisbatan \"menjadikan\" kepada Allah."
+},
+{
+"t": "p",
+"x": "**Dari satu tempat ke satu Tuhan.** Karena Allah yang memberi rezeki hewan ternak yang dipakai untuk mendekat kepada-Nya, tidak pantas ada tempat ibadah untuk selain-Nya. \"Maka Tuhan kalian Tuhan Yang Esa\": andai tuhan itu banyak, syariatnya pasti berbeda-beda. Setelah itu, \"maka kepada-Nya berserahlah\", dengan susunan yang didahulukan untuk membatasi: berserahlah hanya kepada-Nya. *Islam* di sini adalah ketundukan sempurna dan kemurnian taat, yaitu meninggalkan semua tempat ibadah yang dibuat bagi selain Allah. Kata \"atas apa yang Dia rezekikan\" bisa berarti ketika mempersembahkan (menyembelih) hewan itu, bisa pula berarti \"karena\" rezeki itu."
+},
+{
+"t": "p",
+"x": "**Bacaan.** Mayoritas membaca *mansakan* (fathah pada sin); Hamzah, Al-Kisa'i, dan Khalaf membaca *mansikan* (kasrah). Keduanya berarti tempat menyembelih. Bentuk fathah sesuai kaidah, sedangkan kasrah bersifat *sama'i* (diambil dari penuturan Arab) seperti *masjid*. Abu Ali Al-Farisi menduga Al-Kisa'i mendengarnya dari orang Arab."
+},
+{
+"t": "p",
+"x": "**\"Dan berilah kabar gembira orang-orang mukhbit\".** Kalimat sisipan di tengah rangkaian nikmat, ditujukan kepada Nabi ﷺ; yang dimaksud adalah kaum muslimin. *Mukhbit* berasal dari *khabt*, tanah rendah, lalu dipinjam untuk orang rendah hati yang tidak sombong. Kerendahan hati adalah ciri orang beriman, sedangkan kesombongan ciri kaum musyrik (Ghafir: 35)."
+},
+{
+"t": "p",
+"x": "**Empat sifat sebagai wujud tawadhu'.** (1) Hati bergetar ketika nama Allah disebut. (2) Sabar atas gangguan di jalan Allah. (3) Menegakkan shalat. (4) Berinfak. Menurut Ibnu Asyur, bukan berarti harus lengkap keempatnya; ada mukmin yang tidak punya apa-apa untuk diinfakkan. Yang dimaksud adalah orang yang tidak meninggalkan satu pun darinya bila mampu. Infak yang dimaksud ialah infak kepada kaum mukmin yang lemah dan butuh, karena itulah kebiasaan orang yang rendah hati. Adapun menjamu tamu dan teman, orang Arab yang sombong pun melakukannya, bahkan seperti orang yang menanggung teman-teman dalam permainan undian (ia merujuk bait An-Nabighah, tidak dikutip). Sabar yang dimaksud adalah sabar atas gangguan di jalan Islam, bukan sabar di perang atau kehilangan orang tercinta yang juga dimiliki orang tegar yang sombong; namun sabar itu bernilai Islami bila berakhlak dengan adab Islam (Al-Baqarah: 155–156)."
+}
+],
+"notes": [
+"Kisah Al-Ghabghab sebagai tempat sembelih Al-Uzza adalah keterangan Ibnu Asyur; belum saya cek ke sumber lain.",
+"Bait An-Nabighah hanya dirujuk, tidak dikutip.",
+"Pembahasan nahwu dan qira'at saya ringkas."
+]
+},
+{
+"type": "segment",
+"title": "Al-Hajj 36 — Unta kurban sebagai syiar: berbaris, dimakan, dan diberikan",
+"ref": "Al-Hajj: 36 · hlm. 262–266 (page_id 6091–6095)",
+"ayat": [
+"وَالْبُدْنَ جَعَلْنَاهَا لَكُمْ مِنْ شَعَائِرِ اللَّهِ لَكُمْ فِيهَا خَيْرٌ فَاذْكُرُوا اسْمَ اللَّهِ عَلَيْهَا صَوَافَّ فَإِذَا وَجَبَتْ جُنُوبُهَا فَكُلُوا مِنْهَا وَأَطْعِمُوا الْقَانِعَ وَالْمُعْتَرَّ كَذَلِكَ سَخَّرْنَاهَا لَكُمْ لَعَلَّكُمْ تَشْكُرُونَ (36)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**\"Al-budn\" sebagai syiar Allah.** Ayat ini bersambung dengan \"setiap umat Kami jadikan tempat berkurban\" (ayat 34). Menurut Ibnu Asyur, Allah memerintahkan kurban *budn* dalam haji sejak zaman Ibrahim ﷺ, menjadikannya ganti rugi atas keringanan yang diambil dalam amalan haji, memerintahkannya sebagai sunnah, dan menjanjikan pahala besar. Karena penetapan itu, ia mendapat berkah, kehormatan, dan masuk syiar Allah. *Al-budn* adalah bentuk jamak *badanah*, unta besar dan gemuk. Penyebutan khusus unta karena ia paling utama sebagai hadyu, dagingnya banyak; sapi dan kambing menyusul berdasarkan sunnah, dan semuanya disebut *hadyu*. \"Syiar\" artinya tanda yang menandai haji dan punya kehormatan; dari sinilah *isy'ar*, yaitu memberi tanda pada kulit unta hadyu (dengan menusuk punuknya), sebagai persiapan menyembelih. ⚠️ Ibnu Asyur menyebut riwayat Malik dari Ibnu Umar tentang *taqlid* dan *isy'ar* di Dzul Hulaifah, serta hadits Abu Hurairah dalam *Al-Muwattha'* tentang orang yang menggiring badanah lalu Nabi ﷺ menyuruhnya menungganginya; keduanya hanya dilaporkan."
+},
+{
+"t": "p",
+"x": "**\"Bagi kalian ada kebaikan di dalamnya.\"** Kata \"kebaikan\" dibentuk nakirah untuk mengagungkan. Ibnu Asyur merinci manfaat dunia: fakir miskin mengambil daging, kulit, pelana, sandal, dan kalung tandanya; yang berkurban dan keluarganya kenyang dengan dagingnya pada hari penyembelihan; dan pahala akhirat bagi yang berkurban serta pahala syukur bagi yang menerima."
+},
+{
+"t": "p",
+"x": "**\"Shawaff\".** Bentuk jamak dari *shaffah*; unta-unta itu diberdirikan berbaris di tempat penyembelihan di Mina. ⚠️ Ia menyebut hadits Jabir dalam Shahih Muslim (haji wada'): Rasulullah ﷺ menyembelih 63 unta dengan tangannya, lalu menyerahkan tombak kepada Ali yang menyembelih sisanya sampai genap seratus; hanya dilaporkan. Penyebutan keadaan berbaris menambah keagungan pemandangan, seperti barisan pejuang \"bagai bangunan kokoh\" (Ash-Shaff: 4)."
+},
+{
+"t": "p",
+"x": "**\"Fa-idza wajabat junubuha\".** *Wajabat* berarti jatuh ke tanah, kiasan hilangnya ruh. Waktunya disebut agar kebaikan segera diambil: memberi makan fakir miskin dan makan yang berkurban. Disunnahkan sarapan hari Idul Adha dari hadyu sendiri."
+},
+{
+"t": "p",
+"x": "**Perintah \"makanlah\" itu apa hukumnya?** Menurut Ibnu Asyur perintah ini bermakna global dan tidak mungkin wajib, karena orang tidak diwajibkan melakukan yang sudah menjadi dorongan tabiatnya. Tujuannya membatalkan kebiasaan jahiliah yang melarang pemilik memakan hadyu. Jadi tinggal dua kemungkinan: boleh atau sunnah. Para fuqaha berbeda tentang makan dari hadyu wajib. Menurut riwayat Ibnu Asyur: Malik membolehkan (disunnahkan) kecuali dari fidyah gangguan, jaza' berburu, dan nadzar untuk orang miskin; Abu Hanifah membolehkan dari hadyu tamattu' dan qiran, bukan dari yang diwajibkan dan ditentukan saat ihram; Asy-Syafi'i (menurut nukilan Ibnul Arabi) melarang sama sekali dengan alasan qiyas. Ibnu Asyur menilai alasan itu tidak kuat dan bertentangan dengan lafaz ayat, apalagi sudah sahih bahwa Nabi ﷺ dan para sahabat makan dari hadyu. Ahmad membolehkan kecuali jaza' berburu dan nadzar. *(Ringkasan ini menurut Ibnu Asyur; penisbatan pendapat Asy-Syafi'i lewat Ibnul Arabi dan penilaian Ibnu Asyur perlu diperiksa di kitab mazhab. Bukan fatwa.)*"
+},
+{
+"t": "p",
+"x": "**\"Qani'\" dan \"mu'tarr\".** \"Berilah makan\" menurut Asy-Syafi'i wajib, dan inilah yang paling kuat menurut Ibnu Asyur, dan menurut Ibnul Arabi juga jelas dari Malik; Ibnu Asyur menambahkan yang masyhur dari Malik adalah orang yang menyembelih tanpa bersedekah tidak berdosa. *Al-qani'* adalah fakir yang meminta dengan merendahkan diri (*qunu'*, berbeda dengan *qana'ah*, merasa cukup). *Al-mu'tarr* adalah yang mendatangi tempat pembagian tanpa meminta. Ibnu Asyur menguatkan tafsir Malik bahwa mu'tarr adalah orang yang bertamu, mendatangi untuk mengharap pemberian, karena huruf athaf menandakan keduanya berbeda. Ia merujuk bait Al-Khafaji tentang *qani'*, dan ungkapan Az-Zamakhsyari dalam *Maqamat*, hanya dirujuk, tidak dikutip."
+},
+{
+"t": "p",
+"x": "**\"Demikianlah Kami menundukkannya untukmu.\"** Penegasan nikmat: manusia lemah, hewan itu kuat, tetapi satu orang bisa menggiring banyak unta yang patuh, dan menyakitinya dengan isy'ar dan tusukan. Andai Allah tidak menaruh kepatuhan itu dalam tabiatnya, ia sudah liar. \"Agar kalian bersyukur\" dengan mengesakan-Nya dalam ibadah, sindiran halus kepada kaum musyrik yang menempatkan syukur pada selain-Nya."
+}
+],
+"notes": [
+"⚠️ Hadits Abu Hurairah (Al-Muwattha'), riwayat Malik dari Ibnu Umar, dan hadits Jabir (Shahih Muslim) hanya dilaporkan; tidak saya nilai dan tidak saya cek di kitab asalnya.",
+"Pendapat Malik, Abu Hanifah, Asy-Syafi'i, dan Ahmad tentang makan dari hadyu adalah ringkasan Ibnu Asyur, belum saya bandingkan dengan kitab mazhab.",
+"Bait Al-Khafaji dan ucapan Az-Zamakhsyari hanya dirujuk.",
+"Pembahasan sharaf kata *budn* saya ringkas."
+]
+},
+{
+"type": "segment",
+"title": "Al-Hajj 37 — Yang sampai kepada Allah bukan daging dan darahnya, tetapi takwa",
+"ref": "Al-Hajj: 37 · hlm. 267–270 (page_id 6096–6099)",
+"ayat": [
+"لَنْ يَنَالَ اللَّهَ لُحُومُهَا وَلَا دِمَاؤُهَا وَلَكِنْ يَنَالُهُ التَّقْوَى مِنْكُمْ كَذَلِكَ سَخَّرَهَا لَكُمْ لِتُكَبِّرُوا اللَّهَ عَلَى مَا هَدَاكُمْ وَبَشِّرِ الْمُحْسِنِينَ (37)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Bukan daging, bukan darah.** Kalimat ini menjadi alasan bagi ayat sebelumnya: karena Allah tidak mengambil manfaat dari daging dan darahnya sementara kalian sempat memanfaatkannya, maka yang Dia inginkan hanyalah takwa kalian. *Nail* berarti sampai dan mengenai. Maksud peniadaan ini membatalkan kebiasaan kaum musyrik yang memercikkan darah kurban di tempat-tempat sembelih dan sekitar Ka'bah, juga menempelkan daging di sana. Al-Hasan meriwayatkan kebiasaan mereka melumuri dan membelah daging lalu memasangnya di sekitar Ka'bah sebagai persembahan untuk Allah. Ibnu Asyur menegaskan tradisi ini bagian dari keyakinan paganisme lama; bangsa Yunani membakar daging kurban hingga jadi abu karena mengira aromanya menyenangkan dewa, dan bangsa Mesir melempar makanan kepada buaya Nil."
+},
+{
+"t": "p",
+"x": "**Kurban itu sarana, bukan tujuan.** Menurut Ibnu Asyur, ayat ini mengisyaratkan bahwa mengalirkan darah dan memotong daging bukan inti ibadah, melainkan perantara agar manusia bisa memanfaatkan hadyu, sebab daging dan kulitnya hanya bisa dimanfaatkan dengan menyembelih. Maksud syariatnya manfaat bagi orang-orang: yang berkurban makan pada hari raya mereka (⚠️ sabda Nabi ﷺ tentang hari Nahr, \"hari kalian makan dari nusuk kalian\", dikutip tanpa sanad), jamaah yang tidak berkurban makan dari kiriman kerabat, dan fakir penduduk Haram kenyang, membawa bekal, dan memakai kulit dan pelananya (lihat juga Al-Ma'idah: 97)."
+},
+{
+"t": "p",
+"x": "**Pendapat pribadi Ibnu Asyur tentang kelebihan hadyu.** Ia menyebut pertanyaan yang berulang: bila hadyu berlimpah jauh melebihi kebutuhan jamaah, lebih bermanfaat menjual yang masih hidup dan memberikan uangnya kepada orang butuh, atau mengawetkan daging agar tahan lama. Ia mengatakan fuqaha masa itu ragu, dan kebanyakan fatwa menilai pengawetan menyalahi ibadah hadyu. Pendapatnya sendiri: untuk sisa yang melebihi kebutuhan orang selama hari-hari haji, boleh dijual dan diawetkan agar bermanfaat bagi yang butuh sepanjang tahun, karena lebih sesuai maksud syariat (menjaga manfaat orang miskin dan menjaga harta) tanpa membatalkan penyembelihan sebanyak yang dibutuhkan. Ia juga menyarankan membagi penyembelihan pada tiga hari tasyriq dan tidak menghabiskan semuanya di hari pertama demi keutamaan bersegera. Ia mengqiyaskannya dengan menjual kuda wakaf yang rusak. Hukum hadyu menurutnya gabungan ta'abbud dan ta'lil, dan unsur ta'lil lebih kuat dengan illat manfaat bagi muslimin. *(Ini ijtihad Ibnu Asyur yang ia sendiri akui dilematis; bukan fatwa. Praktik penyembelihan haji hari ini diatur otoritas penyelenggara.)*"
+},
+{
+"t": "p",
+"x": "**Takwa yang \"sampai\".** Kata *yanaluhu* disesuaikan dengan kata sebelumnya (*musyakalah*), dan dipinjam untuk berkaitannya ilmu Allah dengan takwa mereka. Takwa itu mencakup menyebut nama Allah atas hewan dan menyedekahkan sebagian untuk orang butuh. Frasa \"darimu\" (*minkum*) memperindah kiasan, dan susunan yang lebih panjang itu menambah makna balaghah."
+},
+{
+"t": "p",
+"x": "**\"Agar kalian mengagungkan Allah atas petunjuk-Nya\".** Pengulangan \"demikianlah Dia menundukkannya\" menegaskan bahwa memuji Allah yang menundukkan hewan itu adalah pokok syukur. *Ala ma hadakum* bermakna \"ketika kalian mampu menyembelihnya\", dan petunjuk yang dimaksud adalah syariat hadyu pada waktu-waktunya demi manfaat manusia dan rezeki penduduk Haram yang dipilih Allah sebagai penyeru tauhid. \"Dan berilah kabar gembira orang-orang yang berbuat baik\" muncul dengan menyebut sifat *muhsinin*, sebab mereka telah mendapat petunjuk dan mengamalkannya dengan baik. Ibnu Asyur juga menyebut bacaan Ya'qub *tanalu* (dengan ta')."
+}
+],
+"notes": [
+"⚠️ Sabda Nabi ﷺ tentang hari Nahr dikutip Ibnu Asyur tanpa sanad; hanya dilaporkan.",
+"Riwayat Al-Hasan tentang kebiasaan jahiliah hanya dilaporkan.",
+"Keterangan tentang paganisme Yunani dan Mesir adalah penuturan Ibnu Asyur, bukan kutipan sumber.",
+"Usulan Ibnu Asyur tentang menjual atau mengawetkan hadyu dan pembagian tiga hari adalah ijtihadnya sendiri, bukan fatwa.",
+"Hlm. 6100 (kelanjutan kecil ayat 37) belum dibaca; bagian \"wa basysyir al-muhsinin\" diringkas dari hlm. 6099."
+]
+},
+{
 "type": "verify",
 "title": "Catatan verifikasi hadits, atsar, dan sumber",
 "ref": "",
 "ayat": [],
 "blocks": [
+{
+"t": "p",
+"x": "⚠️ Al-Hajj 34–37: halaman Shamela page_id 6088–6099 dibaca; hlm. 6100 belum dibaca. Rujukan hadits dan pendapat mazhab hanya dilaporkan."
+},
 {
 "t": "p",
 "x": "⚠️ Al-Hajj 25: halaman Shamela page_id 6064–6068 dibaca utuh; ayat 24 hanya disinggung untuk konteks."
