@@ -182,7 +182,7 @@ async function viewSurah(id, seg, q) {
   let h = `<div class="surah-head"><div class="big" lang="ar">${s.ar}</div><h1>${esc(s.name)}</h1></div>
     <div class="src">${esc(s.source.replace(/\s*\(Shamela[^)]*\)/, ''))}</div>
     <div class="banner">${s.kind === 'pilihan'
-      ? '<b>Draf, ayat pilihan.</b> Hanya ayat haji dan umrah yang dipilih, bukan seluruh surat. Isinya terjemahan dekat dari Ibn Asyur (lebih rinci daripada ringkasan), dengan kata-kata penjelas ringan dari saya. Hadits dan atsar hanya ditandai ⚠️, tidak dinilai. Belum diperiksa Ustadz.'
+      ? '<b>Draf, ayat pilihan.</b> Hanya ayat haji dan umrah yang dipilih, bukan seluruh surat. Isinya terjemahan dekat dari Ibnu Asyur (lebih rinci daripada ringkasan), dengan kata-kata penjelas ringan dari saya. Hadits dan atsar hanya ditandai ⚠️, tidak dinilai. Belum diperiksa Ustadz.'
       : adaptif
       ? '<b>Draf, gaya naratif.</b> Ini narasi adaptif dari 22 segmen, bukan terjemahan penuh. Tiga butir masih menunggu pengecekan ke teks Arab.'
       : '<b>Draf, ringkasan prosa.</b> Isinya merangkum Ibnu Asyur dan sebagian bagian hanya diparafrasekan. Hadits dan atsar hanya ditandai ⚠️, tidak dinilai.'}</div>`;
