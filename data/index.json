@@ -1,6 +1,6 @@
 [
 {
-"n": -10,
+"n": -11,
 "id": "m0",
 "name": "Pembuka kitab: penulis dan alasan menulis",
 "ar": "المقدمة",
@@ -9,7 +9,7 @@
 "kind": "muqaddimat"
 },
 {
-"n": -9,
+"n": -10,
 "id": "m1",
 "name": "Muqaddimah 1: Apa itu tafsir dan takwil",
 "ar": "المقدمة الأولى",
@@ -18,7 +18,7 @@
 "kind": "muqaddimat"
 },
 {
-"n": -8,
+"n": -9,
 "id": "m2",
 "name": "Muqaddimah 2: Bekal untuk menafsir",
 "ar": "المقدمة الثانية",
@@ -27,7 +27,7 @@
 "kind": "muqaddimat"
 },
 {
-"n": -7,
+"n": -8,
 "id": "m3",
 "name": "Muqaddimah 3: Menafsir dengan ilmu, bukan hanya riwayat",
 "ar": "المقدمة الثالثة",
@@ -36,7 +36,7 @@
 "kind": "muqaddimat"
 },
 {
-"n": -6,
+"n": -7,
 "id": "m4",
 "name": "Muqaddimah 4: Tujuan mufasir dan tujuan Al-Qur'an",
 "ar": "المقدمة الرابعة",
@@ -45,7 +45,7 @@
 "kind": "muqaddimat"
 },
 {
-"n": -5,
+"n": -6,
 "id": "m5",
 "name": "Muqaddimah 5: Sebab turun ayat",
 "ar": "المقدمة الخامسة",
@@ -54,7 +54,7 @@
 "kind": "muqaddimat"
 },
 {
-"n": -4,
+"n": -5,
 "id": "m6",
 "name": "Muqaddimah 6: Qira'at",
 "ar": "المقدمة السادسة",
@@ -63,7 +63,7 @@
 "kind": "muqaddimat"
 },
 {
-"n": -3,
+"n": -4,
 "id": "m7",
 "name": "Muqaddimah 7: Kisah-kisah Al-Qur'an",
 "ar": "المقدمة السابعة",
@@ -72,7 +72,7 @@
 "kind": "muqaddimat"
 },
 {
-"n": -2,
+"n": -3,
 "id": "m8",
 "name": "Muqaddimah 8: Nama, ayat, dan surah Al-Qur'an",
 "ar": "المقدمة الثامنة",
@@ -81,12 +81,21 @@
 "kind": "muqaddimat"
 },
 {
-"n": -1,
+"n": -2,
 "id": "m9",
 "name": "Muqaddimah 9: Makna yang dimuat kalimat Al-Qur'an",
 "ar": "المقدمة التاسعة",
 "segs": 3,
 "words": 2007,
+"kind": "muqaddimat"
+},
+{
+"n": -1,
+"id": "m10",
+"name": "Muqaddimah 10: Kemukjizatan Al-Qur'an",
+"ar": "المقدمة العاشرة",
+"segs": 5,
+"words": 4401,
 "kind": "muqaddimat"
 },
 {
