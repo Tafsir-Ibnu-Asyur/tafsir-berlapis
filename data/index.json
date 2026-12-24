@@ -1,1 +1,1015 @@
-[{"n": -11, "id": "m0", "name": "Pembuka kitab: penulis dan alasan menulis", "ar": "المقدمة", "segs": 2, "words": 827, "kind": "muqaddimat"}, {"n": -10, "id": "m1", "name": "Muqaddimah 1: Apa itu tafsir dan takwil", "ar": "المقدمة الأولى", "segs": 3, "words": 1448, "kind": "muqaddimat"}, {"n": -9, "id": "m2", "name": "Muqaddimah 2: Bekal untuk menafsir", "ar": "المقدمة الثانية", "segs": 3, "words": 1863, "kind": "muqaddimat"}, {"n": -8, "id": "m3", "name": "Muqaddimah 3: Menafsir dengan ilmu, bukan hanya riwayat", "ar": "المقدمة الثالثة", "segs": 4, "words": 2233, "kind": "muqaddimat"}, {"n": -7, "id": "m4", "name": "Muqaddimah 4: Tujuan mufasir dan tujuan Al-Qur'an", "ar": "المقدمة الرابعة", "segs": 5, "words": 1948, "kind": "muqaddimat"}, {"n": -6, "id": "m5", "name": "Muqaddimah 5: Sebab turun ayat", "ar": "المقدمة الخامسة", "segs": 3, "words": 1212, "kind": "muqaddimat"}, {"n": -5, "id": "m6", "name": "Muqaddimah 6: Qira'at", "ar": "المقدمة السادسة", "segs": 5, "words": 2883, "kind": "muqaddimat"}, {"n": -4, "id": "m7", "name": "Muqaddimah 7: Kisah-kisah Al-Qur'an", "ar": "المقدمة السابعة", "segs": 4, "words": 1581, "kind": "muqaddimat"}, {"n": -3, "id": "m8", "name": "Muqaddimah 8: Nama, ayat, dan surah Al-Qur'an", "ar": "المقدمة الثامنة", "segs": 8, "words": 5204, "kind": "muqaddimat"}, {"n": -2, "id": "m9", "name": "Muqaddimah 9: Makna yang dimuat kalimat Al-Qur'an", "ar": "المقدمة التاسعة", "segs": 3, "words": 2007, "kind": "muqaddimat"}, {"n": -1, "id": "m10", "name": "Muqaddimah 10: Kemukjizatan Al-Qur'an", "ar": "المقدمة العاشرة", "segs": 9, "words": 8024, "kind": "muqaddimat"}, {"n": 1, "id": "001", "name": "Al-Fatihah", "ar": "سُورَةُ الْفَاتِحَة", "segs": 22, "words": 8499, "kind": "adaptif"}, {"n": 2, "id": "002", "name": "Al-Baqarah (ayat pilihan)", "ar": "سُورَةُ الْبَقَرَةِ", "segs": 27, "words": 13608, "kind": "pilihan"}, {"n": 3, "id": "003", "name": "Ali 'Imran (ayat pilihan)", "ar": "سُورَةُ آلِ عِمْرَانَ", "segs": 4, "words": 3675, "kind": "pilihan"}, {"n": 4, "id": "004", "name": "Nisa", "ar": "سُورَةُ النِّسَاءِ", "segs": 108, "words": 40077}, {"n": 5, "id": "005", "name": "Maidah", "ar": "سُورَةُ الْمَائِدَةِ", "segs": 96, "words": 33567}, {"n": 6, "id": "006", "name": "Anam", "ar": "سُورَةُ الْأَنْعَامِ", "segs": 288, "words": 86849}, {"n": 7, "id": "007", "name": "Araf", "ar": "سُورَةُ الْأَعْرَافِ", "segs": 255, "words": 99450}, {"n": 8, "id": "008", "name": "Anfal", "ar": "سُورَةُ الْأَنْفَالِ", "segs": 60, "words": 14350}, {"n": 9, "id": "009", "name": "Tawbah", "ar": "سُورَةُ التَّوْبَةِ", "segs": 80, "words": 31880}, {"n": 10, "id": "010", "name": "Yunus", "ar": "سُورَةُ يُونُسَ", "segs": 84, "words": 19878}, {"n": 11, "id": "011", "name": "Hud", "ar": "سُورَةُ هُودٍ", "segs": 71, "words": 18557}, {"n": 12, "id": "012", "name": "Yusuf", "ar": "سُورَةُ يُوسُفَ", "segs": 58, "words": 13328}, {"n": 13, "id": "013", "name": "Ar-Ra'd", "ar": "سُورَةُ الرَّعْدِ", "segs": 34, "words": 7053}, {"n": 14, "id": "014", "name": "Ibrahim", "ar": "سُورَةُ إِبْرَاهِيمَ", "segs": 30, "words": 6105}, {"n": 15, "id": "015", "name": "Al-Hijr", "ar": "سُورَةُ الْحِجْرِ", "segs": 30, "words": 6469}, {"n": 16, "id": "016", "name": "Nahl", "ar": "سُورَةُ النَّحْلِ", "segs": 62, "words": 17812}, {"n": 17, "id": "017", "name": "Isra", "ar": "سُورَةُ الْإِسْرَاءِ", "segs": 72, "words": 20830}, {"n": 18, "id": "018", "name": "Kahf", "ar": "سُورَةُ الْكَهْفِ", "segs": 75, "words": 17462}, {"n": 19, "id": "019", "name": "Maryam", "ar": "سُورَةُ مَرْيَمَ", "segs": 36, "words": 6355}, {"n": 20, "id": "020", "name": "Taha", "ar": "سُورَةُ طه", "segs": 54, "words": 10180}, {"n": 21, "id": "021", "name": "Anbiya", "ar": "سُورَةُ الْأَنْبِيَاءِ", "segs": 51, "words": 12578}, {"n": 22, "id": "022", "name": "Al-Hajj", "ar": "سُورَةُ الْحَجِّ", "segs": 47, "words": 14068}, {"n": 23, "id": "023", "name": "Al-Mu'minun", "ar": "سُورَةُ الْمُؤْمِنُونَ", "segs": 35, "words": 7724}, {"n": 24, "id": "024", "name": "Nur", "ar": "سُورَةُ النُّورِ", "segs": 48, "words": 15257}, {"n": 25, "id": "025", "name": "Al-Furqan", "ar": "سُورَةُ الْفُرْقَانِ", "segs": 40, "words": 9981}, {"n": 26, "id": "026", "name": "Asy-Syu'ara'", "ar": "سُورَةُ الشُّعَرَاءِ", "segs": 34, "words": 6519}, {"n": 27, "id": "027", "name": "An-Naml", "ar": "سُورَةُ النَّمْلِ", "segs": 36, "words": 6530}, {"n": 28, "id": "028", "name": "Al-Qashash", "ar": "سُورَةُ الْقَصَصِ", "segs": 58, "words": 18384}, {"n": 29, "id": "029", "name": "Al-'Ankabut", "ar": "سُورَةُ الْعَنْكَبُوتِ", "segs": 29, "words": 9683}, {"n": 30, "id": "030", "name": "Ar-Rum", "ar": "سُورَةُ الرُّومِ", "segs": 27, "words": 7326}, {"n": 31, "id": "031", "name": "Luqman", "ar": "سُورَةُ لُقْمَانَ", "segs": 21, "words": 6464}, {"n": 32, "id": "032", "name": "As-Sajdah", "ar": "سُورَةُ السَّجْدَةِ", "segs": 10, "words": 3811}, {"n": 33, "id": "033", "name": "Ahzab", "ar": "سُورَةُ الْأَحْزَابِ", "segs": 57, "words": 17186}, {"n": 34, "id": "034", "name": "Saba'", "ar": "سُورَةُ سَبَإٍ", "segs": 36, "words": 9773}, {"n": 35, "id": "035", "name": "Fathir", "ar": "سُورَةُ فَاطِرٍ", "segs": 28, "words": 6190}, {"n": 36, "id": "036", "name": "Yasin", "ar": "سُورَةُ يس", "segs": 32, "words": 9943}, {"n": 37, "id": "037", "name": "Ash-Shaffat", "ar": "سُورَةُ الصَّافَّاتِ", "segs": 38, "words": 7648}, {"n": 38, "id": "038", "name": "Sad", "ar": "سُورَةُ ص", "segs": 37, "words": 10186}, {"n": 39, "id": "039", "name": "Zumar", "ar": "سُورَةُ الزُّمَرِ", "segs": 59, "words": 14529}, {"n": 40, "id": "040", "name": "Ghafir", "ar": "سُورَةُ غَافِرٍ", "segs": 52, "words": 18273}, {"n": 41, "id": "041", "name": "Fussilat", "ar": "سُورَةُ فُصِّلَتْ", "segs": 37, "words": 9200}, {"n": 42, "id": "042", "name": "Asy-Syura", "ar": "سُورَةُ الشُّورَى", "segs": 37, "words": 9411}, {"n": 43, "id": "043", "name": "Zukhruf", "ar": "سُورَةُ الزُّخْرُفِ", "segs": 49, "words": 8508}, {"n": 44, "id": "044", "name": "Ad-Dukhan", "ar": "سُورَةُ الدُّخَانِ", "segs": 9, "words": 3186}, {"n": 45, "id": "045", "name": "Al-Jatsiyah", "ar": "سُورَةُ الْجَاثِيَةِ", "segs": 14, "words": 4954}, {"n": 46, "id": "046", "name": "Al-Ahqaf", "ar": "سُورَةُ الْأَحْقَافِ", "segs": 20, "words": 6084}, {"n": 47, "id": "047", "name": "Muhammad", "ar": "سُورَةُ مُحَمَّدٍ", "segs": 20, "words": 6337}, {"n": 48, "id": "048", "name": "Al-Fath", "ar": "سُورَةُ الْفَتْحِ", "segs": 21, "words": 6390}, {"n": 49, "id": "049", "name": "Al-Hujurat", "ar": "سُورَةُ الْحُجُرَاتِ", "segs": 12, "words": 2850}, {"n": 50, "id": "050", "name": "Qaf", "ar": "سُورَةُ ق", "segs": 17, "words": 4638}, {"n": 51, "id": "051", "name": "Adz-Dzariyat", "ar": "سُورَةُ الذَّارِيَاتِ", "segs": 14, "words": 5033}, {"n": 52, "id": "052", "name": "Ath-Thur", "ar": "سُورَةُ الطُّورِ", "segs": 10, "words": 2951}, {"n": 53, "id": "053", "name": "An-Najm", "ar": "سُورَةُ النَّجْمِ", "segs": 23, "words": 6263}, {"n": 54, "id": "054", "name": "Al-Qamar", "ar": "سُورَةُ الْقَمَرِ", "segs": 14, "words": 3818}, {"n": 55, "id": "055", "name": "Ar-Rahman", "ar": "سُورَةُ الرَّحْمَنِ", "segs": 10, "words": 3402}, {"n": 56, "id": "056", "name": "Al-Waqi'ah", "ar": "سُورَةُ الْوَاقِعَةِ", "segs": 24, "words": 5920}, {"n": 57, "id": "057", "name": "Al-Hadid", "ar": "سُورَةُ الْحَدِيدِ", "segs": 22, "words": 5359}, {"n": 58, "id": "058", "name": "Al-Mujadilah", "ar": "سُورَةُ الْمُجَادَلَةِ", "segs": 10, "words": 3726}, {"n": 59, "id": "059", "name": "Al-Hasyr", "ar": "سُورَةُ الْحَشْرِ", "segs": 9, "words": 1992}, {"n": 60, "id": "060", "name": "Al-Mumtahanah", "ar": "سُورَةُ الْمُمْتَحِنَةِ", "segs": 10, "words": 3368}, {"n": 61, "id": "061", "name": "Ash-Shaff", "ar": "سُورَةُ الصَّفِّ", "segs": 11, "words": 5235}, {"n": 62, "id": "062", "name": "Al-Jumu'ah", "ar": "سُورَةُ الْجُمُعَةِ", "segs": 9, "words": 3972}, {"n": 63, "id": "063", "name": "Al-Munafiqun", "ar": "سُورَةُ الْمُنَافِقُونَ", "segs": 8, "words": 3579}, {"n": 64, "id": "064", "name": "At-Taghabun", "ar": "سُورَةُ التَّغَابُنِ", "segs": 15, "words": 6444}, {"n": 65, "id": "065", "name": "Ath-Thalaq", "ar": "سورة الطلاق", "segs": 12, "words": 7079}, {"n": 66, "id": "066", "name": "At-Tahrim", "ar": "سورة التحريم", "segs": 8, "words": 6196}, {"n": 67, "id": "067", "name": "Al-Mulk", "ar": "سورة الملك", "segs": 13, "words": 8448}, {"n": 68, "id": "068", "name": "Al-Qalam", "ar": "سورة القلم", "segs": 24, "words": 10218}, {"n": 69, "id": "069", "name": "Al-Haqqah", "ar": "سورة الحاقة", "segs": 17, "words": 6908}, {"n": 70, "id": "070", "name": "Al-Ma'arij", "ar": "سُورَةُ الْمَعَارِجِ", "segs": 12, "words": 5972}, {"n": 71, "id": "071", "name": "Nuh", "ar": "سُورَةُ نُوحٍ", "segs": 18, "words": 5712}, {"n": 72, "id": "072", "name": "Al-Jinn", "ar": "سورة الجن", "segs": 17, "words": 6443}, {"n": 73, "id": "073", "name": "Al-Muzzammil", "ar": "سورة المزمل", "segs": 13, "words": 6270}, {"n": 74, "id": "074", "name": "Al-Muddatstsir", "ar": "سورة المدثر", "segs": 13, "words": 6773}, {"n": 75, "id": "075", "name": "Al-Qiyamah", "ar": "سُورَةُ الْقِيَامَةِ", "segs": 14, "words": 6420}, {"n": 76, "id": "076", "name": "Al-Insan", "ar": "سورة الإنسان", "segs": 11, "words": 6231}, {"n": 77, "id": "077", "name": "Al-Mursalat", "ar": "سُورَةُ الْمُرْسَلَاتِ", "segs": 14, "words": 6947}, {"n": 78, "id": "078", "name": "An-Naba'", "ar": "سورة النبأ", "segs": 11, "words": 5301}, {"n": 79, "id": "079", "name": "An-Nazi'at", "ar": "سُورَةُ النَّازِعَاتِ", "segs": 7, "words": 4022}, {"n": 80, "id": "080", "name": "'Abasa", "ar": "سُورَةُ عَبَسَ", "segs": 8, "words": 4664}, {"n": 81, "id": "081", "name": "At-Takwir", "ar": "سُورَةُ التَّكْوِيرِ", "segs": 5, "words": 3116}, {"n": 82, "id": "082", "name": "Al-Infithar", "ar": "سُورَةُ الِانْفِطَارِ", "segs": 5, "words": 3266}, {"n": 83, "id": "083", "name": "Al-Muthaffifin", "ar": "سُورَةُ الْمُطَفِّفِينَ", "segs": 4, "words": 3820}, {"n": 84, "id": "084", "name": "Al-Insyiqaq", "ar": "سُورَةُ الِانْشِقَاقِ", "segs": 4, "words": 3818}, {"n": 85, "id": "085", "name": "Al-Buruj", "ar": "سُورَةُ الْبُرُوجِ", "segs": 5, "words": 4050}, {"n": 86, "id": "086", "name": "At-Tariq", "ar": "سُورَةُ الطَّارِقِ", "segs": 4, "words": 3131}, {"n": 87, "id": "087", "name": "Al-A'la", "ar": "سُورَةُ الْأَعْلَى", "segs": 5, "words": 6082}, {"n": 88, "id": "088", "name": "Al-Ghasyiyah", "ar": "سُورَةُ الْغَاشِيَةِ", "segs": 4, "words": 4052}, {"n": 89, "id": "089", "name": "Al-Fajr", "ar": "سُورَةُ الْفَجْرِ", "segs": 5, "words": 6788}, {"n": 90, "id": "090", "name": "Al-Balad", "ar": "سُورَةُ الْبَلَدِ", "segs": 5, "words": 5192}, {"n": 91, "id": "091", "name": "Asy-Syams", "ar": "سُورَةُ الشَّمْسِ", "segs": 5, "words": 2667}, {"n": 92, "id": "092", "name": "Al-Lail", "ar": "سُورَةُ اللَّيْلِ", "segs": 4, "words": 4049}, {"n": 93, "id": "093", "name": "Ad-Dhuha", "ar": "سُورَةُ الضُّحَى", "segs": 4, "words": 3124}, {"n": 94, "id": "094", "name": "Al-Insyirah (Asy-Syarh)", "ar": "سُورَةُ الشَّرْحِ", "segs": 7, "words": 2943}, {"n": 95, "id": "095", "name": "At-Tin", "ar": "سُورَةُ التِّينِ", "segs": 3, "words": 3718}, {"n": 96, "id": "096", "name": "Al-'Alaq", "ar": "سُورَةُ الْعَلَقِ", "segs": 5, "words": 5403}, {"n": 97, "id": "097", "name": "Al-Qadr", "ar": "سُورَةُ الْقَدْرِ", "segs": 3, "words": 3050}, {"n": 98, "id": "098", "name": "Al-Bayyinah", "ar": "سُورَةُ الْبَيِّنَةِ", "segs": 5, "words": 4932}, {"n": 99, "id": "099", "name": "Az-Zalzalah", "ar": "سُورَةُ الزَّلْزَلَةِ", "segs": 3, "words": 2121}, {"n": 100, "id": "100", "name": "Al-'Adiyat", "ar": "سُورَةُ الْعَادِيَاتِ", "segs": 4, "words": 3012}, {"n": 101, "id": "101", "name": "Al-Qari'ah", "ar": "سُورَةُ الْقَارِعَةِ", "segs": 4, "words": 1929}, {"n": 102, "id": "102", "name": "At-Takatsur", "ar": "سُورَةُ التَّكَاثُرِ", "segs": 4, "words": 2289}, {"n": 103, "id": "103", "name": "Al-'Ashr", "ar": "سُورَةُ الْعَصْرِ", "segs": 3, "words": 2060}, {"n": 104, "id": "104", "name": "Al-Humazah", "ar": "سُورَةُ الْهُمَزَةِ", "segs": 3, "words": 1701}, {"n": 105, "id": "105", "name": "Al-Fil", "ar": "سُورَةُ الْفِيلِ", "segs": 4, "words": 1959}, {"n": 106, "id": "106", "name": "Quraisy", "ar": "سُورَةُ قُرَيْشٍ", "segs": 3, "words": 2082}, {"n": 107, "id": "107", "name": "Al-Ma'un", "ar": "سُورَةُ الْمَاعُونِ", "segs": 3, "words": 1890}, {"n": 108, "id": "108", "name": "Al-Kautsar", "ar": "سُورَةُ الْكَوْثَرِ", "segs": 3, "words": 1731}, {"n": 109, "id": "109", "name": "Al-Kafirun", "ar": "سُورَةُ الْكَافِرُونَ", "segs": 3, "words": 1387}, {"n": 110, "id": "110", "name": "An-Nashr", "ar": "سُورَةُ النَّصْرِ", "segs": 6, "words": 3008}, {"n": 111, "id": "111", "name": "Al-Masad (Tabbat)", "ar": "سُورَةُ الْمَسَدِ", "segs": 3, "words": 1773}, {"n": 112, "id": "112", "name": "Al-Ikhlas", "ar": "سُورَةُ الْإِخْلَاصِ", "segs": 8, "words": 3113}, {"n": 113, "id": "113", "name": "Al-Falaq", "ar": "سُورَةُ الْفَلَقِ", "segs": 7, "words": 2125}, {"n": 114, "id": "114", "name": "An-Nas", "ar": "سُورَةُ النَّاسِ", "segs": 7, "words": 1646}]
+[
+{
+"n": -11,
+"id": "m0",
+"name": "Pembuka kitab: penulis dan alasan menulis",
+"ar": "المقدمة",
+"segs": 2,
+"words": 827,
+"kind": "muqaddimat"
+},
+{
+"n": -10,
+"id": "m1",
+"name": "Muqaddimah 1: Apa itu tafsir dan takwil",
+"ar": "المقدمة الأولى",
+"segs": 3,
+"words": 1448,
+"kind": "muqaddimat"
+},
+{
+"n": -9,
+"id": "m2",
+"name": "Muqaddimah 2: Bekal untuk menafsir",
+"ar": "المقدمة الثانية",
+"segs": 3,
+"words": 1863,
+"kind": "muqaddimat"
+},
+{
+"n": -8,
+"id": "m3",
+"name": "Muqaddimah 3: Menafsir dengan ilmu, bukan hanya riwayat",
+"ar": "المقدمة الثالثة",
+"segs": 4,
+"words": 2233,
+"kind": "muqaddimat"
+},
+{
+"n": -7,
+"id": "m4",
+"name": "Muqaddimah 4: Tujuan mufasir dan tujuan Al-Qur'an",
+"ar": "المقدمة الرابعة",
+"segs": 5,
+"words": 1948,
+"kind": "muqaddimat"
+},
+{
+"n": -6,
+"id": "m5",
+"name": "Muqaddimah 5: Sebab turun ayat",
+"ar": "المقدمة الخامسة",
+"segs": 3,
+"words": 1212,
+"kind": "muqaddimat"
+},
+{
+"n": -5,
+"id": "m6",
+"name": "Muqaddimah 6: Qira'at",
+"ar": "المقدمة السادسة",
+"segs": 5,
+"words": 2883,
+"kind": "muqaddimat"
+},
+{
+"n": -4,
+"id": "m7",
+"name": "Muqaddimah 7: Kisah-kisah Al-Qur'an",
+"ar": "المقدمة السابعة",
+"segs": 4,
+"words": 1581,
+"kind": "muqaddimat"
+},
+{
+"n": -3,
+"id": "m8",
+"name": "Muqaddimah 8: Nama, ayat, dan surah Al-Qur'an",
+"ar": "المقدمة الثامنة",
+"segs": 8,
+"words": 5204,
+"kind": "muqaddimat"
+},
+{
+"n": -2,
+"id": "m9",
+"name": "Muqaddimah 9: Makna yang dimuat kalimat Al-Qur'an",
+"ar": "المقدمة التاسعة",
+"segs": 3,
+"words": 2007,
+"kind": "muqaddimat"
+},
+{
+"n": -1,
+"id": "m10",
+"name": "Muqaddimah 10: Kemukjizatan Al-Qur'an",
+"ar": "المقدمة العاشرة",
+"segs": 9,
+"words": 8024,
+"kind": "muqaddimat"
+},
+{
+"n": 1,
+"id": "001",
+"name": "Al-Fatihah",
+"ar": "سُورَةُ الْفَاتِحَة",
+"segs": 22,
+"words": 8499,
+"kind": "adaptif"
+},
+{
+"n": 2,
+"id": "002",
+"name": "Al-Baqarah (ayat pilihan)",
+"ar": "سُورَةُ الْبَقَرَةِ",
+"segs": 27,
+"words": 13608,
+"kind": "pilihan"
+},
+{
+"n": 3,
+"id": "003",
+"name": "Ali 'Imran",
+"ar": "سُورَةُ آلِ عِمْرَانَ",
+"segs": 170,
+"words": 41422
+},
+{
+"n": 4,
+"id": "004",
+"name": "Nisa",
+"ar": "سُورَةُ النِّسَاءِ",
+"segs": 108,
+"words": 40077
+},
+{
+"n": 5,
+"id": "005",
+"name": "Maidah",
+"ar": "سُورَةُ الْمَائِدَةِ",
+"segs": 96,
+"words": 33567
+},
+{
+"n": 6,
+"id": "006",
+"name": "Anam",
+"ar": "سُورَةُ الْأَنْعَامِ",
+"segs": 288,
+"words": 86849
+},
+{
+"n": 7,
+"id": "007",
+"name": "Araf",
+"ar": "سُورَةُ الْأَعْرَافِ",
+"segs": 255,
+"words": 99450
+},
+{
+"n": 8,
+"id": "008",
+"name": "Anfal",
+"ar": "سُورَةُ الْأَنْفَالِ",
+"segs": 60,
+"words": 14350
+},
+{
+"n": 9,
+"id": "009",
+"name": "Tawbah",
+"ar": "سُورَةُ التَّوْبَةِ",
+"segs": 80,
+"words": 31880
+},
+{
+"n": 10,
+"id": "010",
+"name": "Yunus",
+"ar": "سُورَةُ يُونُسَ",
+"segs": 84,
+"words": 19878
+},
+{
+"n": 11,
+"id": "011",
+"name": "Hud",
+"ar": "سُورَةُ هُودٍ",
+"segs": 71,
+"words": 18557
+},
+{
+"n": 12,
+"id": "012",
+"name": "Yusuf",
+"ar": "سُورَةُ يُوسُفَ",
+"segs": 58,
+"words": 13328
+},
+{
+"n": 13,
+"id": "013",
+"name": "Ar-Ra'd",
+"ar": "سُورَةُ الرَّعْدِ",
+"segs": 34,
+"words": 7053
+},
+{
+"n": 14,
+"id": "014",
+"name": "Ibrahim",
+"ar": "سُورَةُ إِبْرَاهِيمَ",
+"segs": 30,
+"words": 6105
+},
+{
+"n": 15,
+"id": "015",
+"name": "Al-Hijr",
+"ar": "سُورَةُ الْحِجْرِ",
+"segs": 30,
+"words": 6469
+},
+{
+"n": 16,
+"id": "016",
+"name": "Nahl",
+"ar": "سُورَةُ النَّحْلِ",
+"segs": 62,
+"words": 17812
+},
+{
+"n": 17,
+"id": "017",
+"name": "Isra",
+"ar": "سُورَةُ الْإِسْرَاءِ",
+"segs": 72,
+"words": 20830
+},
+{
+"n": 18,
+"id": "018",
+"name": "Kahf",
+"ar": "سُورَةُ الْكَهْفِ",
+"segs": 75,
+"words": 17462
+},
+{
+"n": 19,
+"id": "019",
+"name": "Maryam",
+"ar": "سُورَةُ مَرْيَمَ",
+"segs": 36,
+"words": 6355
+},
+{
+"n": 20,
+"id": "020",
+"name": "Taha",
+"ar": "سُورَةُ طه",
+"segs": 54,
+"words": 10180
+},
+{
+"n": 21,
+"id": "021",
+"name": "Anbiya",
+"ar": "سُورَةُ الْأَنْبِيَاءِ",
+"segs": 51,
+"words": 12578
+},
+{
+"n": 22,
+"id": "022",
+"name": "Al-Hajj",
+"ar": "سُورَةُ الْحَجِّ",
+"segs": 47,
+"words": 14068
+},
+{
+"n": 23,
+"id": "023",
+"name": "Al-Mu'minun",
+"ar": "سُورَةُ الْمُؤْمِنُونَ",
+"segs": 35,
+"words": 7724
+},
+{
+"n": 24,
+"id": "024",
+"name": "Nur",
+"ar": "سُورَةُ النُّورِ",
+"segs": 48,
+"words": 15257
+},
+{
+"n": 25,
+"id": "025",
+"name": "Al-Furqan",
+"ar": "سُورَةُ الْفُرْقَانِ",
+"segs": 40,
+"words": 9981
+},
+{
+"n": 26,
+"id": "026",
+"name": "Asy-Syu'ara'",
+"ar": "سُورَةُ الشُّعَرَاءِ",
+"segs": 34,
+"words": 6519
+},
+{
+"n": 27,
+"id": "027",
+"name": "An-Naml",
+"ar": "سُورَةُ النَّمْلِ",
+"segs": 36,
+"words": 6530
+},
+{
+"n": 28,
+"id": "028",
+"name": "Al-Qashash",
+"ar": "سُورَةُ الْقَصَصِ",
+"segs": 58,
+"words": 18384
+},
+{
+"n": 29,
+"id": "029",
+"name": "Al-'Ankabut",
+"ar": "سُورَةُ الْعَنْكَبُوتِ",
+"segs": 29,
+"words": 9683
+},
+{
+"n": 30,
+"id": "030",
+"name": "Ar-Rum",
+"ar": "سُورَةُ الرُّومِ",
+"segs": 27,
+"words": 7326
+},
+{
+"n": 31,
+"id": "031",
+"name": "Luqman",
+"ar": "سُورَةُ لُقْمَانَ",
+"segs": 21,
+"words": 6464
+},
+{
+"n": 32,
+"id": "032",
+"name": "As-Sajdah",
+"ar": "سُورَةُ السَّجْدَةِ",
+"segs": 10,
+"words": 3811
+},
+{
+"n": 33,
+"id": "033",
+"name": "Ahzab",
+"ar": "سُورَةُ الْأَحْزَابِ",
+"segs": 57,
+"words": 17186
+},
+{
+"n": 34,
+"id": "034",
+"name": "Saba'",
+"ar": "سُورَةُ سَبَإٍ",
+"segs": 36,
+"words": 9773
+},
+{
+"n": 35,
+"id": "035",
+"name": "Fathir",
+"ar": "سُورَةُ فَاطِرٍ",
+"segs": 28,
+"words": 6190
+},
+{
+"n": 36,
+"id": "036",
+"name": "Yasin",
+"ar": "سُورَةُ يس",
+"segs": 32,
+"words": 9943
+},
+{
+"n": 37,
+"id": "037",
+"name": "Ash-Shaffat",
+"ar": "سُورَةُ الصَّافَّاتِ",
+"segs": 38,
+"words": 7648
+},
+{
+"n": 38,
+"id": "038",
+"name": "Sad",
+"ar": "سُورَةُ ص",
+"segs": 37,
+"words": 10186
+},
+{
+"n": 39,
+"id": "039",
+"name": "Zumar",
+"ar": "سُورَةُ الزُّمَرِ",
+"segs": 59,
+"words": 14529
+},
+{
+"n": 40,
+"id": "040",
+"name": "Ghafir",
+"ar": "سُورَةُ غَافِرٍ",
+"segs": 52,
+"words": 18273
+},
+{
+"n": 41,
+"id": "041",
+"name": "Fussilat",
+"ar": "سُورَةُ فُصِّلَتْ",
+"segs": 37,
+"words": 9200
+},
+{
+"n": 42,
+"id": "042",
+"name": "Asy-Syura",
+"ar": "سُورَةُ الشُّورَى",
+"segs": 37,
+"words": 9411
+},
+{
+"n": 43,
+"id": "043",
+"name": "Zukhruf",
+"ar": "سُورَةُ الزُّخْرُفِ",
+"segs": 49,
+"words": 8508
+},
+{
+"n": 44,
+"id": "044",
+"name": "Ad-Dukhan",
+"ar": "سُورَةُ الدُّخَانِ",
+"segs": 9,
+"words": 3186
+},
+{
+"n": 45,
+"id": "045",
+"name": "Al-Jatsiyah",
+"ar": "سُورَةُ الْجَاثِيَةِ",
+"segs": 14,
+"words": 4954
+},
+{
+"n": 46,
+"id": "046",
+"name": "Al-Ahqaf",
+"ar": "سُورَةُ الْأَحْقَافِ",
+"segs": 20,
+"words": 6084
+},
+{
+"n": 47,
+"id": "047",
+"name": "Muhammad",
+"ar": "سُورَةُ مُحَمَّدٍ",
+"segs": 20,
+"words": 6337
+},
+{
+"n": 48,
+"id": "048",
+"name": "Al-Fath",
+"ar": "سُورَةُ الْفَتْحِ",
+"segs": 21,
+"words": 6390
+},
+{
+"n": 49,
+"id": "049",
+"name": "Al-Hujurat",
+"ar": "سُورَةُ الْحُجُرَاتِ",
+"segs": 12,
+"words": 2850
+},
+{
+"n": 50,
+"id": "050",
+"name": "Qaf",
+"ar": "سُورَةُ ق",
+"segs": 17,
+"words": 4638
+},
+{
+"n": 51,
+"id": "051",
+"name": "Adz-Dzariyat",
+"ar": "سُورَةُ الذَّارِيَاتِ",
+"segs": 14,
+"words": 5033
+},
+{
+"n": 52,
+"id": "052",
+"name": "Ath-Thur",
+"ar": "سُورَةُ الطُّورِ",
+"segs": 10,
+"words": 2951
+},
+{
+"n": 53,
+"id": "053",
+"name": "An-Najm",
+"ar": "سُورَةُ النَّجْمِ",
+"segs": 23,
+"words": 6263
+},
+{
+"n": 54,
+"id": "054",
+"name": "Al-Qamar",
+"ar": "سُورَةُ الْقَمَرِ",
+"segs": 14,
+"words": 3818
+},
+{
+"n": 55,
+"id": "055",
+"name": "Ar-Rahman",
+"ar": "سُورَةُ الرَّحْمَنِ",
+"segs": 10,
+"words": 3402
+},
+{
+"n": 56,
+"id": "056",
+"name": "Al-Waqi'ah",
+"ar": "سُورَةُ الْوَاقِعَةِ",
+"segs": 24,
+"words": 5920
+},
+{
+"n": 57,
+"id": "057",
+"name": "Al-Hadid",
+"ar": "سُورَةُ الْحَدِيدِ",
+"segs": 22,
+"words": 5359
+},
+{
+"n": 58,
+"id": "058",
+"name": "Al-Mujadilah",
+"ar": "سُورَةُ الْمُجَادَلَةِ",
+"segs": 10,
+"words": 3726
+},
+{
+"n": 59,
+"id": "059",
+"name": "Al-Hasyr",
+"ar": "سُورَةُ الْحَشْرِ",
+"segs": 9,
+"words": 1992
+},
+{
+"n": 60,
+"id": "060",
+"name": "Al-Mumtahanah",
+"ar": "سُورَةُ الْمُمْتَحِنَةِ",
+"segs": 10,
+"words": 3368
+},
+{
+"n": 61,
+"id": "061",
+"name": "Ash-Shaff",
+"ar": "سُورَةُ الصَّفِّ",
+"segs": 11,
+"words": 5235
+},
+{
+"n": 62,
+"id": "062",
+"name": "Al-Jumu'ah",
+"ar": "سُورَةُ الْجُمُعَةِ",
+"segs": 9,
+"words": 3972
+},
+{
+"n": 63,
+"id": "063",
+"name": "Al-Munafiqun",
+"ar": "سُورَةُ الْمُنَافِقُونَ",
+"segs": 8,
+"words": 3579
+},
+{
+"n": 64,
+"id": "064",
+"name": "At-Taghabun",
+"ar": "سُورَةُ التَّغَابُنِ",
+"segs": 15,
+"words": 6444
+},
+{
+"n": 65,
+"id": "065",
+"name": "Ath-Thalaq",
+"ar": "سورة الطلاق",
+"segs": 12,
+"words": 7079
+},
+{
+"n": 66,
+"id": "066",
+"name": "At-Tahrim",
+"ar": "سورة التحريم",
+"segs": 8,
+"words": 6196
+},
+{
+"n": 67,
+"id": "067",
+"name": "Al-Mulk",
+"ar": "سورة الملك",
+"segs": 13,
+"words": 8448
+},
+{
+"n": 68,
+"id": "068",
+"name": "Al-Qalam",
+"ar": "سورة القلم",
+"segs": 24,
+"words": 10218
+},
+{
+"n": 69,
+"id": "069",
+"name": "Al-Haqqah",
+"ar": "سورة الحاقة",
+"segs": 17,
+"words": 6908
+},
+{
+"n": 70,
+"id": "070",
+"name": "Al-Ma'arij",
+"ar": "سُورَةُ الْمَعَارِجِ",
+"segs": 12,
+"words": 5972
+},
+{
+"n": 71,
+"id": "071",
+"name": "Nuh",
+"ar": "سُورَةُ نُوحٍ",
+"segs": 18,
+"words": 5712
+},
+{
+"n": 72,
+"id": "072",
+"name": "Al-Jinn",
+"ar": "سورة الجن",
+"segs": 17,
+"words": 6443
+},
+{
+"n": 73,
+"id": "073",
+"name": "Al-Muzzammil",
+"ar": "سورة المزمل",
+"segs": 13,
+"words": 6270
+},
+{
+"n": 74,
+"id": "074",
+"name": "Al-Muddatstsir",
+"ar": "سورة المدثر",
+"segs": 13,
+"words": 6773
+},
+{
+"n": 75,
+"id": "075",
+"name": "Al-Qiyamah",
+"ar": "سُورَةُ الْقِيَامَةِ",
+"segs": 14,
+"words": 6420
+},
+{
+"n": 76,
+"id": "076",
+"name": "Al-Insan",
+"ar": "سورة الإنسان",
+"segs": 11,
+"words": 6231
+},
+{
+"n": 77,
+"id": "077",
+"name": "Al-Mursalat",
+"ar": "سُورَةُ الْمُرْسَلَاتِ",
+"segs": 14,
+"words": 6947
+},
+{
+"n": 78,
+"id": "078",
+"name": "An-Naba'",
+"ar": "سورة النبأ",
+"segs": 11,
+"words": 5301
+},
+{
+"n": 79,
+"id": "079",
+"name": "An-Nazi'at",
+"ar": "سُورَةُ النَّازِعَاتِ",
+"segs": 7,
+"words": 4022
+},
+{
+"n": 80,
+"id": "080",
+"name": "'Abasa",
+"ar": "سُورَةُ عَبَسَ",
+"segs": 8,
+"words": 4664
+},
+{
+"n": 81,
+"id": "081",
+"name": "At-Takwir",
+"ar": "سُورَةُ التَّكْوِيرِ",
+"segs": 5,
+"words": 3116
+},
+{
+"n": 82,
+"id": "082",
+"name": "Al-Infithar",
+"ar": "سُورَةُ الِانْفِطَارِ",
+"segs": 5,
+"words": 3266
+},
+{
+"n": 83,
+"id": "083",
+"name": "Al-Muthaffifin",
+"ar": "سُورَةُ الْمُطَفِّفِينَ",
+"segs": 4,
+"words": 3820
+},
+{
+"n": 84,
+"id": "084",
+"name": "Al-Insyiqaq",
+"ar": "سُورَةُ الِانْشِقَاقِ",
+"segs": 4,
+"words": 3818
+},
+{
+"n": 85,
+"id": "085",
+"name": "Al-Buruj",
+"ar": "سُورَةُ الْبُرُوجِ",
+"segs": 5,
+"words": 4050
+},
+{
+"n": 86,
+"id": "086",
+"name": "At-Tariq",
+"ar": "سُورَةُ الطَّارِقِ",
+"segs": 4,
+"words": 3131
+},
+{
+"n": 87,
+"id": "087",
+"name": "Al-A'la",
+"ar": "سُورَةُ الْأَعْلَى",
+"segs": 5,
+"words": 6082
+},
+{
+"n": 88,
+"id": "088",
+"name": "Al-Ghasyiyah",
+"ar": "سُورَةُ الْغَاشِيَةِ",
+"segs": 4,
+"words": 4052
+},
+{
+"n": 89,
+"id": "089",
+"name": "Al-Fajr",
+"ar": "سُورَةُ الْفَجْرِ",
+"segs": 5,
+"words": 6788
+},
+{
+"n": 90,
+"id": "090",
+"name": "Al-Balad",
+"ar": "سُورَةُ الْبَلَدِ",
+"segs": 5,
+"words": 5192
+},
+{
+"n": 91,
+"id": "091",
+"name": "Asy-Syams",
+"ar": "سُورَةُ الشَّمْسِ",
+"segs": 5,
+"words": 2667
+},
+{
+"n": 92,
+"id": "092",
+"name": "Al-Lail",
+"ar": "سُورَةُ اللَّيْلِ",
+"segs": 4,
+"words": 4049
+},
+{
+"n": 93,
+"id": "093",
+"name": "Ad-Dhuha",
+"ar": "سُورَةُ الضُّحَى",
+"segs": 4,
+"words": 3124
+},
+{
+"n": 94,
+"id": "094",
+"name": "Al-Insyirah (Asy-Syarh)",
+"ar": "سُورَةُ الشَّرْحِ",
+"segs": 7,
+"words": 2943
+},
+{
+"n": 95,
+"id": "095",
+"name": "At-Tin",
+"ar": "سُورَةُ التِّينِ",
+"segs": 3,
+"words": 3718
+},
+{
+"n": 96,
+"id": "096",
+"name": "Al-'Alaq",
+"ar": "سُورَةُ الْعَلَقِ",
+"segs": 5,
+"words": 5403
+},
+{
+"n": 97,
+"id": "097",
+"name": "Al-Qadr",
+"ar": "سُورَةُ الْقَدْرِ",
+"segs": 3,
+"words": 3050
+},
+{
+"n": 98,
+"id": "098",
+"name": "Al-Bayyinah",
+"ar": "سُورَةُ الْبَيِّنَةِ",
+"segs": 5,
+"words": 4932
+},
+{
+"n": 99,
+"id": "099",
+"name": "Az-Zalzalah",
+"ar": "سُورَةُ الزَّلْزَلَةِ",
+"segs": 3,
+"words": 2121
+},
+{
+"n": 100,
+"id": "100",
+"name": "Al-'Adiyat",
+"ar": "سُورَةُ الْعَادِيَاتِ",
+"segs": 4,
+"words": 3012
+},
+{
+"n": 101,
+"id": "101",
+"name": "Al-Qari'ah",
+"ar": "سُورَةُ الْقَارِعَةِ",
+"segs": 4,
+"words": 1929
+},
+{
+"n": 102,
+"id": "102",
+"name": "At-Takatsur",
+"ar": "سُورَةُ التَّكَاثُرِ",
+"segs": 4,
+"words": 2289
+},
+{
+"n": 103,
+"id": "103",
+"name": "Al-'Ashr",
+"ar": "سُورَةُ الْعَصْرِ",
+"segs": 3,
+"words": 2060
+},
+{
+"n": 104,
+"id": "104",
+"name": "Al-Humazah",
+"ar": "سُورَةُ الْهُمَزَةِ",
+"segs": 3,
+"words": 1701
+},
+{
+"n": 105,
+"id": "105",
+"name": "Al-Fil",
+"ar": "سُورَةُ الْفِيلِ",
+"segs": 4,
+"words": 1959
+},
+{
+"n": 106,
+"id": "106",
+"name": "Quraisy",
+"ar": "سُورَةُ قُرَيْشٍ",
+"segs": 3,
+"words": 2082
+},
+{
+"n": 107,
+"id": "107",
+"name": "Al-Ma'un",
+"ar": "سُورَةُ الْمَاعُونِ",
+"segs": 3,
+"words": 1890
+},
+{
+"n": 108,
+"id": "108",
+"name": "Al-Kautsar",
+"ar": "سُورَةُ الْكَوْثَرِ",
+"segs": 3,
+"words": 1731
+},
+{
+"n": 109,
+"id": "109",
+"name": "Al-Kafirun",
+"ar": "سُورَةُ الْكَافِرُونَ",
+"segs": 3,
+"words": 1387
+},
+{
+"n": 110,
+"id": "110",
+"name": "An-Nashr",
+"ar": "سُورَةُ النَّصْرِ",
+"segs": 6,
+"words": 3008
+},
+{
+"n": 111,
+"id": "111",
+"name": "Al-Masad (Tabbat)",
+"ar": "سُورَةُ الْمَسَدِ",
+"segs": 3,
+"words": 1773
+},
+{
+"n": 112,
+"id": "112",
+"name": "Al-Ikhlas",
+"ar": "سُورَةُ الْإِخْلَاصِ",
+"segs": 8,
+"words": 3113
+},
+{
+"n": 113,
+"id": "113",
+"name": "Al-Falaq",
+"ar": "سُورَةُ الْفَلَقِ",
+"segs": 7,
+"words": 2125
+},
+{
+"n": 114,
+"id": "114",
+"name": "An-Nas",
+"ar": "سُورَةُ النَّاسِ",
+"segs": 7,
+"words": 1646
+}
+]
