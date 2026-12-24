@@ -481,11 +481,10 @@
 {
 "n": 48,
 "id": "048",
-"name": "Al-Fath (ayat pilihan)",
+"name": "Al-Fath",
 "ar": "سُورَةُ الْفَتْحِ",
-"segs": 5,
-"words": 2651,
-"kind": "pilihan"
+"segs": 21,
+"words": 6390
 },
 {
 "n": 49,
