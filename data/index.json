@@ -272,11 +272,10 @@
 {
 "n": 22,
 "id": "022",
-"name": "Al-Hajj (ayat pilihan)",
+"name": "Al-Hajj",
 "ar": "سُورَةُ الْحَجِّ",
-"segs": 9,
-"words": 4808,
-"kind": "pilihan"
+"segs": 47,
+"words": 14068
 },
 {
 "n": 23,
