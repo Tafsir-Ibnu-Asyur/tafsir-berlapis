@@ -3,7 +3,7 @@
 "id": "049",
 "name": "Al-Hujurat",
 "ar": "سُورَةُ الْحُجُرَاتِ",
-"source": "Ibnu Asyur, At-Tahrir wa at-Tanwir, juz 26, hlm. 213–271 (Shamela book_id 9776, page_id 9037–9095). Tafsir penuh satu surat, ditulis dalam bahasa ringan.",
+"source": "Ibnu Asyur, At-Tahrir wa at-Tanwir, juz 26 hlm. 213–271 (Shamela book_id 9776, page_id 9037–9095). Tafsir penuh satu surat, ditulis dalam bahasa ringan.",
 "sections": [
 {
 "type": "intro",
@@ -13,15 +13,11 @@
 "blocks": [
 {
 "t": "p",
-"x": "**Nama.** Dalam semua mushaf, kitab sunnah, dan kitab tafsir, surat ini bernama \"Al-Hujurat\". Tidak ada nama lain. Namanya diambil dari kata *al-hujurat* (bilik-bilik) di ayat 4."
+"x": "**Nama.** Menurut Ibnu Asyur, surat ini di semua mushaf, kitab sunnah, dan kitab tafsir disebut \"Al-Hujurat\" dan tak punya nama lain. Dinamai begitu karena kata \"hujurat\" disebut di dalamnya, dan surat ini turun terkait kisah rombongan Bani Tamim yang memanggil Rasulullah ﷺ dari balik kamar-kamar beliau."
 },
 {
 "t": "p",
-"x": "**Turun di mana.** Madaniyah, disepakati. Ibnu Asyur menyebut ada klaim ganjil dalam *Al-Itqan* karya As-Suyuthi bahwa surat ini Makkiyah, tanpa sumber yang jelas. Klaim Al-Wahidi bahwa ayat 13 turun di Makkah saat Fathu Makkah juga tidak kuat. Urutan turunnya ke-108, sesudah Al-Mujadilah dan sebelum At-Tahrim. Turun pada tahun 9 H, tahun para utusan (*'am al-wufud*). Jumlah ayat 18 menurut semua penghitung."
-},
-{
-"t": "p",
-"x": "**Awal Mufassal?** Ada sepuluh pendapat tentang di mana Mufassal dimulai. Menurut Hanafiyah dan Syafi'iyah, mulai dari Al-Hujurat (Ibnu Katsir menyebut Qaf). Menurut Hanabilah, dari Qaf. Ini hanya dicatat."
+"x": "**Madaniyyah dan urutan turun.** Madaniyyah menurut kesepakatan ahli takwil, yakni turun setelah hijrah. Beliau menyebut Suyuthi dalam *Al-Itqan* menukil pendapat ganjil bahwa ia makkiyyah, yang tak diketahui siapa pengucapnya. Wahidi menyebut ayat 13 turun di Makkah pada hari Fathu Makkah, tetapi beliau menyatakan itu tak terbukti ⚠️ *(riwayat itu hanya dirujuk lewat beliau; belum saya cek)*. Surat ini ke-108 dalam urutan turun, sesudah Al-Mujadilah dan sebelum At-Tahrim, turun tahun ke-9 H. Semua penghitung sepakat jumlah ayatnya 18."
 }
 ]
 },
@@ -33,156 +29,224 @@
 "blocks": [
 {
 "t": "p",
-"x": "Surat ini adalah kitab adab. Pertama adab kepada Allah dan Rasul-Nya ﷺ: jangan mendahului, jangan meninggikan suara, jangan memanggil dengan kasar. Lalu adab sesama Muslim: memeriksa kabar sebelum bertindak, mendamaikan dua kelompok yang bertikai, tidak mengejek, tidak mencela, tidak berprasangka, tidak memata-matai, tidak menggunjing."
+"x": "Menurut Ibnu Asyur, isi surat berkaitan dengan beberapa peristiwa yang berdekatan dan menjadi sebab turunnya hukum dan adab: adab kaum muslimin kepada Nabi ﷺ dalam bergaul, berbicara, dan memanggil beliau (dipicu kekasaran rombongan Arab badui Bani Tamim); kewajiban jujur dan memeriksa kabar; perdamaian bila dua golongan muslim berperang karena mereka bersaudara; adab pergaulan sesama muslim, terang maupun sembunyi; lalu peringatan atas sisa watak kafir pada sebagian orang badui yang kasar."
 },
 {
 "t": "p",
-"x": "Puncaknya ayat 13: manusia sama asal-usulnya, dan ukuran kemuliaan adalah takwa. Surat ditutup dengan kisah orang Badui yang mengaku beriman, dan beda antara Islam dan iman."
-},
-{
-"t": "p",
-"x": "Fakhruddin Ar-Razi menandai lima seruan \"wahai orang-orang beriman\" di surat ini (ayat 1, 2, 6, 11, 12). Tiap seruan mengajarkan satu adab: kepada Allah, kepada Rasul, kepada orang fasik, kepada sesama mukmin yang hadir, dan kepada yang tidak hadir. Ibnu Asyur menambahkan: contoh-contoh itu mewakili jenisnya, bukan membatasi."
+"x": "Beliau mengutip Fakhruddin Ar-Razi: surat ini membimbing mukmin kepada akhlak mulia terhadap Allah, terhadap Rasul-Nya, dan terhadap sesama (yang taat maupun fasik; yang hadir maupun tak hadir). Lima kali Allah berseru \"ya ayyuhalladzina amanu\", dan tiap seruan menunjuk satu dari lima bagian itu ⚠️ *(nukilan ini hanya dirujuk lewat beliau; belum saya cek)*. Beliau juga menyebut surat ini awal bagian Mufashshal menurut sebagian pendapat (ada sepuluh pendapat tentang awal Mufashshal; yang paling masyhur: surat Qaf atau Al-Hujurat), dan tidak sepakat antarmazhab."
 }
 ]
 },
 {
 "type": "segment",
-"title": "Al-Hujurat 1 — Jangan mendahului Allah dan Rasul-Nya",
-"ref": "Al-Hujurat (page_id 9037–9042) · At-Tahrir wa at-Tanwir juz 26",
+"title": "Ayat 1 — Jangan mendahului Allah dan Rasul-Nya",
+"ref": "Al-Hujurat (page_id 9039–9043) · At-Tahrir wa at-Tanwir juz 26",
 "ayat": [
 "يَاأَيُّهَا الَّذِينَ آمَنُوا لَا تُقَدِّمُوا بَيْنَ يَدَيِ اللَّهِ وَرَسُولِهِ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ سَمِيعٌ عَلِيمٌ (1)"
 ],
 "blocks": [
 {
 "t": "p",
-"x": "**Arti \"mendahului\".** *La tuqaddimu bayna yadayillahi wa rasulihi* kira-kira \"jangan melangkah di depan\". Ibnu Asyur menjelaskan ini perumpamaan: orang yang berjalan mendahului teman seperjalanannya yang lebih mulia. Kata kerja *qaddama* di sini tidak butuh objek, seperti pada *muqaddimat al-jaysh* (pasukan terdepan). Ya'qub membacanya *tataqaddamu* dengan fathah. Maknanya sama."
+"x": "**Seruan pembuka.** Menurut Ibnu Asyur, seruan \"wahai orang-orang beriman\" dipakai untuk menarik perhatian bahwa yang datang itu penting, agar telinga menunggunya dengan rindu. Sebutan \"alladzina amanu\" di sini berfungsi seperti gelar bagi mereka, sambil mengisyaratkan bahwa mereka layak menyambut larangan ini dengan patuh. Seruan pertama ini memuat adab kepada Allah dan Rasul-Nya yang mudah terlupakan."
 },
 {
 "t": "p",
-"x": "**Apa maksud larangannya.** Jangan bertindak dalam urusan agama sebelum menunggu perintah Allah dan Rasul-Nya, padahal menunggu itu mungkin. Kalau Nabi ﷺ tidak ada atau sedang jauh, tidak termasuk larangan. Ibnu Asyur menarik satu pelajaran fikih: seorang mukallaf tidak boleh bertindak sebelum tahu hukum Allah tentang perbuatannya. Ia menyebut Al-Ghazali yang menggolongkan mengetahui hukum perbuatan sendiri sebagai kewajiban pribadi (*fardhu 'ain*)."
+"x": "**Arti \"la tuqaddimu\".** Asal \"taqaddum\" ialah berjalan di depan orang lain. \"Qaddama\" di sini dipakai dalam arti \"taqaddama\" (maju sendiri), sehingga tak punya objek; dari akar yang sama muncul kata \"muqaddimah\" (pasukan terdepan, juga pendahuluan kitab). Qira'at Ya'qub membacanya \"la tataqaddamu\" ⚠️ *(qira'at ini hanya dirujuk lewat beliau; belum saya cek)*. Susunan kalimatnya perumpamaan: orang yang bertindak tanpa izin Allah dan Rasul-Nya bagaikan orang yang berjalan mendahului temannya lalu meninggalkannya di belakang; titik samanya ialah memisahkan diri darinya di jalan."
 },
 {
 "t": "p",
-"x": "**Sebab turun.** Riwayat Al-Bukhari dari Ibnu Az-Zubair: rombongan Bani Tamim datang. Abu Bakar mengusulkan Al-Qa'qa' bin Ma'bad sebagai pemimpin mereka, Umar mengusulkan Al-Aqra' bin Habis. Keduanya berdebat sampai suara meninggi, lalu ayat turun. Riwayat lain dari Adh-Dhahhak, dari Ibnu Abbas, tentang pasukan yang membunuh dua orang Bani Sulaim karena mengira mereka Bani Amir. Nabi ﷺ bersabda \"alangkah buruk perbuatan kalian\" dan membayar diyat. Ibnu Asyur menyebut ada riwayat-riwayat lain yang tidak cocok. Jadi sebab turun sebaiknya tidak dipastikan."
+"x": "**Larangan sebagai peringatan.** Beliau memahami larangan ini bersifat peringatan, sebab belum ada yang melakukan lancang atas syariat. Dari kalimat ini beliau juga menangkap bahwa yang dilarang ialah mendahului saat masih mungkin menunggu keputusan Rasul ﷺ dengan perintah Allah; bila urusan harus diputuskan ketika beliau tak ada, tak ada keberatan. Ayat ini menurut beliau menguatkan ucapan fuqaha bahwa seorang mukallaf tak boleh melakukan sesuatu sebelum tahu hukum Allah tentangnya, dan beliau menyebut Al-Ghazali menggolongkan ilmu tentang hukum perbuatan yang akan dikerjakan sebagai fardu ain bagi orang yang menghadapinya ⚠️ *(rujukan Al-Ghazali belum saya cek; ini penuturan beliau, bukan fatwa)*. Disebutnya nama Allah sebelum Rasul menunjukkan bahwa kehendak Allah hanya diketahui lewat Rasul ﷺ, sehingga \"mengikuti Allah dan Rasul-Nya\" terkandung di dalamnya."
 },
 {
 "t": "p",
-"x": "**Penutup ayat.** \"Bertakwalah kepada Allah\" melengkapi larangan. \"Allah Maha Mendengar, Maha Mengetahui\" adalah peringatan: Dia mendengar suara dan mengetahui niat."
+"x": "**Sebab turun.** Beliau mengutip riwayat Al-Bukhari dari Ibnu Az-Zubair: serombongan dari Bani Tamim datang kepada Nabi ﷺ; Abu Bakar mengusulkan Al-Qa'qa' bin Ma'bad sebagai pemimpin mereka, 'Umar mengusulkan Al-Aqra' bin Habis, lalu keduanya berbantah hingga suara mereka meninggi, maka turun ayat 1–2 ⚠️ *(riwayat ini hanya lewat beliau; belum saya cek)*. Beliau menambahkan riwayat dari Adh-Dhahhak dari Ibnu 'Abbas tentang sebuah pasukan kecil yang dibunuh Bani 'Amir dan dua orang Bani Sulaim yang dibunuh oleh yang selamat karena salah sangka, hingga Nabi ﷺ membayar diat keduanya, lalu turun ayat ini; ada riwayat lain yang menurut beliau tak cocok dengan konteks ayat ⚠️ *(riwayat-riwayat itu belum saya cek)*. Apa pun sebabnya, ayat ini umum bagi segala bentuk mendahului yang dimaksud."
+},
+{
+"t": "p",
+"x": "**Mengapa ayat ini di depan.** Menurut beliau, ayat 1 menjadi pengantar bagi larangan meninggikan suara (ayat 2) dan teguran kepada yang memanggil dari balik kamar (ayat 4). Bila bertindak tanpa perintah beliau saja disamakan dengan bertindak tanpa perintah Allah, maka mengecilkan suara di hadapan beliau lebih layak. Ini didahulukan atas teguran Bani Tamim karena yang diajar lebih utama untuk dididik."
+},
+{
+"t": "p",
+"x": "**\"Wattaqullah\".** Perintah takwa melengkapi larangan: tidak memutuskan apa pun tanpa izin Rasul ﷺ adalah bagian dari takwa kepada Allah, dan kebalikannya bukan takwa. \"Innallaha sami'un 'alim\" menjadi alasan larangan dan perintah itu; menempatkannya di antara dua sifat berarti peringatan bahwa Allah mendengar dan mengetahui bila dilanggar."
+},
+{
+"t": "p",
+"x": "**Lima seruan.** Beliau menukil Ar-Razi tentang lima \"ya ayyuhalladzina amanu\": pertama adab kepada Allah dan Rasul-Nya (ayat 1); kedua adab kepada Nabi ﷺ pribadi (ayat 2); ketiga sikap terhadap yang fasik, yakni memeriksa kabar (ayat 6); keempat tentang ucapan lisan yang sering diremehkan, yaitu menghina dan memanggil dengan julukan buruk (ayat 11); kelima menjauhi prasangka, memata-matai, dan menggunjing (ayat 12) ⚠️ *(pembagian ini hanya dirujuk lewat beliau; belum saya cek)*. Beliau menambahkan bahwa Al-Qur'an menegakkan akhlak dengan melarang lawannya, karena menolak mudarat didahulukan atas mengambil manfaat."
 }
 ],
-"notes": [
-"⚠️ Hadits sebab turun (Al-Bukhari dari Ibnu Az-Zubair; riwayat Adh-Dhahhak dari Ibnu Abbas) hanya saya sampaikan sebagaimana dibawa Ibnu Asyur; riwayat Adh-Dhahhak tidak saya periksa sanadnya.",
-"Rujukan Al-Ghazali (fardhu 'ain mengetahui hukum perbuatan sendiri) adalah penuturan Ibnu Asyur; tidak saya cek ke sumbernya."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Al-Hujurat 2–3 — Jangan meninggikan suara di depan Nabi ﷺ",
-"ref": "Al-Hujurat (page_id 9042–9050) · At-Tahrir wa at-Tanwir juz 26",
+"title": "Ayat 2 — Jangan meninggikan suara melebihi suara Nabi",
+"ref": "Al-Hujurat (page_id 9043–9046) · At-Tahrir wa at-Tanwir juz 26",
 "ayat": [
-"يَاأَيُّهَا الَّذِينَ آمَنُوا لَا تَرْفَعُوا أَصْوَاتَكُمْ فَوْقَ صَوْتِ النَّبِيِّ وَلَا تَجْهَرُوا لَهُ بِالْقَوْلِ كَجَهْرِ بَعْضِكُمْ لِبَعْضٍ أَنْ تَحْبَطَ أَعْمَالُكُمْ وَأَنْتُمْ لَا تَشْعُرُونَ (2)",
+"يَاأَيُّهَا الَّذِينَ آمَنُوا لَا تَرْفَعُوا أَصْوَاتَكُمْ فَوْقَ صَوْتِ النَّبِيِّ وَلَا تَجْهَرُوا لَهُ بِالْقَوْلِ كَجَهْرِ بَعْضِكُمْ لِبَعْضٍ أَنْ تَحْبَطَ أَعْمَالُكُمْ وَأَنْتُمْ لَا تَشْعُرُونَ (2)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Mengapa seruan diulang.** Menurut Ibnu Asyur, seruan diulang untuk menekankan bahwa adab ini patut diberi perhatian tersendiri, agar tidak tenggelam dalam seruan pertama. Ini juga pengantar bagi ayat 4 tentang yang memanggil dari balik kamar, dan pelajaran yang diberikan karena satu bagian dari kisah rombongan Bani Tamim."
+},
+{
+"t": "p",
+"x": "**\"Tarfa'u\" dan \"fauqa\".** \"Mengangkat\" suara dipakai kiasan untuk jahr yang melebihi kebiasaan bercakap, seperti benda yang ditinggikan lebih jelas terlihat. Kata \"di atas suara Nabi\" menurut beliau tak punya makna kebalikan (bukan berarti boleh bila setara), karena disebut menurut kebiasaan, sebab Nabi ﷺ berbicara dengan suara biasa. Intinya: jangan menaikkan suara di majelis dan di hadapan beliau ketika sebagian kalian berbicara dengan sebagian lain. Larangan ini bermakna perintah merendahkan suara, bukan perintah diam."
+},
+{
+"t": "p",
+"x": "**Riwayat para sahabat.** Beliau mengutip Al-Bukhari dari Ibnu Az-Zubair bahwa setelah ayat ini 'Umar tak lagi bersuara di dekat Nabi ﷺ sehingga beliau harus bertanya ulang apa yang dikatakan; dari Al-Hakim dan 'Abd bin Humaid bahwa Abu Bakar berkata ia tak akan berbicara dengan beliau selain \"seperti bisik-bisik saudara\"; dan dari Ibnu Abi Mulaikah bahwa \"dua yang terbaik hampir binasa\", yaitu Abu Bakar dan 'Umar ⚠️ *(riwayat-riwayat ini hanya dirujuk lewat beliau; belum saya cek)*."
+},
+{
+"t": "p",
+"x": "**Pengecualian.** Larangan ini tak berlaku di tempat yang justru diperintahkan bersuara keras, seperti azan dan takbir hari raya, dan pada hal yang diizinkan khusus oleh Nabi ﷺ, misalnya ketika beliau menyuruh Al-'Abbas yang bersuara lantang memanggil sahabat pada perang Hunain ⚠️ *(kisah itu hanya dirujuk lewat beliau; belum saya cek)*."
+},
+{
+"t": "p",
+"x": "**\"Wa la tajharu lahu bil qaul\".** Ini larangan jahr yang lain: jahr ketika berbicara kepada beliau, mengikuti syarat \"seperti sebagian kalian kepada sebagian lain\". Huruf \"lam\" pada \"lahu\" menandakan jahr itu berkaitan dengan menyapa beliau. Beliau juga menyebut larangan ini mencakup tindakan yang memanggil dari balik kamar, sehingga ayat ini pengantar ke ayat 4."
+},
+{
+"t": "p",
+"x": "**\"An tahbatha a'malukum\".** Maksud \"habath\" (gugurnya amal) adalah amal tak bermanfaat; asal katanya dari unta yang makan rumput hijau lalu perutnya kembung dan bisa mati. Beliau memberi dua kemungkinan: yang pertama zahir ayat, mengingatkan gugurnya semua amal, yang hanya terjadi bila ia kafir; maka maknanya: tidak menjaga diri dari kurang adab kepada Nabi ﷺ setelah larangan ini dapat menyeret pelakunya kepada dosa besar yang menghapus banyak amal saleh, atau bahkan kepada kekufuran. Ibnu 'Athiyyah menyebut sebabnya rasa asing dalam jiwa yang membuat keyakinan mundur pelan-pelan. Beliau menambahkan sendiri: pembiaran sikap tidak sopan terhadap Rasul ﷺ membiasakan jiwa terus bertambah sampai tak peduli lagi pada adab kepadanya, dan itu kufur. Kemungkinan kedua: yang gugur sebagian amal saja, sesuai besar dosa jahr itu, dan ukurannya hanya Allah yang tahu."
+},
+{
+"t": "p",
+"x": "**\"Wa antum la tasy'urun\".** Menurut beliau, ini peringatan agar waspada terhadap perkara yang membinasakan secara pelan-pelan sampai menjadi kebiasaan; yang tak disadari bukan perbuatan terlarangnya (karena orang yang lalai tak dibebani), tetapi akibatnya."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 3 — Yang merendahkan suara di sisi Rasulullah: hati mereka telah diuji untuk takwa",
+"ref": "Al-Hujurat (page_id 9046–9047) · At-Tahrir wa at-Tanwir juz 26",
+"ayat": [
 "إِنَّ الَّذِينَ يَغُضُّونَ أَصْوَاتَهُمْ عِنْدَ رَسُولِ اللَّهِ أُولَئِكَ الَّذِينَ امْتَحَنَ اللَّهُ قُلُوبَهُمْ لِلتَّقْوَى لَهُمْ مَغْفِرَةٌ وَأَجْرٌ عَظِيمٌ (3)"
 ],
 "blocks": [
 {
 "t": "p",
-"x": "**Dua larangan.** (1) *La tarfa'u aswatakum fauqa shawtin-nabi*: jangan meninggikan suara melebihi suara Nabi. \"Meninggikan\" di sini kiasan untuk suara keras melebihi biasa; kata \"di atas\" tidak punya makna tersirat bahwa suara sama keras itu boleh. (2) *Wa la tajharu lahu bil-qaul*: jangan berbicara keras kepada beliau seperti kalian berbicara keras satu sama lain."
+"x": "**Sebab dan hubungan.** Menurut Ibnu Asyur, Ibnu 'Abbas meriwayatkan bahwa setelah ayat 2 turun, Abu Bakar tak berbicara dengan Rasulullah ﷺ selain seperti saudara bisik-bisik, lalu turun ayat ini ⚠️ *(riwayat ini hanya dirujuk lewat beliau; belum saya cek)*. Kalimat ini menjawab pertanyaan yang muncul dari ancaman \"amal kalian gugur\": bagaimana kebalikan keadaan orang yang meninggikan suara?"
 },
 {
 "t": "p",
-"x": "**Ancaman.** \"Agar amal kalian tidak terhapus, sedangkan kalian tidak sadar.\" Ulama Bashrah memahaminya \"khawatir terhapus\", ulama Kufah memahaminya \"agar tidak terhapus\". Ibnu Asyur menjelaskan *habth* adalah hilangnya manfaat amal, seperti amal orang kafir. Maknanya: kurang adab bisa merambat sedikit demi sedikit sampai kekufuran tanpa disadari, atau menghapus sebagian amal (umum yang dimaksudkan khusus)."
+"x": "**Pujian ini alasan bagi dua larangan.** Penegasan dengan \"inna\" dan penunjuk \"ulaika\" menandai bahwa mereka layak atas pujian setelahnya karena sifat sebelumnya. Beliau menjelaskan mengapa pujian digantungkan pada \"menurunkan suara\" (ghadh) dan bukan sekadar \"tidak mengeraskan\": maksud dua larangan tadi adalah perintah merendahkan suara di sisi Nabi ﷺ. \"Ghadh\" asalnya menundukkan pandangan, dipakai kiasan untuk merendahkan suara hingga berbisik."
 },
 {
 "t": "p",
-"x": "**Reaksi sahabat.** Dari Al-Bukhari, lewat Ibnu Az-Zubair: sesudah ayat ini Umar berbicara begitu pelan sampai Nabi ﷺ minta diulang. Riwayat Al-Hakim dan Abd bin Humaid dari Abu Hurairah: Abu Bakar berkata ia akan berbicara \"seperti orang berbisik\". Ibnu Abi Mulaikah: \"hampir saja dua yang terbaik (Abu Bakar dan Umar) binasa.\""
+"x": "**\"Imtahanallahu qulubahum littaqwa\".** \"Imtihan\" ialah ujian; bentuk ifti'al menguatkan makna. Huruf \"lam\" menunjukkan sebab: hati mereka diuji agar di dalamnya ada takwa. Menurut beliau ada dua kemungkinan: kiasan tentang kokohnya takwa di hati mereka sehingga tak pernah mereka dalam keadaan tak bertakwa, atau kiasan \"mengetahui\" (Allah tahu mereka bertakwa), dengan \"lam\" berarti kekhususan. Ia juga menyebut tafsir Al-Kasysyaf tentang susunan kalimat dan mengajak pembaca melihatnya. Kata \"lahum maghfirah wa ajrun 'azhim\" tak disifati agar tampak betapa besar penghargaan atas yang memuliakan Rasulullah ﷺ dan kedudukan beliau."
 },
 {
 "t": "p",
-"x": "**Pengecualian.** Larangan ini tidak berlaku di tempat suara keras memang diperintahkan (azan, takbir Id) atau atas izin beliau. Contoh: Nabi ﷺ menyuruh Al-Abbas memanggil para sahabat di Hunain dengan suara keras: \"Wahai para penghuni pohon samurah.\""
-},
-{
-"t": "p",
-"x": "**Ayat 3.** Sebaliknya, orang yang merendahkan suara di sisi Rasul adalah orang-orang yang \"hatinya diuji Allah untuk takwa\". *Imtihan* (ujian) di sini kiasan bahwa takwa sudah mantap, atau majaz untuk ilmu Allah tentang mereka. Balasannya: ampunan dan pahala besar. \"Pahala\" dibuat tak tentu (*tankir*) untuk menunjukkan kebesarannya. Abu Bakar dan Umar termasuk di dalamnya."
+"x": "**Siapa yang dimaksud.** Janji dan pujian ini pertama-tama mencakup Abu Bakar dan 'Umar, yang keduanya berbicara dengan Nabi ﷺ seperti bisik-bisik."
 }
 ],
-"notes": [
-"⚠️ Riwayat Abu Bakar dan Umar (Al-Bukhari, Al-Hakim, Abd bin Humaid), kata Ibnu Abi Mulaikah, dan perintah Nabi ﷺ di Hunain hanya saya tandai; tidak saya periksa sanadnya.",
-"Perbedaan bacaan ulama Bashrah dan Kufah adalah penuturan nahwu Ibnu Asyur; ringkasannya tidak menggantikan kitab nahwu."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Al-Hujurat 4–5 — Yang memanggil dari balik bilik-bilik",
-"ref": "Al-Hujurat (page_id 9050–9059) · At-Tahrir wa at-Tanwir juz 26",
+"title": "Ayat 4 — Yang memanggilmu dari balik kamar-kamar: kebanyakan mereka tidak berakal",
+"ref": "Al-Hujurat (page_id 9048–9051) · At-Tahrir wa at-Tanwir juz 26",
 "ayat": [
-"إِنَّ الَّذِينَ يُنَادُونَكَ مِنْ وَرَاءِ الْحُجُرَاتِ أَكْثَرُهُمْ لَا يَعْقِلُونَ (4)",
+"إِنَّ الَّذِينَ يُنَادُونَكَ مِنْ وَرَاءِ الْحُجُرَاتِ أَكْثَرُهُمْ لَا يَعْقِلُونَ (4)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Contoh nyata dari larangan ayat 2.** Menurut Ibnu Asyur, kalimat ini menjelaskan larangan \"jangan keraskan suara di hadapan beliau\" dengan contoh, yaitu sebab turunnya; jadi surat ini mulai masuk ke isinya. Susunan ayat mendahulukan peringatan dan janji sebagai pengantar, walau urutan kejadian sebenarnya terbalik."
+},
+{
+"t": "p",
+"x": "**Siapa yang memanggil.** Rombongan dari Bani Tamim datang ke Madinah pada tahun ke-9 H, yang disebut tahun delegasi. Jumlahnya tujuh puluh orang atau lebih. Beliau menukil latar kedatangan mereka: sebagian Bani 'Anbar mengangkat senjata melawan Khuza'ah, atau menolak kerabat mereka yang telah muslim membayar zakat, lalu Nabi ﷺ mengirim pasukan dan menawan sebelas laki-laki, sebelas perempuan, dan tiga puluh anak; lalu para pemimpin datang menebus mereka. Khatib mereka 'Utharid bin Hajib; di antara pemukanya Az-Zibriqan bin Badr, 'Amr bin Al-Ahtam, dan Al-Aqra' bin Habis, dan bersama mereka 'Uyainah bin Hishn ⚠️ *(seluruh kisah ini hanya dirujuk lewat beliau; belum saya cek)*. Mereka masuk masjid saat waktu qailulah (istirahat siang) dan Nabi ﷺ sedang di kamarnya, lalu mereka berseru bersama dari balik kamar, \"Hai Muhammad, keluarlah kepada kami\" tiga kali, \"sebab pujian kami menghiasi dan celaan kami memburukkan\"; setelah beliau keluar mereka berkata hendak berbangga-bangga. Beliau mencatat ini mengikuti kebiasaan delegasi Arab menemui raja dan pemuka: berkeliling di pintu sambil memanggil agar diizinkan, memuji agar diberi hadiah. Sebagian besar dari mereka masih kafir saat itu dan baru masuk Islam setelah saling membanggakan diri dan bersyair."
+},
+{
+"t": "p",
+"x": "**Siapa yang memanggil menurut riwayat lain.** Dalam hadits Al-Bara' bin 'Azib disebut pemanggilnya Al-Aqra' bin Habis ⚠️ *(hadits ini hanya dirujuk lewat beliau; belum saya cek)*; jika demikian, menyandarkan panggilan kepada semua rombongan adalah kiasan, seperti menyandarkan perbuatan seorang pemimpin kepada pengikutnya."
+},
+{
+"t": "p",
+"x": "**\"Aktsaruhum la ya'qilun\".** Yang dinafikan ialah akal tata krama yang wajib kepada Nabi ﷺ atau akal tata krama menurut kebiasaan jahiliah yang kasar, bukan akal yang membuat mereka berdosa; tak ada hukum haram atau dosa di dalamnya. Disebut \"kebanyakan\" karena di antara mereka ada yang tak memanggil seperti itu, dan beliau menduga untuk mengecualikan dua orang yang sudah masuk Islam sebelumnya. Ayat ini mendidik mereka dan mengeluarkan mereka dari kebiasaan buruk jahiliah."
+},
+{
+"t": "p",
+"x": "**\"Min wara'il hujurat\".** \"Wara'\" ialah belakang, di sini menurut beliau kiasan untuk arah yang terhalang dari pandangan: kamar-kamar membatasi mereka dengan Nabi ﷺ. Huruf \"min\" menjelaskan bahwa yang dipanggil berada di dalam kamar. Kalau tanpa \"min\" bisa dikira pemanggil dan yang dipanggil sama-sama di belakang rumah. Beliau menyebut Al-Kasysyaf dan membela pendapatnya dari beberapa keberatan."
+},
+{
+"t": "p",
+"x": "**Kamar-kamar Nabi ﷺ.** \"Hujurat\" jamak dari \"hujrah\" (bidang yang dipagari). Qira'at jumhur dengan dua dhammah; Abu Ja'far dengan dhammah pada ha dan fathah pada jim ⚠️ *(qira'at ini hanya dirujuk lewat beliau; belum saya cek)*. Beliau menjelaskan jumlahnya sembilan, dari pelepah kurma, pintunya bertirai bulu hitam, ukuran sekitar tujuh hasta dari pintu kamar sampai pintu rumah dan sepuluh hasta bagian dalam. Beliau mengutip Al-Hasan Al-Bashri bahwa pada masa Utsman ia masuk rumah istri-istri Nabi ﷺ dan dapat menyentuh atapnya dengan tangan ⚠️ *(penukilan itu belum saya cek)*. Kata \"hujurat\" dipakai dan bukan \"buyut\" karena rumah itu satu bangunan yang disekat sembilan kamar."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 5 — Andai mereka bersabar sampai engkau keluar, itu lebih baik bagi mereka",
+"ref": "Al-Hujurat (page_id 9051) · At-Tahrir wa at-Tanwir juz 26",
+"ayat": [
 "وَلَوْ أَنَّهُمْ صَبَرُوا حَتَّى تَخْرُجَ إِلَيْهِمْ لَكَانَ خَيْرًا لَهُمْ وَاللَّهُ غَفُورٌ رَحِيمٌ (5)"
 ],
 "blocks": [
 {
 "t": "p",
-"x": "**Siapa mereka.** Sebagian rombongan Bani Tamim, tahun 9 H (sekitar tujuh puluh orang atau lebih). Menurut Ibnu Asyur, awal urusannya: Bani Al-Anbar menghunus senjata terhadap Khuza'ah, atau menghalangi Bani Ka'b membayar zakat setelah Bisyr bin Sufyan diutus. Nabi ﷺ mengirim Uyainah bin Hishn dengan lima puluh orang Badui. Mereka menawan 11 laki-laki, 11 perempuan, dan 30 anak. Para pembesar Tamim datang menebus tawanan."
+"x": "**Apa untungnya bersabar.** Menurut Ibnu Asyur, kesabaran itu memberi mereka wibawa di antara penduduk Madinah dan membuat Nabi ﷺ keluar menyambut tanpa merasa terganggu panggilan dan suara keras di masjid beliau. Yang mereka lakukan itu kekasaran. Kata \"khairan\" bisa berarti lebih utama daripada tergesa-gesa, bisa pula lawan dari keburukan, karena dalam sabar ada akhlak yang baik; pada kedua kemungkinan ayat ini pendidikan agar mereka meninggalkan kebiasaan jahiliah."
 },
 {
 "t": "p",
-"x": "**Para pembesar.** Juru bicara Utharid bin Hajib bin Zurarah; pembesar Az-Zibriqan bin Badr, Amr bin Al-Ahtam, Al-Aqra' bin Habis, dan Uyainah bin Hishn (dua yang terakhir sudah Islam dan ikut Fathu Makkah). Mereka datang tengah hari, Nabi ﷺ sedang tidur, dan berteriak dari luar: \"Wahai Muhammad, keluarlah kepada kami.\" Cara ini kebiasaan utusan Arab kepada raja."
+"x": "**Kata \"hatta\".** Dipilih \"hatta\" dan bukan \"ila\" demi ringkas: kata \"an\" wajib dibuang sesudah \"hatta\", tidak boleh dibuang sesudah \"ila\"."
 },
 {
 "t": "p",
-"x": "**Mengapa dicela.** \"Kebanyakan mereka tidak berakal\": tidak paham adab. Tidak ada dosa dalam hal ini, sebab mereka belum tahu. Menurut Ibnu Asyur, dua orang yang sudah Islam tadi dikecualikan. Hadits Al-Bara' bin Azib menyebut pemanggilnya Al-Aqra' bin Habis; ini majaz (kiasan) karena ia pemimpin mereka."
-},
-{
-"t": "p",
-"x": "**Bilik-bilik.** *Min wara'* memberi kesan pemanggil berdiri di luar. *Al-hujurat* (Abu Ja'far membaca jim-nya fathah) adalah sembilan bilik dari pelepah kurma dengan tirai bulu hitam. Ukuran kira-kira tujuh dan sepuluh hasta. Hasan Al-Bashri bercerita ia pernah menyentuh atapnya di zaman Utsman."
-},
-{
-"t": "p",
-"x": "**Ayat 5.** \"Seandainya mereka sabar sampai engkau keluar, itu lebih baik bagi mereka.\" Lebih sopan, dan lebih menyenangkan beliau keluar. \"Allah Maha Pengampun, Maha Penyayang\": tidak dihitung dosa karena mereka tidak tahu."
+"x": "**\"Wallahu ghafurun rahim\".** Setelah teguran, penutup ini menandakan Allah tidak menghitung dosa atas perbuatan mereka dan tidak menyindir mereka untuk bertobat; maknanya Allah biasa memaafkan hal seperti itu sebagai rahmat, karena mereka tidak tahu."
 }
 ],
-"notes": [
-"⚠️ Hadits Al-Bara' bin Azib dan sebutan hujurat sebagai sembilan bilik hanya saya tandai; ukuran dan cerita Hasan Al-Bashri adalah penuturan Ibnu Asyur, tidak saya cek.",
-"Daftar nama dan jumlah tawanan adalah penuturan Ibnu Asyur dari kitab sirah; perlu dicek ke sumbernya bila akan dikutip."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Al-Hujurat 6 — Kabar dari orang fasik: periksa dulu",
-"ref": "Al-Hujurat (page_id 9059–9070) · At-Tahrir wa at-Tanwir juz 26",
+"title": "Ayat 6 — Bila orang fasik membawa kabar, periksalah dulu",
+"ref": "Al-Hujurat (page_id 9052–9056) · At-Tahrir wa at-Tanwir juz 26",
 "ayat": [
 "يَاأَيُّهَا الَّذِينَ آمَنُوا إِنْ جَاءَكُمْ فَاسِقٌ بِنَبَإٍ فَتَبَيَّنُوا أَنْ تُصِيبُوا قَوْمًا بِجَهَالَةٍ فَتُصْبِحُوا عَلَى مَا فَعَلْتُمْ نَادِمِينَ (6)"
 ],
 "blocks": [
 {
 "t": "p",
-"x": "**Sebab turun yang masyhur.** Al-Walid bin Uqbah diutus mengambil zakat Bani Al-Mushthaliq dari Khuza'ah. Mereka keluar bersenjata. Al-Walid mengira mereka akan membunuhnya (ada permusuhan lama), lalu pulang dan melapor bahwa mereka murtad atau menolak zakat. Nabi ﷺ berniat mengutus Khalid bin Al-Walid untuk memeriksa. Pasukan pengintai Khalid mendengar azan dan salat. Khalid mengambil zakat mereka lalu pulang. Ibnu Asyur menyebut riwayatnya beragam dan tidak ada di kitab Sahih. Ada sebab turun lain, tetapi ini yang \"lebih masyhur\"."
+"x": "**Seruan ketiga dan sebabnya.** Menurut Ibnu Asyur, seruan ketiga ini membuka tema baru: adab sesama jamaah mukmin. Banyak riwayat dari Ummu Salamah, Ibnu 'Abbas, dan Al-Harits bin Dhirarah Al-Khuza'i menyebut ayat ini turun karena Al-Walid bin 'Uqbah diutus Nabi ﷺ mengambil zakat Bani Al-Mushthaliq. Ia melihat mereka keluar menyambut dengan membawa senjata (versi lain: mengantar zakat sendiri), ia mengira mereka hendak membunuhnya karena ada dendam lama sejak jahiliah, lalu pulang dan mengadu bahwa mereka menolak zakat dan hendak membunuhnya. Nabi ﷺ marah dan hendak mengirim Khalid bin Al-Walid; dalam satu riwayat Khalid diutus dengan pesan agar memastikan dulu, dan utusannya melihat mereka azan dan shalat, lalu Khalid mengambil zakat mereka dan pulang; riwayat lain menyebut mereka sendiri datang menjelaskan. Beliau menyatakan semua riwayat itu bersanad bukan dari kitab Shahih, dan ada dua sebab lain yang lebih masyhur ⚠️ *(seluruh riwayat ini hanya dirujuk lewat beliau; belum saya cek)*. Beliau menilai hubungan dengan ayat sebelumnya ada pada kemiripan dua kisah: sama-sama berurusan dengan zakat; tetapi jarak waktunya jauh, kecuali ada kekeliruan menentukan tahun delegasi Bani Tamim."
 },
 {
 "t": "p",
-"x": "**Pandangan Ibnu Asyur.** Menurutnya Al-Walid salah sangka, bukan pembohong yang sengaja. Jadi kata \"fasik\" di ayat tidak harus menunjuk dirinya. Nabi ﷺ hanya bersabda \"memeriksa itu dari Allah, tergesa-gesa itu dari setan.\" Ia juga menduga sambutan bersenjata Bani Al-Mushthaliq adalah akal-akalan para tetua agar utusan berbalik dan musuh tak masuk negeri mereka. Ia menyebut Ibnu Abdil Barr (*Al-Isabah*): Al-Walid pemberani dan dermawan. Mayoritas Ahlus Sunnah menilai sahabat adil. Ibnu Asyur menolak pihak yang memakai ayat ini untuk menyebut Al-Walid fasik demi mencela Utsman, dan menyebutnya tidak adil."
+"x": "**Hukum umum, bukan vonis atas satu orang.** Beliau menegaskan ayat tak mengandung penetapan hukum atas kisah itu karena sudah selesai. \"Fasiq\" ialah orang yang melakukan dosa besar; Ibnu Zaid, Muqatil, dan Sahl bin 'Abdullah menafsirkannya \"pembohong\" ⚠️ *(penafsiran mereka hanya dirujuk lewat beliau; belum saya cek)*. Beliau menekankan ayat tak memuat sebutan fasik untuk Al-Walid, terang maupun tersirat: para mufasir sepakat Al-Walid hanya menyangka, dan tak ada riwayat bahwa ia sengaja berdusta. Ia mengutip Ar-Razi bahwa menyebut Al-Walid fasik jauh, sebab ia keliru menyangka dan orang yang keliru tak disebut fasik, dan menambahkan: andai ia fasik, Nabi ﷺ tak akan membiarkan tanpa menegurnya; riwayat menyebut beliau hanya berkata bahwa memeriksa dari Allah dan tergesa-gesa dari setan ⚠️ *(hadits ini hanya dirujuk lewat beliau; belum saya cek)*."
 },
 {
 "t": "p",
-"x": "**Kata-kata ayat.** *In* (jika) menandakan hal yang jarang. Fasik: pelaku dosa besar, atau pendusta (Ibnu Zaid, Muqatil, Sahl). *Tabayyun* (memeriksa); Hamzah, Al-Kisa'i, dan Khalaf membaca *fatatsabbatu* (pastikan). Ada sabda \"memastikan itu dari Allah, tergesa-gesa itu dari setan.\" *Bijahalah*: tidak tahu, atau gegabah."
+"x": "**Penjelasan beliau tentang Bani Al-Mushthaliq.** Beliau menilai, ini dugaan beliau sendiri, bahwa tindakan para pembesar mereka itu siasat agar Al-Walid (musuh lama mereka) tak masuk kampung dan memungut zakat, supaya mereka tak dicemooh lawan dan tak diprotes rakyat; karena itu mereka mengantar zakat sendiri atau datang mengajukan uzur. Beliau menyebut Al-Walid dikenal berani, dermawan, dan berbudi. Beliau memuji bahwa mayoritas Ahlus Sunnah memandang para sahabat adil, dan menyebut syarat sebagian ulama bahwa sahabat ialah yang menyertai dan membantu Nabi ﷺ (Al-Mazari), serta menilai bahwa kisah ini dipungut oleh orang yang memendam amarah kepada 'Utsman karena mengangkat Al-Walid menjadi gubernur Kufah, lalu menafsirkan ayat tidak pada tempatnya. Pendapat ini pandangan beliau; riwayat-riwayat yang beliau sebut ⚠️ *(belum saya cek)*."
 },
 {
 "t": "p",
-"x": "**Empat hukum dari ayat ini.** (1) Wajib menyelidiki keadilan orang yang tidak dikenal, baik hakim, saksi, maupun perawi hadits. (2) Dengan *mafhum syarth*, kabar satu orang adil diterima. (3) Orang yang tidak dikenal dianggap belum adil menurut jumhur dan Malik; Abu Hanifah menerima *mastur al-hal*; kalau pembawa kabar dan keadaannya sama-sama tak dikenal, ditolak. Sahabat dianggap adil. Umar: \"Tidak ada orang yang ditahan dalam Islam kecuali dengan saksi adil.\" (4) Penguasa tidak boleh menimpakan bahaya, hukuman, had, atau denda kepada siapa pun tanpa kepastian atau dugaan kuat."
+"x": "**Ayat ini sebagai kaidah.** Menurut beliau, ayat ini pokok dalam persaksian dan periwayatan: wajib menyelidiki batin orang yang tak diketahui ketakwaannya. Beliau mengutip ucapan 'Umar bahwa dalam Islam tak seorang pun ditawan kecuali dengan saksi-saksi adil ⚠️ *(ucapan ini hanya dirujuk lewat beliau; belum saya cek)*. Ayat ini juga kaidah besar bagi penguasa dan interaksi sesama manusia: jangan menerima setiap kabar. Seruannya kepada Nabi ﷺ dan yang bersama beliau, mencakup Al-Walid yang membenarkan pemberi kabar, dan penguasa sesudahnya. Kata \"in\" (jika) pada syarat menandakan kejadian ini seharusnya jarang."
 },
 {
 "t": "p",
-"x": "**Akhir ayat.** \"Lalu kalian menyesali perbuatan kalian\": akibat bertindak tanpa memeriksa. Penyesalan memang akibat paling nyata."
+"x": "**\"Fatabayyanu\".** \"Tabayyun\" ialah mencari kejelasan; objeknya dibuang, maksudnya periksalah apa yang dibawa oleh kabar itu. Beliau menegaskan: carilah kebenaran dari jalur selain si fasik, sehingga kabar fasik menjadi pemicu penelitian dan bukan dasar hukum. Mengapa fasik: karena pencegah agamanya lemah, lalu ia berani meremehkan larangan, termasuk dalam kesaksian dan kabar yang merugikan orang lain atau kepentingan umum; lebih lagi bila tidak bertobat. Syirik lebih parah dalam hal keberanian ini. Kata \"fasiq\" dan \"naba'\" yang tak ditentukan dalam kalimat syarat berarti umum: siapa pun yang fasik, dengan kabar apa pun."
+},
+{
+"t": "p",
+"x": "**Qira'at.** Jumhur membaca \"fatabayyanu\" (periksa); Hamzah, Al-Kisa'i, dan Khalaf \"fatatsabbatu\" (pastikan) ⚠️ *(qira'at ini hanya dirujuk lewat beliau; belum saya cek)*. Beliau menyebut hasil akhirnya sama. Ia menukil sabda \"memastikan dari Allah, tergesa-gesa dari setan\" ⚠️ *(hadits ini hanya lewat beliau; belum saya cek)*."
+},
+{
+"t": "p",
+"x": "**\"An tushibu qauman bijahalah\".** Kalimat ini alasan: agar kalian tidak menimpakan musibah kepada suatu kaum karena tak tahu, lalu menyesal. \"Jahalah\" bisa berarti kebodohan (tak tahu) atau kekasaran (lawan kelembutan). \"Tushbihu\" bermakna \"menjadi\". Penyesalan di sini penyesalan agama atas terjerumus dosa karena menganggap enteng dan tak menyelidiki. Beliau juga menyimpulkan, dari makna tersirat, peringatan bagi orang yang berniat mengarang kabar bohong yang menimpa orang."
+},
+{
+"t": "p",
+"x": "**Empat masalah fikih dan ushul dari ayat ini.** Menurut Ibnu Asyur (penuturan beliau, bukan fatwa): *pertama*, wajib menyelidiki keadilan orang yang tak diketahui keadaannya sebelum menerima kesaksian atau riwayatnya, baik bagi hakim maupun perawi. *Kedua*, ayat ini menunjukkan diterimanya kabar satu orang yang bebas dari tuduhan dusta, yakni yang terkenal adil; ini dipahami dari makna tersirat kalimat syarat, dan menjadi masalah ushul tentang beramal dengan khabar ahad. *Ketiga*, dikatakan ayat ini menunjukkan hukum asal pada orang yang tak dikenal ialah tidak adil, sehingga harus diselidiki; ini pendapat jumhur fuqaha dan ahli hadits serta Malik, sedangkan sebagian lain (dinisbatkan kepada Abu Hanifah) menganggap asalnya adil sehingga mastur al-hal diterima; adapun yang batin dan lahirnya sama-sama tak diketahui, dinukil sepakat khabarnya ditolak. Beliau menyebut 'Umar sempat berkata muslimin adil satu sama lain, lalu setelah muncul saksi palsu berkata tak seorang pun ditawan kecuali dengan saksi adil; sahabat Nabi ﷺ dikecualikan, sebab hukum asal mereka adil ⚠️ *(ucapan 'Umar hanya dirujuk lewat beliau; belum saya cek)*. *Keempat*, \"lalu kalian menyesal atas apa yang kalian lakukan\" memperingatkan penguasa agar tak menimpakan mudarat, hukuman, had, atau denda kepada siapa pun tanpa kepastian atau dugaan kuat; yang kurang dari itu kelalaian yang dituntut, dengan tingkatan yang dijelaskan para ulama dalam bab peradilan. Kata \"ala ma fa'altum\" didahulukan untuk menekankan perbuatannya: menimpakan tanpa memastikan."
 }
 ],
-"notes": [
-"⚠️ Sebab turun (kisah Al-Walid dan Bani Al-Mushthaliq), kata \"memeriksa itu dari Allah, tergesa-gesa itu dari setan\", dan ucapan Umar hanya saya tandai; riwayatnya beragam dan sebagian dinilai lemah oleh ulama; tidak saya nilai sendiri.",
-"Pendapat jumhur, Malik, dan Abu Hanifah tentang keadilan perawi adalah penuturan Ibnu Asyur, bukan fatwa. Pembelaan Ibnu Asyur terhadap Al-Walid adalah penilaiannya sendiri. *(Ini ijtihad Ibnu Asyur.)*"
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Al-Hujurat 7–8 — Rasul ada di tengah kalian; iman dijadikan indah",
-"ref": "Al-Hujurat (page_id 9070–9078) · At-Tahrir wa at-Tanwir juz 26",
+"title": "Ayat 7–8 — Di tengah kalian ada Rasulullah; Allah menjadikan kalian cinta iman",
+"ref": "Al-Hujurat (page_id 9057–9060) · At-Tahrir wa at-Tanwir juz 26",
 "ayat": [
 "وَاعْلَمُوا أَنَّ فِيكُمْ رَسُولَ اللَّهِ لَوْ يُطِيعُكُمْ فِي كَثِيرٍ مِنَ الْأَمْرِ لَعَنِتُّمْ وَلَكِنَّ اللَّهَ حَبَّبَ إِلَيْكُمُ الْإِيمَانَ وَزَيَّنَهُ فِي قُلُوبِكُمْ وَكَرَّهَ إِلَيْكُمُ الْكُفْرَ وَالْفُسُوقَ وَالْعِصْيَانَ أُولَئِكَ هُمُ الرَّاشِدُونَ (7)",
 "فَضْلًا مِنَ اللَّهِ وَنِعْمَةً وَاللَّهُ عَلِيمٌ حَكِيمٌ (8)"
@@ -190,243 +254,359 @@
 "blocks": [
 {
 "t": "p",
-"x": "**Ayat 7.** \"Ketahuilah, di tengah kalian ada Rasulullah.\" Keberadaan beliau saja sudah pengingat. \"Seandainya ia menuruti kalian dalam banyak urusan, kalian akan kesulitan.\" *Min al-amr* berarti peristiwa-peristiwa. *Law* dengan kata kerja sekarang berarti berlangsung terus. Beliau memang pernah menuruti pendapat mereka dalam beberapa hal, misalnya soal sumber air di Badar. Tetapi dalam banyak hal beliau mengikuti wahyu."
+"x": "**Peringatan, bukan kabar baru.** Menurut Ibnu Asyur, \"ketahuilah di tengah kalian ada Rasulullah\" bukan memberi tahu fakta (itu sudah mereka ketahui), melainkan pengingat dan peringatan secara kiasan: ikutilah hukum yang beliau tetapkan walau tak sesuai keinginan kalian. Kata \"fikum\" didahulukan untuk menekankan keberadaan beliau di tengah mereka, sebagai kehormatan dan maslahat besar bagi jamaah."
 },
 {
 "t": "p",
-"x": "**Kontras.** \"Tetapi Allah menjadikan kalian cinta kepada iman dan menghiasinya dalam hati kalian, serta menjadikan kalian benci kekufuran, kefasikan, dan kemaksiatan.\" Iman di sini berarti hukum-hukum Islam, dan ada sindiran kepada orang lain yang berbuat maksiat. Kefasikan dan kemaksiatan adalah sifat-sifat kekufuran. Ibnu Asyur menghubungkan dengan sikap menerima keputusan Nabi ﷺ (An-Nisa' 65)."
+"x": "**\"Law yuthi'ukum fi katsirin minal amri la 'anittum\".** Maksudnya sebagian orang beriman ingin agar Rasul ﷺ menuruti keinginan mereka, dan sebagian lain (jumhur) yang menanggung akibatnya bila keputusan beliau mengikuti keinginan orang lain. \"Al-amr\" di sini berarti peristiwa dan perkara yang terjadi; kata \"banyak\" menunjukkan banyak urusan yang pada dasarnya ada keinginan menyalahi syariat. Beliau menyebut ini bukan berarti beliau tak pernah menuruti pendapat mereka dalam urusan di luar penetapan syariat, seperti ketika menuruti mereka memilih tempat pasukan pada perang Badar dekat sumber air ⚠️ *(kisah Badar hanya dirujuk lewat beliau; belum saya cek)*. \"'Anat\" ialah kekacauan atau kesulitan, sekarang atau akibatnya. Bentuk masa kini \"yuthi'ukum\" dipakai untuk masa lalu karena \"law\"; dan memberi arti berkelanjutan: andai beliau menuruti setiap kali kalian ingin atau menyarankan, niscaya kalian kesusahan, sebab sebagian yang diminta merugikan orang lain atau peminta sendiri, yang mungkin menyukai keuntungan segera dengan mudarat kelak."
 },
 {
 "t": "p",
-"x": "**\"Mereka itulah orang yang lurus.\"** *Qashr ifrad*: hanya mereka yang memiliki kelurusan itu, tidak yang lain di antara kalian. Ayat 8: \"sebagai karunia dan nikmat dari Allah.\" Kata ini *maf'ul muthlaq*: semua itu murni pemberian. \"Allah Maha Mengetahui, Maha Bijaksana\"."
+"x": "**\"Walakinnallaha habbaba ilaikumul iman\".** Menurut beliau, kata \"walakin\" (tetapi) menolak anggapan bahwa Rasul ﷺ menetapkan sesuatu demi keinginan sesaat: Allah tidak memerintahkan Rasul-Nya kecuali yang baik akibatnya, meski tak sesuai keinginan segera. \"Iman\" di sini yang dimaksud ialah hukum-hukum Islam, bukan keyakinan semata; \"menjadikan kalian cinta iman\" berarti mengajak kalian mencintai dan rida kepadanya, lalu kalian menaatinya. Ini berarti mendorong menerima apa yang diperintahkan Rasul ﷺ dan seiring dengan An-Nisa' 65. Frasa \"menjadikan kalian benci kekafiran, kefasikan, dan kemaksiatan\" menyindir bahwa mereka yang tak menaati Rasul ﷺ masih menyimpan sisa kekafiran dan kefasikan, seperti An-Nur 48–50."
+},
+{
+"t": "p",
+"x": "**\"Ulaika humur rasyidun... fadhlan minallahi wa ni'mah\".** Mereka yang memiliki sifat itu orang-orang yang lurus (ar-rasyidun). Penutup ayat 8 menjelaskan bahwa semua itu karunia dan nikmat Allah, bukan hasil kekuatan mereka. Rasa cinta kepada iman dan benci kepada keburukan adalah anugerah, sehingga \"Allah Maha Tahu lagi Maha Bijaksana\"."
+},
+{
+"t": "p",
+"x": "**Catatan bahasa tambahan.** Menurut Ibnu Asyur, kabar \"habbaba ... wa karraha\" bersifat membangkitkan semangat: jika kalian telah mencintai iman dan membenci kekafiran, kefasikan, dan kemaksiatan, janganlah menginginkan hal yang dicegah agama. Mengejar keinginan hawa nafsu tanpa membedakan yang diridai Allah dan yang tidak adalah sisa jahiliah. Kata \"zayyanahu\" tak memakai \"ila\" seperti dua kata lain, mengisyaratkan bahwa ketika mereka diajak mencintai iman, mereka menurut dan iman menghiasi hati mereka. Kalimat \"mereka itulah ar-rasyidun\" menurut beliau membatasi pada mereka sebagai pembatasan afrad: ada pula di antara mereka yang belum lurus, yaitu yang sedang terjerumus kefasikan, dan bila berhenti, ia bergabung dengan yang lurus. \"Fadhlan wa ni'mah\" ialah penjelasan jenis dari tiga perbuatan Allah itu."
 }
 ],
-"notes": [
-"Ringkasan nahwu (*qashr ifrad*, *maf'ul muthlaq*) adalah penuturan Ibnu Asyur; tidak menggantikan kitab nahwu."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Al-Hujurat 9 — Dua kelompok mukmin berperang: damaikan, lalu lawan yang zalim",
-"ref": "Al-Hujurat (page_id 9078–9087) · At-Tahrir wa at-Tanwir juz 26",
+"title": "Ayat 9 — Dua golongan mukmin berperang: damaikan, dan perangi yang melampaui batas",
+"ref": "Al-Hujurat (page_id 9062–9064+) · At-Tahrir wa at-Tanwir juz 26",
 "ayat": [
 "وَإِنْ طَائِفَتَانِ مِنَ الْمُؤْمِنِينَ اقْتَتَلُوا فَأَصْلِحُوا بَيْنَهُمَا فَإِنْ بَغَتْ إِحْدَاهُمَا عَلَى الْأُخْرَى فَقَاتِلُوا الَّتِي تَبْغِي حَتَّى تَفِيءَ إِلَى أَمْرِ اللَّهِ فَإِنْ فَاءَتْ فَأَصْلِحُوا بَيْنَهُمَا بِالْعَدْلِ وَأَقْسِطُوا إِنَّ اللَّهَ يُحِبُّ الْمُقْسِطِينَ (9)"
 ],
 "blocks": [
 {
 "t": "p",
-"x": "**Sebab turun.** Dari Al-Bukhari dan Muslim, Anas: Nabi ﷺ melewati Abdullah bin Ubay yang menunggang keledai. Terjadi cekcok dengan Abdullah bin Rawahah. Kaum Aus dan Khazraj saling pukul dengan sandal dan pelepah kurma. Nabi ﷺ mendamaikan, dan turunlah ayat. Ibnu Asyur mencatat versi Usamah tidak menyebut ayat turun, dan tahunnya tidak cocok (awal hijrah, sedangkan surat ini tahun 9 H) kecuali ayat ini ditambahkan belakangan. Anas sendiri berkata \"sampai kepada kami\". Riwayat Qatadah dan As-Suddi: pertengkaran seorang suami dan istri (satu dari Aus, satu dari Khazraj). Ibnu Asyur menilai ini lebih mungkin."
+"x": "**Hubungan dan sebab turun.** Menurut Ibnu Asyur, ayat 6 melarang menimpakan mudarat kepada suatu kaum karena tak tahu; salah satu bentuknya ialah mengadu domba antarsuku lewat kabar bohong, yang bahayanya lebih besar dan lebih sulit diperiksa. Beliau menyebut riwayat dalam *Ash-Shahihain* dari Anas: Nabi ﷺ lewat majelis 'Abdullah bin Ubay, terjadi cekcok dengan 'Abdullah bin Rawahah, lalu kaum Aus dan Khazraj saling pukul dengan sandal dan pelepah, kemudian beliau mendamaikan mereka ⚠️ *(riwayat ini hanya dirujuk lewat beliau; belum saya cek)*. Beliau menunjukkan kelemahannya: kejadian itu terjadi pada hari-hari awal beliau di Madinah, sedangkan surat ini turun tahun ke-9, dan Anas sendiri hanya berkata \"sampai kepada kami\" bahwa ayat turun tentang mereka. Beliau menyebut riwayat Qatadah dan As-Suddi bahwa ayat turun terkait fitnah antara Aus dan Khazraj karena perselisihan suami istri yang masing-masing dari satu suku, hingga kaumnya saling pukul, dan ini menurut beliau lebih jelas; maka ayat ini hukum umum yang turun karena sebab khusus ⚠️ *(riwayat ini hanya dirujuk lewat beliau; belum saya cek)*."
 },
 {
 "t": "p",
-"x": "**Tata bahasa.** *In* dengan kata kerja lampau untuk masa depan. *Iqtatalu* berarti bermaksud berperang; perintah damai datang sebelum perang. *Baghat* berarti zalim."
+"x": "**\"In tha'ifatani... iqtatalu\".** Kata \"in\" menjadikan peristiwa itu masa depan. Pelaku \"tha'ifatani\" didahulukan untuk menekankan pelaku. Beliau menilai makna \"iqtatalu\" di sini ialah \"hendak berperang\", seperti \"idza qumtum ilash shalah\", sebab perintah mendamaikan wajib sebelum mulai berperang, yaitu ketika tanda-tandanya tampak, supaya perkara dapat diatasi sebelum terjadi, dan ini lebih baik daripada menunggu pertempuran. Dari sinilah \"fa in baghat ihdahuma\" menyambung: jika salah satu memulai memerangi yang lain dan tak mau damai, perangilah yang melampaui batas."
 },
 {
 "t": "p",
-"x": "**Hukum bughat.** Memerangi kelompok pemberontak adalah fardhu kifayah, dan hanya imam (atau mayoritas besar umat) yang memerangi. Kecuali bila malah menimbulkan fitnah yang lebih buruk. Contoh: Abu Bakar memerangi orang murtad. Para pemberontak Mesir terhadap Utsman: ia menolak memerangi mereka demi menghindari pertumpahan darah, dan kaum Muslimin menaatinya. Ibnu Asyur menyebut definisi *bughat* baru dirumuskan setelah Perang Jamal dan Shiffin. Ia menilai kelompok Mu'awiyah keliru dalam ijtihad. Ibnu Al-Arabi menyebut Thalhah dan Az-Zubair, dan bahwa baiat tidak boleh dibatasi syarat. Hasan Al-Bashri dan Al-Muhasibi juga dikutip, dan itu hanya saya rujuk tanpa menimbang."
+"x": "**\"Baghy\" dan siapa yang diperangi.** \"Baghy\" secara bahasa berarti zalim dan melanggar hak orang lain; \"yang berbuat bagh\" ialah golongan zalim yang keluar dari kebenaran, walau belum menyerang, sebab kezalimannya memaksa pihak yang dizalimi membela hak. Perintah memerangi dijatuhkan kepada golongan, sebab kelompok besar sulit dicegah oleh individu atau polisi sehingga harus dengan pasukan dan senjata. Ini mengenai pertikaian antargolongan dan suku; adapun sekelompok orang yang keluar dari jamaah muslimin lebih berat dan bukan sasaran ayat ini, tetapi ayat ini menjadi pokok hukumnya. Beliau mencontohkan: Abu Bakar memerangi ahli riddah yang membangkang tanpa berperang, dan para pemberontak Mesir terhadap 'Utsman, yang menolak memerangi mereka karena enggan menumpahkan darah muslimin, maka kaum muslimin wajib menaatinya sebagai pemimpin, dan mereka tidak menghapus hukum bughat dari para pemberontak itu."
 },
 {
 "t": "p",
-"x": "**Cara menghentikan.** \"Sampai kembali kepada perintah Allah.\" Bila mereka kembali: damaikan dengan adil dan berlaku adil. Ibnu Al-Arabi: tidak ada tuntutan darah dan harta yang hilang dalam pertempuran; ini pendapat Malikiyah. Abu Hanifah: ada tanggungan. Asy-Syafi'i punya dua pendapat. Harta yang masih utuh dikembalikan."
+"x": "**Menentukan siapa yang bughat (penuturan beliau, bukan fatwa).** Sifat bughat ditetapkan dengan keterangan ulama bahwa suatu golongan berbuat zalim kepada yang lain, atau dengan keputusan khalifah yang berilmu dan adil, dan dengan keluar dari ketaatan khalifah serta jamaah dengan pedang bila ia memerintahkan yang tak zalim dan tak dikhawatirkan fitnah dari menaatinya, karena bahaya fitnah lebih besar daripada kezaliman yang tidak menghilangkan kemaslahatan umum. Beliau mencatat bahwa batasan dan bentuk bughat belum terumus di awal Islam dan baru dirumuskan para ulama setelah Perang Jamal; beliau menyebut Perang Shiffin sebagai pertempuran antara dua golongan, yang tidak keluar dari baiat kepada 'Ali tetapi mensyaratkan qishash para pembunuh 'Utsman sebelum membaiat, dan bahwa surat-surat yang mereka tukar tidak jelas mana yang sahih dan mana yang palsu karena para sejarawan berhawa nafsu beragam; beliau menukil Ibnul 'Arabi bahwa Thalhah dan Az-Zubair memandang menyelesaikan para pembunuh 'Utsman lebih dahulu, tetapi para ulama kemudian menegaskan pihak yang bughat adalah pihak Mu'awiyah karena baiat khilafah tak menerima pensyaratan ⚠️ *(seluruh uraian sejarah dan nukilan ini hanya dirujuk lewat beliau; belum saya cek, dan ini topik yang diperselisihkan, sebaiknya dikaji bersama ahli ilmu)*."
 },
 {
 "t": "p",
-"x": "**Larangan terhadap pemberontak.** Tawanan tidak dibunuh, yang lari tidak dikejar, yang terluka tidak dihabisi, keluarga tidak diperbudak, hartanya tidak dirampas."
+"x": "**Lanjutan soal Shiffin dan sikap para salaf.** Menurut Ibnu Asyur, semua mengakui bahwa Mu'awiyah dan para pengikutnya membela pandangan ijtihad yang keliru. Wajib kifayah atas kaum muslimin mengajak kedua pihak berdamai sesuai perintah Al-Qur'an; dikatakan ajakan itu sempat terjadi tetapi tak tuntas karena golongan Haruriyyah menolak tahkim dengan kata \"tak ada hukum selain milik Allah\"; ada pula yang mengatakan terjadi tipu daya antara dua hakim, tetapi kabarnya simpang siur karena para sejarawan berhawa nafsu berbeda-beda, dan \"Allah paling tahu isi hati\" ⚠️ *(seluruh uraian sejarah ini hanya dirujuk lewat beliau; belum saya cek, dan topik ini diperselisihkan)*. Beliau mengutip Al-Hasan Al-Bashri ketika ditanya tentang perang antarsahabat: \"Mereka menyaksikan dan kita tidak hadir; mereka tahu dan kita tidak tahu\", serta Al-Muhasibi yang senada ⚠️ *(dua ucapan ini hanya dirujuk lewat beliau; belum saya cek)*."
+},
+{
+"t": "p",
+"x": "**Hukum memerangi golongan yang bughat (penuturan beliau, bukan fatwa).** Perintah \"fa qatilu\" bersifat wajib, sebab ia memutuskan perkara antara dua pihak dan menegakkan hak yang benar; membiarkan yang bughat membuatnya meneruskan kezaliman dan membuat yang lain berani. Ini wajib kifayah dan menjadi tertentu bila imam menunjuk pasukan; yang boleh memimpin hanyalah imam atau khalifah, dan bila urusan imamah rusak, kaum muslimin umum dan ulamanya yang menanganinya. Kewajiban ini dikekang oleh dalil bahwa bila perang memicu fitnah yang lebih besar daripada kezalimannya, tidak ditempuh. Bila sulit diketahui pihak mana yang bughat, upaya damai dahulu menghilangkan kerancuan; bila salah satu menolak, kezalimannya jelas; imam dan hakim boleh memaksa damai bila khawatir fitnah. Sebelum itu, kerancuan kedua pihak diselesaikan dengan hujah yang jelas."
+},
+{
+"t": "p",
+"x": "**\"Hatta tafi'a ila amrillah\" dan \"bil 'adl\".** Perangi hanya sampai ia kembali kepada perintah Allah, yaitu keadilan dan berhenti berbuat zalim. Setelah itu mereka didamaikan \"dengan adil\": kesepakatan yang ridha dan seimbang tanpa merugikan salah satu pihak, sebab kerugian yang menimpa dua pihak mungkin sangat berbeda. Kewajiban adil ini menurut beliau juga berlaku bagi damai yang pertama. Lalu \"wa aqsithu\" perintah umum berlaku adil, termasuk saat memerangi yang bughat. Perdamaian kedua penting karena pihak yang tunduk pada kekuatan merasa hancur hati dan kalah, sehingga wajib dibujuk menghapus dendam dan kembali kepada persaudaraan Islam agar permusuhan tak kambuh."
+},
+{
+"t": "p",
+"x": "**Tanggungan harta dan jiwa; perlakuan setelah perang (penuturan beliau, bukan fatwa).** Beliau mengutip Ibnul 'Arabi: termasuk adil dalam perdamaian mereka tak dituntut atas darah dan harta selama perang karena terjadi atas dasar takwil; menuntutnya membuat mereka lari dari damai dan makin melampaui batas. Mazhab Maliki berkata tak ada tanggungan; Abu Hanifah berkata mereka menanggung; Asy-Syafi'i punya dua pendapat; harta yang masih ada dikembalikan. Beliau menilai ucapan itu paling jelas bagi yang bughat kepada khalifah. Adapun tindakan pasukan terhadap yang bughat seperti keadaan jihad, tetapi tawanan tak dibunuh, yang lari tak dikejar, yang terluka tak dihabisi, keluarga tak ditawan, dan harta tak dirampas; ada rincian ulama tentang ganti rugi, dan pemegang urusan boleh memilih yang maslahat mengikuti \"wa aqsithu, innallaha yuhibbul muqsithin\" ⚠️ *(rincian mazhab hanya dirujuk lewat beliau; belum saya cek)*."
 }
 ],
-"notes": [
-"⚠️ Hadits sebab turun (Anas; Usamah) dan penilaian atas Perang Jamal serta Shiffin hanya saya sampaikan sebagaimana dibawa Ibnu Asyur. Rincian siapa di pihak benar dan siapa berijtihad keliru adalah soal sensitif; baca langsung bila ingin menukil.",
-"Rincian ganti rugi dan perlakuan terhadap pemberontak adalah penuturan Ibnu Asyur tentang perbedaan mazhab, bukan fatwa."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Al-Hujurat 10 — Orang beriman itu bersaudara",
-"ref": "Al-Hujurat (page_id 9087–9089) · At-Tahrir wa at-Tanwir juz 26",
+"title": "Ayat 10 — Orang-orang beriman itu bersaudara, maka damaikan saudara kalian",
+"ref": "Al-Hujurat (page_id 9067–9069) · At-Tahrir wa at-Tanwir juz 26",
 "ayat": [
 "إِنَّمَا الْمُؤْمِنُونَ إِخْوَةٌ فَأَصْلِحُوا بَيْنَ أَخَوَيْكُمْ وَاتَّقُوا اللَّهَ لَعَلَّكُمْ تُرْحَمُونَ (10)"
 ],
 "blocks": [
 {
 "t": "p",
-"x": "**Kalimat pembatas.** *Innama al-mu'minuna ikhwah* memakai *hasr*: persaudaraan itu sifat yang pasti ada pada orang beriman. Ini ikatan yang berani; Ibnu Asyur mengaitkannya dengan Al-Hasyr ayat 10 dan persaudaraan Muhajirin dan Anshar."
+"x": "**Alasan perdamaian.** Menurut Ibnu Asyur, kalimat ini alasan bagi perintah mendamaikan: keadaan sesama muslim disamakan dengan saudara. Bentuk pembatasan \"innama\" menegaskan bahwa hubungan mereka tak lain persaudaraan, sebagai penegasan bahwa persaudaraan itu sudah dikenal dan tetap, sebab \"innama\" biasanya dipakai untuk kabar yang tak asing bagi lawan bicara. Persaudaraan itu ditegaskan di banyak tempat, antara lain Al-Hasyr 10 (surat itu turun lebih awal, ke-102, sedang Al-Hujurat ke-108) dan ketika Nabi ﷺ mempersaudarakan Muhajirin dan Anshar saat tiba di Madinah."
 },
 {
 "t": "p",
-"x": "**Hadits-hadits yang menguatkan.** Sabda \"seandainya aku mengambil khalil...\", Abu Bakar berkata \"aku saudaramu\" (Al-Bukhari). Muslim: \"Muslim saudara Muslim, tidak menzaliminya...\". Sabda \"tidaklah seseorang di antara kalian beriman sampai ia mencintai untuk saudaranya...\". Umar berkata \"selamat datang dengan nasab yang dekat\" kepada putri Khufaf bin Aima'."
+"x": "**Hadits yang beliau sebut.** Beliau mengutip sabda \"andai aku mengambil khalil selain Tuhanku niscaya Abu Bakar, tetapi persaudaraan Islam lebih utama\"; kisah Nabi ﷺ melamar 'A'isyah dan jawaban \"engkau saudaraku dalam agama Allah dan kitab-Nya, dan dia halal bagiku\"; hadits Muslim \"muslim saudara muslim, tak menzaliminya, menelantarkannya, atau menghinanya\"; dan hadits \"tak sempurna iman seseorang hingga mencintai bagi saudaranya apa yang ia cintai bagi dirinya\" ⚠️ *(hadits-hadits ini hanya dirujuk lewat beliau; belum saya cek)*. Beliau juga menyebut ucapan 'Umar kepada seorang perempuan putri Khufaf bin Aima' yang mengadukan kebutuhan anaknya: \"selamat datang, nasab yang dekat\" ⚠️ *(kisah ini hanya dirujuk lewat beliau; belum saya cek)*."
 },
 {
 "t": "p",
-"x": "**\"Antara dua saudara kalian.\"** Bentuk dual: tiap kelompok dianggap satu saudara. Ya'qub membaca *ikhwatikum* (saudara-saudara kalian). \"Bertakwalah agar kalian dirahmati\": tanda rahmat cocok dengan persaudaraan."
+"x": "**Akibat bagi tindakan.** Seperti saudara kandung yang bertikai lalu saudara-saudara lain wajib segera mendamaikan, demikian pula kaum muslimin bila dua golongan berselisih: semua bangkit mendamaikan dan mengirim juru runding sampai yang retak diperbaiki. Perintah mendamaikan \"antara dua saudara\" dihubungkan dengan penegasan persaudaraan itu agar menguatkan alasan sebelumnya."
+},
+{
+"t": "p",
+"x": "**Mengapa \"dua saudara\" dan bukan \"dua golongan\".** Menurut Ibnu Asyur, setelah makna persaudaraan mantap, ayat tidak lagi berkata \"antara dua golongan\" melainkan \"antara dua saudara kalian\", yaitu sifat baru yang lahir dari \"innamal mu'minuna ikhwah\"; kata itu bukan pengulangan nama secara terang. Bentuk dua dipilih karena pembicaraannya tentang dua golongan; tiap golongan seperti saudara bagi yang lain. Jumhur membaca \"akhawaikum\" (dua saudara); Ya'qub \"ikhwatikum\" (saudara-saudara), memandang tiap individu sebagai saudara ⚠️ *(qira'at ini hanya dirujuk lewat beliau; belum saya cek)*. Perintah \"bertakwalah kepada Allah\" ditujukan kepada semua mukmin, yang bughat, yang dizalimi, dan yang diperintah mendamaikan; tiap-tiap berhenti pada apa yang diperintahkan kepadanya. \"La'allakum turhamun\" memberi harapan rahmat, dipilih karena pergaulan sesama saudara bercirikan kasih sayang, sehingga balasannya sejenis."
 }
 ],
-"notes": [
-"⚠️ Semua hadits dalam bagian ini hanya saya tandai sebagaimana dibawa Ibnu Asyur; tidak saya periksa satu per satu."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Al-Hujurat 11 — Jangan mengejek, mencela, atau memberi gelar buruk",
-"ref": "Al-Hujurat (page_id 9089–9096) · At-Tahrir wa at-Tanwir juz 26",
+"title": "Ayat 11 — Jangan saling mengolok, mencela, dan memberi julukan buruk",
+"ref": "Al-Hujurat (page_id 9070–9074) · At-Tahrir wa at-Tanwir juz 26",
 "ayat": [
 "يَاأَيُّهَا الَّذِينَ آمَنُوا لَا يَسْخَرْ قَوْمٌ مِنْ قَوْمٍ عَسَى أَنْ يَكُونُوا خَيْرًا مِنْهُمْ وَلَا نِسَاءٌ مِنْ نِسَاءٍ عَسَى أَنْ يَكُنَّ خَيْرًا مِنْهُنَّ وَلَا تَلْمِزُوا أَنْفُسَكُمْ وَلَا تَنَابَزُوا بِالْأَلْقَابِ بِئْسَ الِاسْمُ الْفُسُوقُ بَعْدَ الْإِيمَانِ وَمَنْ لَمْ يَتُبْ فَأُولَئِكَ هُمُ الظَّالِمُونَ (11)"
 ],
 "blocks": [
 {
 "t": "p",
-"x": "**Sebab turun.** Beberapa riwayat: Adh-Dhahhak: Bani Tamim mengejek Bilal, Ammar, dan Shuhaib. Al-Wahidi dari Ibnu Abbas: Tsabit bin Qais (tuli) menghina ibu seseorang. Ikrimah: sebagian istri Nabi ﷺ mengejek tinggi badan Ummu Salamah, atau Shafiyyah karena Yahudi. Ibnu Asyur mencatat semuanya tanpa memastikan."
+"x": "**Seruan keempat dan hubungannya.** Menurut Ibnu Asyur, karena persaudaraan menuntut pergaulan yang baik antar pribadi, ayat-ayat ini mengingatkan beberapa adab yang mudah terlupa karena begitu merebak di zaman jahiliah. Ini seruan keempat: perintah menjaga sopan santun sesama muslim, yaitu menghindari tiga hal, mengolok-olok (sukhriyah), mencela terang-terangan (lamz), dan memberi julukan buruk (nabz)."
 },
 {
 "t": "p",
-"x": "**Kata-kata ayat.** \"Satu kaum\" tak tentu, jadi umum: semua ejekan terlarang. \"Perempuan\" disebut sendiri untuk kelengkapan. \"Boleh jadi mereka lebih baik\" adalah kalimat sisipan. *Lamz* adalah menghadapi seseorang dengan cacatnya, setengah berbisik. Saudara kita seperti diri kita, maka \"jangan mencela diri kalian\". *Nabz* adalah gelar buruk. Gelar yang sudah lazim dan tidak membuat sakit hati tidak termasuk, misalnya *Dzul-Yadain*, *Abu Hirr*, Thalut, Al-A'raj, dan Al-A'masy."
+"x": "**Sebab turun.** Beliau menyebut tiga riwayat: dari Adh-Dhahhak, ayat turun terkait Bani Tamim yang mengolok Bilal, 'Ammar, dan Shuhaib; dari Al-Wahidi lewat Ibnu 'Abbas, Tsabit bin Qais bin Syammas yang tuli dan terbiasa dipersilakan maju ke depan, suatu hari menyebut seorang lelaki sebagai \"anak si fulanah\", yaitu ibunya yang dicela di zaman jahiliah, sehingga lelaki itu malu, maka turun ayat; dan dari 'Ikrimah, sebagian istri Nabi ﷺ mencela Ummu Salamah karena pendek, dan ada yang mencela Shafiyyah karena Yahudi ⚠️ *(seluruh riwayat sebab turun ini hanya dirujuk lewat beliau; belum saya cek)*."
 },
 {
 "t": "p",
-"x": "**\"Seburuk-buruk nama adalah kefasikan setelah iman.\"** Disebut fasik setelah beriman. Ibnu Asyur menyebut kisah Jamilah binti Ubay tentang Tsabit bin Qais. **\"Siapa yang tidak bertobat, mereka itulah orang yang zalim\"**: *qashr*, tobat wajib. Dosa kecil yang dibiasakan menjadi besar. Ia menyebut sabda \"mencaci Muslim itu fasik\"."
+"x": "**\"La yaskhar qaumun min qaum\".** \"Sukhriyah\" ialah mengolok. \"Qaum\" berarti kelompok laki-laki (bukan perempuan), disebut tak ditentukan agar umum, tidak mengira larangan hanya untuk kaum tertentu. Beliau menyebut ayat memakai \"suatu kaum\" dan bukan \"sebagian kalian\" karena merujuk kebiasaan suku-suku Arab saling mengejek, dan larangan ini jelas haram. Penyebutan perempuan secara khusus menolak sangkaan bahwa larangan hanya untuk laki-laki, sebab mengolok sudah mengakar pada perempuan. Kalimat \"mungkin mereka lebih baik dari mereka\" menurut beliau kalimat sisipan yang menguatkan larangan, bukan sifat bagi \"qaum\" (sebab nanti larangan hanya berlaku bila yang diolok mungkin lebih baik); orang yang mengolok biasanya justru lebih buruk, dan itu membangkitkan rasa malu di hatinya."
+},
+{
+"t": "p",
+"x": "**\"Wa la talmizu anfusakum\".** \"Lamz\" ialah menyebut apa yang dianggap aib seseorang langsung di depannya, kadang dengan isyarat bibir; bila benar itu kurang ajar dan melampaui batas, bila dusta itu kurang ajar dan bohong. Ini berbeda dengan nabz dan ghibah. Beliau mencatat bahwa para mufasir dan kamus kacau dalam menjelaskan lamz, dan yang beliau tulis adalah saringannya. \"Anfusakum\" berarti sebagian kalian kepada sebagian lain, karena yang dicela dianggap diri sang pencela, atas dasar persaudaraan, seperti Al-Baqarah 84."
+},
+{
+"t": "p",
+"x": "**\"Wa la tanabazu bil alqab\".** \"Nabz\" ialah julukan buruk; di zaman jahiliah kebanyakan laqab itu nabz. Beliau mengutip satu bait seorang Fazari tentang tidak menjuluki; syair tidak saya salin."
+},
+{
+"t": "p",
+"x": "**Laqab yang tidak dilarang, dan bentuk kata.** Menurut Ibnu Asyur, \"laqab\" ialah nama yang mengisyaratkan kehinaan atau kemuliaan; larangan dalam ayat dikhususkan pada laqab buruk, dan tidak mencakup laqab lama yang telah menjadi nama dan tak lagi bermaksud mencela, seperti sebutan \"Dzul Yadain\" untuk seseorang dalam hadits, panggilan \"Abu Hirr\" kepada Abu Hurairah, laqab \"Thalut\" bagi raja Bani Israil, atau \"Al-A'raj\" dan \"Al-A'masy\" di kalangan ahli hadits ⚠️ *(contoh-contoh ini hanya dirujuk lewat beliau; belum saya cek)*. Bentuk \"la talmizu\" (satu arah) dan \"la tanabazu\" (dua arah) dibedakan, sebab lamz jarang terjadi, sedangkan saling menjuluki banyak di jahiliah."
+},
+{
+"t": "p",
+"x": "**\"Bi'sal ismul fusuqu ba'dal iman\".** Penutup ini menurut beliau sindiran kuat bahwa yang dilarang itu fasik dan zalim, yang tak hilang kecuali dengan tobat; \"ism\" di sini bermakna sebutan (dikenal sebagai fasik), seperti ucapan nama yang tersebar karena kedermawanan atau kekikiran. Kata \"setelah iman\" bermakna: iman tak cocok dengan kefasikan. Beliau menyebut hadits \"mencaci muslim itu fasik\" ⚠️ *(hadits ini hanya dirujuk lewat beliau; belum saya cek)*. Karena semua itu maksiat, wajib bertobat; yang tak bertobat \"zalim\" kepada manusia (melanggar mereka) dan kepada dirinya, dan kata \"mereka itulah orang-orang zalim\" bersifat membatasi sebagai ungkapan berlebihan demi peringatan. Beliau menyebut tobat wajib dari setiap dosa, dosa-dosa itu bertingkat, dan terus-menerus melakukan dosa kecil menjadi dosa besar."
 }
 ],
-"notes": [
-"⚠️ Sebab-sebab turun dan hadits Jamilah serta \"mencaci Muslim itu fasik\" hanya saya tandai; riwayat sebab turun beragam dan tidak saya pastikan salah satunya."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Al-Hujurat 12 — Prasangka, memata-matai, dan ghibah",
-"ref": "Al-Hujurat (page_id 9096–9110) · At-Tahrir wa at-Tanwir juz 26",
+"title": "Ayat 12 — Jauhi banyak prasangka, jangan memata-matai, jangan menggunjing",
+"ref": "Al-Hujurat (page_id 9074–9078) · At-Tahrir wa at-Tanwir juz 26",
 "ayat": [
 "يَاأَيُّهَا الَّذِينَ آمَنُوا اجْتَنِبُوا كَثِيرًا مِنَ الظَّنِّ إِنَّ بَعْضَ الظَّنِّ إِثْمٌ وَلَا تَجَسَّسُوا وَلَا يَغْتَبْ بَعْضُكُمْ بَعْضًا أَيُحِبُّ أَحَدُكُمْ أَنْ يَأْكُلَ لَحْمَ أَخِيهِ مَيْتًا فَكَرِهْتُمُوهُ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ تَوَّابٌ رَحِيمٌ (12)"
 ],
 "blocks": [
 {
 "t": "p",
-"x": "**Prasangka.** \"Jauhi banyak prasangka. Sebagian prasangka itu dosa.\" Tidak semua pikiran dilarang. Waspada terhadap musuh, atau menghukum berdasarkan bukti, bukan dosa. Ibnu Asyur menyebut sabda \"jauhilah prasangka, sebab prasangka adalah ucapan paling dusta\" dan sabda \"bila kalian berprasangka, jangan menindaklanjuti\". Ia memakai *mafhum mukhalafah*: sebagian prasangka bukan dosa."
+"x": "**Seruan kelima.** Menurut Ibnu Asyur, seruan diulang karena perkara berikutnya termasuk muamalah buruk yang tersembunyi, yang tak disadari orang yang diperlakukan demikian sehingga tak bisa membela diri. Perintah \"jauhi banyak prasangka\" membatalkan kebiasaan jahiliah berupa prasangka buruk dan tuduhan palsu, yang melahirkan cemburu berlebihan, tipu daya, pembunuhan diam-diam, mencela nasab, dan memulai perang karena takut serangan yang disangka-sangka, seperti pepatah \"tangkap pencuri sebelum ia menangkapmu\". Beliau juga menyebut bahwa akidah yang sesat dan mazhab batil lahir dari dugaan dusta, dengan mengutip Ali 'Imran 154, Az-Zukhruf 20, dan Al-An'am 148 ⚠️ *(ayat-ayat itu rujukan beliau; hadits \"jauhi prasangka, sebab prasangka itu ucapan paling dusta\" hanya dirujuk lewat beliau; belum saya cek)*."
 },
 {
 "t": "p",
-"x": "**Memata-matai.** *Wa la tajassasu*: jangan mencari-cari aib. Dibolehkan terhadap musuh, dan oleh polisi terhadap pelaku kejahatan."
+"x": "**Mengapa \"banyak\" dan \"sebagian\".** Perintah menjauhi \"banyak\" prasangka berarti prasangka berdosa tidak sedikit, sehingga wajib memeriksa untuk membedakan prasangka batil dari yang benar. Yang dimaksud ialah prasangka tentang keadaan orang; objeknya dibuang agar pikiran pendengar menjangkau semua prasangka yang berdosa. \"Inna ba'dhadh dhanni itsm\" menjelaskan: sebagian prasangka dosa. Beliau menegaskan ini bukan perincian jenis-jenis prasangka karena jenisnya banyak, melainkan peringatan akibat; membiarkannya samar mendorong lebih hati-hati."
 },
 {
 "t": "p",
-"x": "**Ghibah.** Menyebut orang yang tidak hadir dengan hal yang ia benci. Bila yang dikatakan merusak kehormatannya dan tidak benar, itu *qadzf* (tuduhan). *Tamtsil* \"memakan daging saudaranya yang mati\" adalah perumpamaan tajam: orang tidak suka, apalagi saudaranya yang tak bisa membela diri. Ibnu Asyur menyebut balaghah-nya (*taqriri*, huruf *fa* fasihah, banyak hiperbola)."
+"x": "**Kapan prasangka menjadi dosa.** Menurut beliau, bila prasangka melahirkan perbuatan, seperti menggunjing atau memata-matai, hendaklah sang pemikir menganggap prasangkanya dusta lalu menimbang perbuatannya, sebab ia telah memperlakukan orang yang tak berhak diperlakukan demikian dengan tuduhan batil. Bila hanya berupa keyakinan tanpa perbuatan, ia kehilangan manfaat dari orang yang disangka berbahaya, petunjuk dari yang disangka sesat, atau ilmu dari yang disangka bodoh. Para ulama berkata prasangka buruk kepada orang yang tampak baik tak boleh. Prasangka yang batil bila diulang-ulang bisa menjadi keyakinan yang mengakar dan membawa akibat yang menimpa orang tak bersalah."
 },
 {
 "t": "p",
-"x": "**Hukumnya.** Haram. Malikiyah: dosa besar (Ash-Sha'idi dalam *Hasyiyat Al-Kifayah*, As-Sijilmasi dalam *Al-'Amal Al-Fasi*). Syafi'iyah: dosa kecil (Al-Mahalli; Ath-Thabari penulis *Al-'Uddah*). Pengecualian: mengkritik saksi dan perawi, menasihati orang yang bermusyawarah tentang pernikahan atau kemitraan. Tidak dianggap ghibah bila terhadap orang fasik yang terang-terangan. Nabi ﷺ pernah berkata \"seburuk-buruk saudara kerabat\" tentang Uyainah. *(Ini ijtihad Ibnu Asyur)* tentang kaidah *'umum al-balwa*: bisa memaafkan bila meluas, agar tidak tampak meremehkan agama."
+"x": "**Makna \"ijtanibu\" dan batasnya.** Prasangka muncul di hati tanpa pilihan, jadi tak mungkin dibebani menjauhinya; yang diperintahkan ialah menempuh sarana menjauhinya: memeriksa, menimbang, dan ragu terhadap kebenarannya sampai tampak sebabnya atau tampak dustanya, lalu mendustakan bisikan jiwa. Beliau menyebut hadits \"bila kalian menyangka, jangan kalian pastikan\" ⚠️ *(hadits ini hanya dirujuk lewat beliau; belum saya cek)*. Beliau menambahkan prasangka baik yang tak berdasar pun tidak terpuji, sebab bisa menjerumuskan pada keliru lengah di tempat waspada dan meneladani yang tak layak dicontoh; ia mencontohkan sabda Nabi ﷺ kepada Ummu 'Athiyyah setelah wafatnya 'Utsman bin Mazh'un: ucapan \"Allah telah memuliakanmu\" ditegur dengan \"dari mana engkau tahu bahwa Allah memuliakannya?\", karena kepastian itu tak ada ⚠️ *(kisah ini hanya dirujuk lewat beliau; belum saya cek)*."
 },
 {
 "t": "p",
-"x": "**Penutup.** \"Bertakwalah, Allah Maha Penerima tobat, Maha Penyayang.\" Pintu tobat terbuka bagi pelaku ghibah."
+"x": "**Prasangka yang tidak berdosa.** Menurut Ibnu Asyur, dari kata \"banyak\" dan penjelasan \"sebagian prasangka itu dosa\" dipahami bahwa ada prasangka yang bukan dosa dan tidak diperintahkan dijauhi. Tolok ukurnya: timbang dengan hukum syariat dalam Al-Qur'an, sunnah, ijmak, ijtihad yang benar, dan maksud-maksud syariat. Ada prasangka yang wajib diikuti, seperti waspada terhadap tipu daya musuh dalam perang, dan prasangka yang bersandar pada dalil syar'i, sebab kebanyakan cabang hukum fikih berasal dari dugaan yang bersandar pada dalil. Beliau menambahkan prasangka dalam arti kecerdasan dan firasat seseorang adalah bisikan jiwa yang ia lebih tahu, dan beliau mengutip satu bait Aus bin Hajar tentang orang cerdas yang menduga seolah melihat dan mendengar; syair tidak saya salin."
 }
 ],
-"notes": [
-"⚠️ Hadits \"jauhilah prasangka...\", \"bila kalian berprasangka...\", dan \"seburuk-buruk saudara kerabat\" hanya saya tandai; saya tidak memeriksa kedudukannya.",
-"Perbedaan Malikiyah dan Syafi'iyah soal ghibah adalah penuturan Ibnu Asyur, bukan fatwa. Pengecualian ghibah perlu ditanyakan kepada ustadz untuk praktiknya."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Al-Hujurat 13 — Manusia sama asalnya; yang termulia adalah yang paling bertakwa",
-"ref": "Al-Hujurat (page_id 9110–9128) · At-Tahrir wa at-Tanwir juz 26",
+"title": "Ayat 12 (lanjutan) — Jangan memata-matai dan jangan menggunjing",
+"ref": "Al-Hujurat (page_id 9077–9080) · At-Tahrir wa at-Tanwir juz 26",
+"ayat": [
+"يَاأَيُّهَا الَّذِينَ آمَنُوا اجْتَنِبُوا كَثِيرًا مِنَ الظَّنِّ إِنَّ بَعْضَ الظَّنِّ إِثْمٌ وَلَا تَجَسَّسُوا وَلَا يَغْتَبْ بَعْضُكُمْ بَعْضًا أَيُحِبُّ أَحَدُكُمْ أَنْ يَأْكُلَ لَحْمَ أَخِيهِ مَيْتًا فَكَرِهْتُمُوهُ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ تَوَّابٌ رَحِيمٌ (12)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**\"Wa la tajassasu\".** Menurut Ibnu Asyur, tajassus termasuk akibat prasangka: jiwa terdorong membuktikan dugaan secara diam-diam, maka Allah melarang menempuh jalan itu agar mereka mencari jalan lain bila memang ada manfaat membuktikan. \"Tajassus\" ialah mencari lewat cara tersembunyi, dari akar \"jass\" (meraba), dan dari situ muncul kata \"jasus\". Larangannya karena ia sejenis tipu daya dan mengintip aib; pelakunya bisa melihat hal yang menyakitkan sehingga lahir permusuhan dan dendam, dan yang diintai bila tahu akan membenci pelakunya, sehingga persaudaraan Islam retak dua kali. Karena dianggap cabang dari larangan prasangka, larangannya terbatas pada tajassus yang berdosa atau mengantar pada dosa; bila menimbulkan kerusakan umum, ia dosa besar, termasuk memata-matai kaum muslimin untuk mencelakai mereka. Yang dilarang ialah tajassus yang tak membawa manfaat bagi muslimin atau menolak mudarat dari mereka, sehingga tak mencakup memata-matai musuh atau polisi terhadap penjahat dan pencuri (penuturan beliau, bukan fatwa)."
+},
+{
+"t": "p",
+"x": "**\"Wa la yaghtab ba'dhukum ba'dha\".** \"Ightiyab\" ialah menyebut orang yang tak hadir dengan hal yang ia tak suka; namanya \"ghibah\". Menurut beliau, jika yang disebut merusak kehormatannya, itu sudah masuk tuduhan keji (qadzf). Dipakai bentuk \"jangan sebagian kalian menggunjing sebagian\" dan bukan \"jauhi ghibah\" untuk mengantar perumpamaan sesudahnya yang melibatkan dua pihak, penggunjing dan yang digunjing, agar perumpamaan lebih jelas."
+},
+{
+"t": "p",
+"x": "**Perumpamaan makan daging saudara yang mati.** Pertanyaan \"apakah salah seorang kalian suka makan daging saudaranya yang sudah mati\" bersifat penegasan: tak ada yang mengaku suka, sehingga dijawab \"kalian membencinya\". Perumpamaan ini bertujuan menimbulkan rasa ngeri terhadap ghibah yang merajalela, lebih-lebih di zaman jahiliah. Penggunjing diumpamakan pemakan daging, yang digunjing diumpamakan saudara, dan kehadirannya yang tak ada seperti kematian yang tak bisa membela diri. Huruf \"fa\" pada \"fakarihtumuhu\" menurut beliau menunjukkan kewajiban mengakui jawabannya: bila kalian benci yang diumpamakan, bencilah yang diumpamakan (ghibah). Beliau merinci beberapa penekanan: pertanyaan penegasan, kata \"suka\" bukan \"tahan\", penyebutan \"salah seorang\", \"saudaranya\", dan \"mati\", serta lawan kata antara \"suka\" dan \"benci\"."
+},
+{
+"t": "p",
+"x": "**Hukum ghibah (penuturan beliau, bukan fatwa).** Menurut beliau ghibah haram dengan petunjuk ayat ini dan atsar dalam sunnah, sebagian sahih dan sebagian di bawahnya, sebab ia melemahkan persaudaraan, bisa sampai ke yang digunjing lalu menimbulkan permusuhan, dan menyibukkan dari urusan penting. Dalam mazhab Maliki ia dosa besar (beliau menyebut penegasan 'Ali Ash-Sha'idi dalam *Hasyiyah Al-Kifayah* dan isyarat As-Sijilmasi dalam *Al-'Amal Al-Fasi*), sedangkan Syafi'iyyah memasukkannya dosa kecil karena definisi dosa besar mereka berbeda ⚠️ *(rujukan-rujukan mazhab ini hanya dirujuk lewat beliau; belum saya cek)*. Bukan ghibah bila untuk maslahat seperti menjarh saksi dan perawi hadits, atau menjawab orang yang meminta pendapat tentang bergaul atau menikah, dengan syarat tak melewati batas yang diperlukan; juga tak ada ghibah pada orang fasik bila menyebut kefasikannya yang tak ia sembunyikan; beliau menyebut sabda Nabi ﷺ ketika 'Uyainah bin Hishn minta izin masuk, \"seburuk-buruk saudara kabilah\", agar yang mendengar waspada ⚠️ *(hadits ini hanya dirujuk lewat beliau; belum saya cek)*."
+},
+{
+"t": "p",
+"x": "**Ghibah dan keadaan yang diringankan; \"wattaqullah\".** Menurut Ibnu Asyur, aT-Thabari penulis *Al-'Uddah* dalam cabang Syafi'iyyah menyebut ghibah dosa kecil, dan beliau mengutip As-Sijilmasi bahwa para hakim Fez beramal dengan pendapat Al-Ghazali sehingga tak menolak saksi karena ghibah (karena merebaknya) ⚠️ *(rujukan-rujukan ini hanya dirujuk lewat beliau; belum saya cek)*. Beliau berpendapat \"umum al-balwa\" tidak membolehkan kecuali pada darurat; ukuran menurut beliau: bila ghibah begitu tersebar sehingga tak lagi menunjukkan meremehkan agama, maka hilang unsur lemah agama yang dijadikan Syafi'iyyah bagian dari hakikatnya (ini pendapat beliau sendiri). Perintah \"bertakwalah kepada Allah\" menyimpulkan semua larangan di atas: bagi yang bersih menjaga di masa depan, bagi yang terlanjur memerintahkan berhenti. \"Innallaha tawwabun rahim\": tobat setelah dosa, dan rahmat bagi yang bertakwa dari awal."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 13 — Kami ciptakan kalian dari laki-laki dan perempuan, berbangsa dan bersuku agar saling mengenal",
+"ref": "Al-Hujurat (page_id 9082–9086) · At-Tahrir wa at-Tanwir juz 26",
 "ayat": [
 "يَاأَيُّهَا النَّاسُ إِنَّا خَلَقْنَاكُمْ مِنْ ذَكَرٍ وَأُنْثَى وَجَعَلْنَاكُمْ شُعُوبًا وَقَبَائِلَ لِتَعَارَفُوا إِنَّ أَكْرَمَكُمْ عِنْدَ اللَّهِ أَتْقَاكُمْ إِنَّ اللَّهَ عَلِيمٌ خَبِيرٌ (13)"
 ],
 "blocks": [
 {
 "t": "p",
-"x": "**Seruan untuk semua manusia.** Ayat ini tidak memakai \"wahai orang beriman\" tetapi \"wahai manusia\", karena bertolak dari kesamaan asal-usul. Anggapan sebagian orang bahwa ayat ini Makkiyah muncul karena surat-surat Makkiyah biasa memakai \"wahai manusia\"."
+"x": "**Dari adab pergaulan ke diri sendiri.** Menurut Ibnu Asyur, ayat ini beralih dari kewajiban muamalah ke apa yang harus dijaga seseorang dalam dirinya; seruan diulang karena membanggakan diri dan menganggap rendah suku lain merajalela di zaman jahiliah, sisanya tampak dalam syair Al-Farazdaq dan Jarir. Mereka menghina suku tertentu seperti Bahilah, Dhubai'ah, dan Bani 'Ukl; beliau mengutip kisah seorang badui yang ditanya apakah ia mau masuk surga sebagai orang Bahilah, lalu menjawab \"dengan syarat penghuni surga tak tahu aku Bahili\" ⚠️ *(kisah ini hanya dirujuk lewat beliau; belum saya cek)*. Dari kebanggaan itu bercabang permusuhan, perang, olok-olok, celaan, julukan, prasangka, memata-matai, dan ghibah, sehingga ayat ini mencabut akarnya, terutama setelah tahun delegasi ketika banyak orang masuk Islam dan lapisan sosial bercampur."
 },
 {
 "t": "p",
-"x": "**Sebab turun.** Riwayat Abu Dawud (mursal, dari Az-Zuhri): Nabi ﷺ menyuruh Bani Bayadhah menikahkan Abu Hind (maula mereka) dengan perempuan mereka. Mereka berkata \"apakah kami menikahkan putri kami dengan maula kami?\" Lalu ayat turun. Riwayat lain: hari Fathu Makkah."
+"x": "**Sebab turun.** Beliau menyebut riwayat Abu Dawud dalam *Al-Marasil* dari Az-Zuhri: Nabi ﷺ menyuruh Bani Bayadhah menikahkan Abu Hind, maula mereka, dengan perempuan dari mereka; mereka berkata \"apakah kami menikahkan putri kami dengan budak bekas kami?\", lalu turun ayat ini; ada pula riwayat lain tentang sebab turunnya ⚠️ *(riwayat ini hanya dirujuk lewat beliau; belum saya cek)*. Menurut beliau, yang mengatakan ayat ini turun di Makkah terkecoh karena kebanyakan seruan \"ya ayyuhan nas\" ada di surat Makkiyyah."
 },
 {
 "t": "p",
-"x": "**\"Dari laki-laki dan perempuan.\"** Adam dan Hawa', atau tiap orang berasal dari seorang ayah dan ibu. *Syu'ub* di atas *qaba'il*. Contoh: Mudhar, Rabi'ah, Anmar, Iyad adalah syu'ub dari Adnan; Himyar, Saba', Al-Azd dari Qahthan; Tamim dan Quraisy termasuk qaba'il; lalu 'imarah, bathn, fakhidz, fashilah (Quraisy, Qushayy, Hasyim, Umayyah; Abu Thalib, Al-Abbas, Abu Sufyan)."
+"x": "**Mengapa \"manusia\" dan bukan \"orang beriman\".** Seruan \"wahai manusia\" sesuai dengan pengingat bahwa asal mereka satu, sehingga dalam penciptaan mereka setara, dan keunggulan hanya dengan keutamaan; dalam Islam keunggulan itu dengan takwa. \"Dari laki-laki dan perempuan\" menurut beliau Adam dan Hawa sebagai orang tua manusia, dengan penguat sabda \"kalian anak Adam dan Adam dari tanah\" ⚠️ *(hadits ini hanya dirujuk lewat beliau; belum saya cek)*; bisa pula maksudnya jenis laki-laki dan perempuan. Huruf \"min\" menyatakan permulaan."
 },
 {
 "t": "p",
-"x": "**\"Supaya saling mengenal.\"** Itu maksud Allah. Orang Arab malah menjadikannya sumber kebencian dan perang. Ibnu Asyur menyebut syair-syair untuk ini, yang hanya saya rujuk. Ia juga menyebut kebiasaan jahiliyah merendahkan suku Bahilah."
+"x": "**Syu'ub dan qaba'il.** \"Sya'b\" ialah kumpulan kabilah dari satu kakek dalam satu umat; beliau memberi contoh dalam bangsa Arab: Mudhar, Rabi'ah, Anmar, Iyad sebagai syu'ub; Kinanah, Qais, Tamim kabilah dari syu'ub Mudhar; Aus dan Khazraj kabilah dari syu'ub Azd. Di bawah kabilah ada 'imarah (seperti Quraisy), lalu bathn (Qushay), fakhidz (Hasyim dan Umayyah), dan fashilah (Abu Thalib, Al-'Abbas, Abu Sufyan). Al-Qur'an menyebut syu'ub dan qaba'il saja karena yang di bawahnya tercakup secara tersirat, dan tak menyebut \"umam\" mengikuti kebiasaan Arab yang hanya paham nasab mereka sendiri ⚠️ *(pembagian nasab ini hanya dirujuk lewat beliau; belum saya cek)*."
 },
 {
 "t": "p",
-"x": "**Ukuran kemuliaan.** \"Yang paling mulia di sisi Allah ialah yang paling bertakwa.\" Ibnu Asyur menyebut khotbah Nabi ﷺ di haji wada': tidak ada keutamaan orang Arab atas non-Arab kecuali dengan takwa. Juga At-Tirmidzi: Allah menghilangkan kesombongan jahiliyah (*'ubbiyyah*), riwayat Ibnu Abi Hatim dari Ibnu Umar pada hari Fathu Makkah. *Akram* (paling mulia) dan *atqa* (paling bertakwa) adalah bentuk afdhal yang tak beraturan."
+"x": "**\"Lita'arafu\".** Hikmah penciptaan bersuku-suku adalah agar manusia saling mengenal, bertahap dari keluarga, ke 'asyirah, bathn, 'imarah, kabilah, hingga sya'b, sebab setiap tingkat tersusun dari tingkat di bawahnya. Menurut beliau ini sistem yang rapi untuk merajut hubungan tanpa kesulitan, dan peradaban tersebar melalui hukum yang bijak ini. Maksud ayat: kalian membelokkan fitrah dan menjadikan perbedaan bangsa dan suku sebagai sebab saling mengingkari, bertengkar, dan menyerang. Beliau mengutip beberapa bait penyair tentang persengketaan sepupu; syair tidak saya salin. Islam menyatukan Arab seperti Ali 'Imran 103 dan mengembalikan manusia ke fitrah yang lurus."
 },
 {
 "t": "p",
-"x": "**Apakah kemuliaan lain dibatalkan?** Tidak. Nasab, ilmu, dan pendidikan adalah kemuliaan turunan, dan tidak bertentangan. Ibnu Asyur menyebut sabda \"manusia seperti barang tambang emas dan perak\". \"Allah Maha Mengetahui, Maha Teliti\": peringatan halus agar tidak mengaku takwa."
+"x": "**Tujuan peringatan.** Setelah memerintahkan persaudaraan dan melarang yang merusaknya, Allah mengingatkan asal persaudaraan dalam nasab yang dikuatkan oleh persaudaraan Islam dan kesatuan akidah, agar mereka sadar akan keadaan mereka."
+},
+{
+"t": "p",
+"x": "**Pesan inti: berlombalah dalam takwa.** Menurut Ibnu Asyur, karena ejekan, celaan, dan julukan lahir dari persaingan antarindividu dan suku, Allah menghimpun semuanya dalam nasihat ini: mereka memakai pembagian suku yang dirancang oleh hikmah Ilahi untuk akibat buruknya, dan mengabaikan tujuannya, yaitu saling mengenal. Maka bila mau bersaing, bersainglah dalam takwa; beliau mengutip Al-Muthaffifin 26. Kabar \"Kami menciptakan kalian dari laki-laki dan perempuan\" dipakai sebagai kiasan kesetaraan asal manusia, lalu menuju maksud sebenarnya: \"yang paling mulia di sisi Allah ialah yang paling bertakwa\", seperti kesimpulan terhadap premis. Kalimat \"Kami jadikan kalian berbangsa-bangsa dan bersuku-suku\" adalah sisipan yang menyelipkan adab lain, yakni kewajiban menyebarkan perkenalan dan hubungan antarsuku dan umat."
+},
+{
+"t": "p",
+"x": "**Hadits yang sejalan.** Beliau menyebut khutbah Nabi ﷺ pada haji wada': \"tuhan kalian satu, ayah kalian satu, tak ada keutamaan orang Arab atas non-Arab, atau sebaliknya, atau orang berkulit hitam atas merah, kecuali dengan takwa\", dan riwayat At-Tirmidzi tentang Allah menghilangkan kesombongan jahiliah, \"kalian anak Adam dan Adam dari tanah\", yang menurut satu riwayat disampaikan pada hari Fathu Makkah; beliau juga menyebut riwayat Ibnu Abi Hatim dari Ibnu 'Umar tentang khutbah di Makkah yang ditutup dengan ayat ini ⚠️ *(semua hadits dan sanad ini hanya dirujuk lewat beliau; belum saya cek)*."
+},
+{
+"t": "p",
+"x": "**\"Akramakum\" dan \"atqakum\", serta \"'alimun khabir\".** \"Akram\" berarti yang paling berharga dan terhormat, dan \"atqa\" ialah yang paling unggul dalam takwa. Kalimat ukuran \"di sisi Allah\" dipakai karena kemuliaan yang tak diperhitungkan Allah tak ada artinya. Penutup \"Allah Maha Mengetahui, Maha Teliti\" menjelaskan sebabnya: Allah tahu kemuliaan sejati, sedangkan mereka menjadikan kemuliaan pada kekerasan dan menghambur-hamburkan harta, dan Dia teliti terhadap kadar bagian orang dalam takwa; beliau membandingkannya dengan An-Najm 32 dan Al-An'am 124. Beliau menegaskan ayat ini tak meniadakan adanya kemuliaan lain di tingkat kedua setelah takwa, seperti pendidikan yang baik, nasab yang bersih, ilmu, peradaban, nama baik, dan sejarah yang jujur; beliau menyebut sabda \"manusia itu bagai tambang emas dan perak, yang terbaik di jahiliah terbaik di Islam bila mereka paham\", sebagai penguat bahwa tabiat leluhur dan pendidikan berpengaruh menyiapkan jiwa, namun itu semua hanya sarana menuju kesucian sejati yang diukur dengan takwa ⚠️ *(hadits ini hanya dirujuk lewat beliau; belum saya cek)*. Penutupnya juga kiasan agar mereka membersihkan niat, sebab Allah mengetahui isi hati dan menghisabnya."
 }
 ],
-"notes": [
-"⚠️ Hadits sebab turun (Abu Dawud, mursal Az-Zuhri), khotbah wada', hadits At-Tirmidzi, dan \"manusia seperti barang tambang\" hanya saya tandai; tidak saya nilai kedudukannya.",
-"Daftar suku dan tingkatan nasab adalah penuturan Ibnu Asyur; perlu dicek untuk dikutip."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Al-Hujurat 14–15 — Orang Badui: Islam belum tentu iman",
-"ref": "Al-Hujurat (page_id 9128–9139) · At-Tahrir wa at-Tanwir juz 26",
+"title": "Ayat 14 — Orang-orang Arab badui berkata \"kami beriman\"",
+"ref": "Al-Hujurat (page_id 9087–9089) · At-Tahrir wa at-Tanwir juz 26",
 "ayat": [
-"قَالَتِ الْأَعْرَابُ آمَنَّا قُلْ لَمْ تُؤْمِنُوا وَلَكِنْ قُولُوا أَسْلَمْنَا وَلَمَّا يَدْخُلِ الْإِيمَانُ فِي قُلُوبِكُمْ وَإِنْ تُطِيعُوا اللَّهَ وَرَسُولَهُ لَا يَلِتْكُمْ مِنْ أَعْمَالِكُمْ شَيْئًا إِنَّ اللَّهَ غَفُورٌ رَحِيمٌ (14)",
+"قَالَتِ الْأَعْرَابُ آمَنَّا قُلْ لَمْ تُؤْمِنُوا وَلَكِنْ قُولُوا أَسْلَمْنَا وَلَمَّا يَدْخُلِ الْإِيمَانُ فِي قُلُوبِكُمْ وَإِنْ تُطِيعُوا اللَّهَ وَرَسُولَهُ لَا يَلِتْكُمْ مِنْ أَعْمَالِكُمْ شَيْئًا إِنَّ اللَّهَ غَفُورٌ رَحِيمٌ (14)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Sebab turun.** Menurut Ibnu Asyur, di antara delegasi tahun ke-9 (tahun delegasi) ada delegasi Bani Asad bin Khuzaimah yang tinggal dekat Madinah, tak lama setelah delegasi Bani Tamim. Mereka datang banyak, termasuk Dhirar bin Al-Azwar dan Thulaihah bin 'Abdillah (yang kemudian mengaku nabi pada masa riddah), pada tahun paceklik di negeri mereka. Mereka berkata kepada Nabi ﷺ bahwa orang Arab datang dengan jiwa mereka sendiri di atas kendaraan, sedangkan mereka datang membawa beban, keluarga, dan anak-anak tanpa memerangi beliau seperti suku-suku lain; mereka merasa berjasa dan ingin dialihkan sedekah kepada mereka, maka turun ayat-ayat ini sampai akhir surat. Ada pula pendapat As-Suddi bahwa ayat ini tentang orang badui dalam surat Al-Fath ayat 11 yang berkata \"kami beriman\" demi keamanan diri dan harta, lalu tertinggal ketika diajak ke Hudaibiyah ⚠️ *(seluruh sebab turun ini hanya dirujuk lewat beliau; belum saya cek)*."
+},
+{
+"t": "p",
+"x": "**Siapa \"al-a'rab\".** \"A'rab\" ialah penduduk pedalaman dari bangsa Arab (beliau menyangka tidak dipakai untuk penduduk pedalaman non-Arab; \"saya kira\" kata beliau), kata kumpulan tanpa bentuk tunggal; satu orangnya \"a'rabi\". Artikel \"al\" di sini menunjuk kelompok tertentu, yaitu Bani Asad, sehingga hukum ayat ini tidak berlaku untuk seluruh orang badui dan hanya mereka yang mengucapkan kata itu."
+},
+{
+"t": "p",
+"x": "**\"Qul lam tu'minu wa lakin qulu aslamna\".** Menurut beliau mereka berkata \"kami beriman\" ketika masih ragu dan iman belum mantap, maka Allah memberitahu isi hati mereka dan menegaskan iman itu pembenaran dengan hati, bukan sekadar lisan, agar mereka memurnikan imannya. Kata \"tetapi\" menghapus dugaan bahwa mereka datang menyembunyikan pengkhianatan. Kalimat \"katakanlah: kami berislam\" mengajarkan beda iman dan Islam: Islam ialah ucapan lisan dan amal badan, yaitu empat rukun yang disebut dalam hadits 'Umar tentang pertanyaan Jibril ⚠️ *(hadits ini hanya dirujuk lewat beliau; belum saya cek)*. Beliau mencatat bahwa iman tanpa Islam itu pembangkangan, Islam tanpa iman itu kemunafikan, dan keduanya terhimpun dalam ketaatan kepada Allah dan Rasul-Nya. Struktur kalimat dipilih bukan \"kamu berislam\" agar tegas membedakannya."
+},
+{
+"t": "p",
+"x": "**Dua catatan bahasa pada ayat 14.** Menurut Ibnu Asyur, kalimat \"kalian belum beriman\" dipilih tanpa \"jangan katakan kami beriman\", sebab tak pantas menegur mereka dengan larangan mengumumkan iman; mereka justru wajib beriman dan mengucapkannya dengan jujur. Maka yang disampaikan ialah penafian iman sebagai pendustaan tanpa menyebut kata dusta, dan sindirannya datang di ayat berikutnya: \"mereka itulah orang-orang yang benar\", artinya bukan kalian. Pilihan \"katakan: kami berislam\" (bukan \"kalian telah berislam\") juga sindiran agar ucapan sesuai kenyataan. Kalimat \"padahal iman belum masuk ke hati kalian\" menjelaskan bahwa yang tiada bukan pembenaran lisan, tetapi kemantapannya dan ikatan hati, karena masih tersisa keraguan. Kata \"masuk\" di sini kiasan untuk mantap dan tak goyah, karena yang masuk menetap, sedangkan yang di luar mudah pergi. Kata \"lamma\" menurut beliau menandakan penafian berlanjut sampai saat bicara dan biasanya menyiratkan hal itu diharapkan terjadi; beliau menyebut pendapat Az-Zamakhsyari bahwa itu menunjukkan mereka kelak beriman, dan beliau berbeda dengan Abu Hayyan dalam menilainya ⚠️ *(rujukan kepada dua mufasir ini hanya dirujuk lewat beliau; belum saya cek)*."
+},
+{
+"t": "p",
+"x": "**\"Wa in tuthi'ullaha wa rasulahu la yalitkum min a'malikum syai'a\".** Menurut beliau ini petunjuk obat bagi penyakit hati mereka: bila taat kepada Allah dan Rasul-Nya, iman mereka terwujud, sebab yang diperintahkan antara lain belajar akidah dari Nabi ﷺ selama di Madinah, bukan sibuk menyebut jasa dan meminta sedekah. \"La yalitkum\" berarti tidak mengurangi (dari \"lata\"), bahasa Hijaz dan Bani Asad; ada pula \"alatahu\" dalam bahasa Ghathafan seperti Ath-Thur 21. Jumhur membaca yang pertama; Abu 'Amr dan Ya'qub yang kedua ⚠️ *(qira'at hanya dirujuk lewat beliau; belum saya cek)*. Kata pelakunya kembali ke Allah saja karena Dia yang memberi balasan, bukan Rasul. Maknanya: bila kalian jujurkan iman, Allah menerima amal yang kalian sebut, termasuk datang taat tanpa perang. Penutup \"Allah Maha Pengampun, Maha Penyayang\" menjadi pengajaran bahwa Allah mengampuni dusta mereka bila bertobat dan mendorong ikhlas; \"rahim\" disebut setelah \"ghafur\" karena rahmat adalah asal ampunan."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 15 — Orang beriman sejati: beriman, tanpa ragu, dan berjuang",
+"ref": "Al-Hujurat (page_id 9091–9092) · At-Tahrir wa at-Tanwir juz 26",
+"ayat": [
 "إِنَّمَا الْمُؤْمِنُونَ الَّذِينَ آمَنُوا بِاللَّهِ وَرَسُولِهِ ثُمَّ لَمْ يَرْتَابُوا وَجَاهَدُوا بِأَمْوَالِهِمْ وَأَنْفُسِهِمْ فِي سَبِيلِ اللَّهِ أُولَئِكَ هُمُ الصَّادِقُونَ (15)"
 ],
 "blocks": [
 {
 "t": "p",
-"x": "**Siapa mereka.** Bani Asad bin Khuzaimah, tahun 9 H, di masa paceklik. Mereka datang bersama keluarga (di antaranya Dirar bin Al-Azwar dan Thulaihah bin Abdillah yang kelak mengaku nabi). Mereka berkata \"kami beriman\" dan membanggakan diri: \"kami datang tanpa perang, tidak seperti Muharib, Khashafah, Hawazin, dan Ghathafan.\" Mereka mengharap zakat. As-Suddi punya pendapat lain: yang dimaksud orang Badui di Al-Fath 11 (Hudaibiyah)."
+"x": "**Pembatasan dan alasannya.** Menurut Ibnu Asyur, ayat ini alasan bagi \"kalian belum beriman\" dan bagian dari yang diperintahkan Nabi ﷺ untuk disampaikan kepada badui: orang beriman hanyalah yang beriman dan imannya tak dicampuri keraguan. \"Innama\" menunjukkan pembatasan; \"inna\" di dalamnya juga bermakna alasan. Pembatasan ini bersifat relatif: mukmin yang punya sifat-sifat itu berbeda dari para badui tersebut, bukan berarti hakikat iman hanya ada bila semua sifat terkumpul, sebab jihad disebut bersama dua sifat iman dan orang yang meninggalkan jihad tetap tak hilang imannya. Beliau menegaskan seorang muslim tak kafir dengan melakukan dosa besar menurut ahli kebenaran, dan pendapat lain keliru jelas; kalau tidak, hampir seluruh umat Islam keluar dari agama (pendapat beliau)."
 },
 {
 "t": "p",
-"x": "**\"A'rab\".** Penghuni gurun. Di sini *ta'rif al-'ahd*: hanya Bani Asad."
-},
-{
-"t": "p",
-"x": "**Islam dan iman.** \"Katakan: kalian belum beriman, tetapi katakanlah kami berislam.\" Islam adalah ucapan lisan dan amal badan (lima rukun, hadits Jibril dari Umar). Iman adalah keyakinan yang mantap. Iman tanpa Islam adalah keras kepala; Islam tanpa iman adalah kemunafikan. \"Belum masuk iman ke dalam hati kalian\": *lamma* menafikan sampai sekarang dan berarti iman diharapkan datang. Al-Kasysyaf memahami mereka beriman belakangan; Abu Hayyan tidak sepakat (hanya disebut)."
-},
-{
-"t": "p",
-"x": "**\"Jika kalian taat kepada Allah dan Rasul-Nya, Dia tidak mengurangi amal kalian sedikit pun.\"** (*La yalitkum*; Abu Amr dan Ya'qub membaca *ya'litkum*.) Subjeknya Allah. \"Allah Maha Pengampun\": pahala bahkan untuk amal yang dikerjakan saat kafir, sesudah masuk Islam."
-},
-{
-"t": "p",
-"x": "**Ayat 15.** *Innama* membatasi: mukmin sejati hanya yang beriman kepada Allah dan Rasul-Nya, lalu tidak ragu. Ini *qashr idhafi*, dibandingkan dengan orang Badui tadi. Jihad bukan syarat sahnya iman; yang tidak ikut jihad tetap mukmin, dan Ahlul Haqq tidak mengafirkan karena dosa besar. *Tsumma* berarti jarak martabat. \"Mereka itulah orang yang benar.\""
+"x": "**Mengapa jihad disebut.** Menurut beliau jihad disebut untuk mengangkat kemuliaan mukmin yang berjihad dan mendorong orang yang baru masuk iman bersiap berjihad, seperti Al-Fath 16 tentang orang badui yang tertinggal. Ini konteks tafsir sejarah, bukan seruan kekerasan hari ini. \"Tsumma lam yartabu\" memakai \"tsumma\" untuk jarak tingkatan: tidak ragu lebih penting dari sekadar iman karena itulah penopang iman. Ini mengisyaratkan penjelasan \"iman belum masuk ke hati kalian\": ada keraguan yang masih mengganggu. \"Mereka itulah orang-orang yang benar\" juga pembatasan relatif: mereka yang benar, bukan kalian dalam ucapan \"kami beriman\"."
 }
 ],
-"notes": [
-"⚠️ Hadits Jibril (dari Umar) hanya saya tandai; pembedaan Islam dan iman adalah penuturan Ibnu Asyur, bukan rumusan akidah yang lengkap.",
-"Pendapat Al-Kasysyaf dan Abu Hayyan hanya dicatat; saya tidak menimbang."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Al-Hujurat 16–18 — Jangan mengajari Allah, jangan menyebut-nyebut jasa",
-"ref": "Al-Hujurat (page_id 9139–9157) · At-Tahrir wa at-Tanwir juz 26",
+"title": "Ayat 16 — Apakah kalian hendak mengajari Allah tentang agama kalian?",
+"ref": "Al-Hujurat (page_id 9092–9093) · At-Tahrir wa at-Tanwir juz 26",
 "ayat": [
-"قُلْ أَتُعَلِّمُونَ اللَّهَ بِدِينِكُمْ وَاللَّهُ يَعْلَمُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ وَاللَّهُ بِكُلِّ شَيْءٍ عَلِيمٌ (16)",
-"يَمُنُّونَ عَلَيْكَ أَنْ أَسْلَمُوا قُلْ لَا تَمُنُّوا عَلَيَّ إِسْلَامَكُمْ بَلِ اللَّهُ يَمُنُّ عَلَيْكُمْ أَنْ هَدَاكُمْ لِلْإِيمَانِ إِنْ كُنْتُمْ صَادِقِينَ (17)",
+"قُلْ أَتُعَلِّمُونَ اللَّهَ بِدِينِكُمْ وَاللَّهُ يَعْلَمُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ وَاللَّهُ بِكُلِّ شَيْءٍ عَلِيمٌ (16)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Mengapa \"katakanlah\" diulang.** Menurut Ibnu Asyur, \"qul\" diulang karena jarak antar dua ucapan sudah panjang oleh kalimat-kalimat beruntun, dan menunjukkan yang dituju tetap para badui itu; ayat ini bersambung dengan \"iman belum masuk ke hati kalian\" sebagai penjelas bagi yang dijelaskan, maka kalimat tanya tidak dihubungkan dengan huruf sambung, dan \"qul\" adalah sisipan."
+},
+{
+"t": "p",
+"x": "**Riwayat tentang mereka bersumpah.** Ada yang mengatakan setelah mendengar \"katakan: kalian belum beriman\", mereka datang kepada Nabi ﷺ dan bersumpah bahwa mereka mukmin, lalu turun ayat ini. Beliau menyatakan riwayat itu tidak diriwayatkan dengan sanad yang dikenal, hanya disebut Al-Baghawi sebagai tafsir, dan beliau tak melihatnya dengan sanad yang diterima; bila benar, Allah tentu menegur sumpah palsu mereka seperti menegur munafik dalam At-Taubah 42 ⚠️ *(riwayat itu hanya dirujuk lewat beliau; belum saya cek)*. Karena itu ayat ini dianggap perintah kepada Nabi ﷺ untuk mengatakannya kepada mereka."
+},
+{
+"t": "p",
+"x": "**\"Atu'allimunallaha bi dinikum\".** \"Ta'lim\" dalam bentuk penguat bermakna bersungguh-sungguh menyampaikan pengetahuan; menurut beliau ini menunjukkan mereka bersusah payah dan memaksakan dalil bahwa iman mereka tulus, untuk meyakinkan Rasul yang sudah menyampaikan bahwa Allah menafikan kemantapan iman mereka, seolah hendak meyakinkan Allah dengan sesuatu yang Dia tahu sebaliknya. Huruf \"ba\" pada \"bidinikum\" tambahan untuk menguatkan hubungan kata kerja dengan objeknya, seperti \"wamsahu biru'usikum\". Beliau kemudian mengutip bait An-Nabighah; syair tidak saya salin."
+},
+{
+"t": "p",
+"x": "**Teguran dan penutup ayat 16.** Menurut Ibnu Asyur, pertanyaan \"apakah kalian mengajari Allah\" bermakna teguran, dikuatkan oleh kalimat keadaan \"padahal Allah mengetahui apa yang di langit dan bumi\"; ini juga menunjukkan kebodohan, sebab mereka berusaha menyembunyikan batin dari Yang Mengetahui segala sesuatu. \"Wallahu bikulli syai'in 'alim\" sebagai penutup lebih umum daripada \"apa yang di langit dan bumi\", karena mencakup sifat-sifat-Nya sendiri dan makhluk yang di atas langit seperti 'Arsy."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 17 — Mereka menyebut-nyebut keislaman mereka sebagai jasa",
+"ref": "Al-Hujurat (page_id 9093–9094) · At-Tahrir wa at-Tanwir juz 26",
+"ayat": [
+"يَمُنُّونَ عَلَيْكَ أَنْ أَسْلَمُوا قُلْ لَا تَمُنُّوا عَلَيَّ إِسْلَامَكُمْ بَلِ اللَّهُ يَمُنُّ عَلَيْكُمْ أَنْ هَدَاكُمْ لِلْإِيمَانِ إِنْ كُنْتُمْ صَادِقِينَ (17)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Apa itu \"mann\".** Menurut Ibnu Asyur, ayat ini berdiri sendiri untuk membatalkan kebanggaan Bani Asad bahwa mereka masuk Islam tanpa dipaksa perang. \"Mann\" ialah menyebut-nyebut nikmat dan kebaikan agar yang diberi memperhatikan pemberinya. Bisa terang-terangan, bisa dengan sindiran, yaitu menyebut apa yang bermanfaat bagi pihak lain disertai tanda bahwa maksudnya bukan sekadar memberi kabar; beliau mengutip dua bait penyair untuk kedua jenisnya, syair tidak saya salin. Ucapan Bani Asad mengandung keduanya: \"kami tidak memerangimu seperti Muharib, Ghathafan, dan Hawazin\" dan \"kami datang membawa beban dan keluarga\"."
+},
+{
+"t": "p",
+"x": "**Susunan kalimat.** \"An aslamu\" dibaca tanpa huruf \"ba\" karena huruf jar dibuang. Mereka mengatakan \"kami beriman\", tetapi di sini disebut \"islam\" karena mengikuti \"katakan: kami berislam\", sebab yang mereka sebut-sebut hanya Islam, bukan iman. Dengan \"bal\" beliau menjelaskan: bila itu Islam yang benar dan selaras dengan iman, anugerahnya milik Allah karena Dia menunjuki mereka; lalu ketika berkata \"hidayah kepada iman\", beliau menyebutnya iman demi mengikuti klaim mereka: bila benar kalian beriman, itu nikmat dari Allah. Karena itu ditutup \"jika kalian benar\". \"Yamunnuna\" memakai kata kerja masa kini untuk menghadirkan keadaan mereka menyebut jasa atas hal yang tidak mereka lakukan, dan \"Allah yamunnu 'alaikum\" juga masa kini karena anugerah iman belum terjadi pada mereka, sebagai isyarat bahwa Allah kelak menganugerahinya."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 18 — Allah mengetahui yang gaib di langit dan bumi",
+"ref": "Al-Hujurat (page_id 9095) · At-Tahrir wa at-Tanwir juz 26",
+"ayat": [
 "إِنَّ اللَّهَ يَعْلَمُ غَيْبَ السَّمَاوَاتِ وَالْأَرْضِ وَاللَّهُ بَصِيرٌ بِمَا تَعْمَلُونَ (18)"
 ],
 "blocks": [
 {
 "t": "p",
-"x": "**Ayat 16.** \"Apakah kalian hendak mengajari Allah tentang agama kalian?\" *Ta'lim* di sini penegasan dan celaan. Ada riwayat bahwa mereka bersumpah setelah mendengar ayat; sanadnya tidak kuat, dan Al-Baghawi hanya menyebutnya sebagai tafsir. \"Allah mengetahui segala yang di langit dan di bumi.\""
+"x": "**Penutup surat.** Menurut Ibnu Asyur, ayat ini mengakhiri teguran agar mereka tahu Allah tidak menutupi dan tak berdusta, sebab Dia mengetahui setiap yang gaib di langit dan bumi. Banyak orang jahiliah tak terlintas pokok sifat Ilahi; sebagian tahu, seperti Zuhair dalam syairnya, dan beliau menduga itu pengaruh kristennya (dugaan beliau); syair tidak saya salin. \"Inna\" dipakai untuk menguatkan karena mereka seperti orang yang mengingkari Allah mengetahui yang gaib, sehingga mereka berdusta kepada Nabi ﷺ padahal tahu beliau utusan Allah, maka dustanya seperti dusta kepada Allah."
 },
 {
 "t": "p",
-"x": "**Ayat 17.** *Yamunnuna 'alayka an aslamu*: mereka menyebut-nyebut keislaman mereka seakan jasa kepada Nabi ﷺ. *Mann* adalah mengingatkan jasa. Bani Asad melakukannya terang-terangan (\"kami datang bersama keluarga, tanpa perang\") dan lewat sindiran. Syair Sabrah dan Ar-Ra'i hanya dirujuk. Jawaban Allah: \"Justru Allah yang berjasa kepada kalian, karena menunjuki kalian kepada iman, jika kalian benar.\" Klaim iman mereka hanya bersyarat."
-},
-{
-"t": "p",
-"x": "**Ayat 18.** \"Allah mengetahui yang gaib di langit dan di bumi, dan Dia Maha Melihat apa yang kalian kerjakan.\" Ibnu Asyur menolak pendapat para filsuf bahwa Tuhan hanya tahu yang umum, tidak yang rinci. Ibnu Katsir (qari') membaca *ya'malun* dengan ya'. Syair Zuhair hanya dirujuk."
-},
-{
-"t": "p",
-"x": "**Penutup surat.** Yang bermula dari adab terhadap Nabi ﷺ, berakhir di keikhlasan iman. Orang yang beradab belum tentu beriman, dan orang yang mengaku beriman perlu bukti. Allah melihat semuanya."
+"x": "**Gaib lalu apa yang terlihat.** Kalimat ini menguatkan dua kalimat di ayat 16, tetapi lebih tegas bahwa Allah mengetahui yang gaib, agar tak ada yang menyangka keumuman dua kalimat itu hanya keumuman menurut kebiasaan seperti pengetahuan manusia. Lalu \"Allah Maha Melihat apa yang kalian kerjakan\" menyebut yang khusus setelah yang umum, supaya orang tak mengira Allah hanya tahu isi hati tetapi tak tahu yang tampak, seperti kata banyak filsuf bahwa Pencipta hanya mengetahui yang universal dan tak mengetahui yang rinci; beliau menyebutnya sebagai pendapat yang ditolak dengan pemilihan kata \"bashir\". Jumhur membaca \"ta'malun\" (kalian); Ibnu Katsir \"ya'malun\" (mereka) ⚠️ *(qira'at hanya dirujuk lewat beliau; belum saya cek)*."
 }
 ],
-"notes": [
-"⚠️ Riwayat bahwa mereka bersumpah setelah ayat turun lemah (menurut penuturan Ibnu Asyur) dan tidak saya pakai.",
-"Qira'at *ya'malun* (Ibnu Katsir) adalah penuturan Ibnu Asyur; tidak saya cek ke kitab qira'at."
-]
+"notes": []
 },
 {
 "type": "verify",
@@ -436,19 +616,15 @@
 "blocks": [
 {
 "t": "p",
-"x": "Ini draf tafsir penuh yang saya tulis dari teks Ibnu Asyur, belum dibaca dan disahkan Ustadz. Jangan menyebutnya \"terverifikasi\"."
+"x": "Ini draf tafsir penuh dari teks Ibnu Asyur, belum dibaca dan disahkan Ustadz. Jangan menyebutnya \"terverifikasi\"."
 },
 {
 "t": "p",
-"x": "Hadits dan atsar hanya ditandai ⚠️, tidak dinilai. Rincian fikih dan akidah adalah penuturan Ibnu Asyur, bukan fatwa. Pendapatnya sendiri ditandai sebagai ijtihadnya."
+"x": "Hadits, atsar, sebab turun, qira'at, dan riwayat sejarah hanya ditandai ⚠️ dan dirujuk lewat beliau; tidak saya nilai dan belum saya cek. Pembahasan fikih (zhihar, kafarat, sedekah, adab majelis) adalah penuturan Ibnu Asyur, bukan fatwa; untuk kasus nyata tanyakan kepada ulama. Pembahasan munafik dan yahudi adalah konteks tafsir, bukan seruan kekerasan. Klaim kebahasaan, sejarah, dan sains ditandai \"perlu dicek\". Syair yang dikutip beliau tidak saya salin."
 },
 {
 "t": "p",
-"x": "Syair yang dikutip Ibnu Asyur (Zuhair, Umar bin Abi Rabi'ah, Aus bin Hajar, Al-Fazari, Al-Fadl bin Abbas, Sabrah, Ar-Ra'i) tidak saya salin."
-},
-{
-"t": "p",
-"x": "Nomor halaman Shamela mengikuti urutan baca saya dan bisa meleset satu-dua halaman per bagian. Cek ulang bila akan dikutip."
+"x": "Rentang halaman Shamela mengikuti urutan baca saya dan bisa meleset satu-dua halaman."
 }
 ]
 }

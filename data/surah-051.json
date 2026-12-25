@@ -13,11 +13,11 @@
 "blocks": [
 {
 "t": "p",
-"x": "**Nama.** Surat ini dinamai \"Wa adz-dzariyat\" (dengan huruf *wawu*), menurut judul di *Shahih Al-Bukhari* (Kitab Tafsir), tafsir Ibnu Athiyyah, Al-Kawasyi, dan Al-Qurthubi. Ia juga disebut \"Adz-Dzariyat\" tanpa *wawu* (judul di *Jami' At-Tirmidzi* dan kebanyakan mufassir dan mushaf timur dan barat lama). Alasan: kata itu tak muncul dalam bentuk ini di surat lain."
+"x": "**Nama.** Menurut Ibnu Asyur, surat ini disebut \"Wadz-Dzariyat\" (dengan wawu) sebagai penamaan dari dua kata pembuka. Itu judul dalam *Shahih Al-Bukhari* (kitab tafsir), tafsir Ibnu 'Athiyyah, ringkasan tafsir Al-Kawasyi, dan Al-Qurthubi. Ia juga disebut \"Adz-Dzariyat\" tanpa wawu, hanya memakai kata yang tak muncul dalam bentuk itu di surat lain; begitulah judul dalam *Jami'* At-Tirmidzi, jumhur mufassir, dan mushaf-mushaf lama yang beliau lihat, baik timur maupun barat."
 },
 {
 "t": "p",
-"x": "**Turun dan jumlah ayat.** Makkiyah, disepakati. Urutan turunnya ke-66 menurut Jabir bin Zaid, setelah Al-Ahqaf dan sebelum Al-Ghasyiyah. Para ahli hitung ayat sepakat: enam puluh ayat."
+"x": "**Makkiyyah dan hitungan ayat.** Makkiyyah tanpa perbedaan. Menurut Jabir bin Zaid ia surat ke-66 dalam urutan turun, setelah Al-Ahqaf dan sebelum Al-Ghasyiyah. Para ahli hitungan ayat sepakat jumlahnya enam puluh ayat."
 }
 ]
 },
@@ -29,60 +29,87 @@
 "blocks": [
 {
 "t": "p",
-"x": "Surat ini menegaskan pasti terjadinya kebangkitan dan pembalasan, membantah dusta orang yang mengingkarinya dan mengingkari kerasulan Muhammad ﷺ, serta mengecam mereka yang \"menebak-nebak\" tanpa dasar. Ia mengancam mereka dengan azab yang membakar dan menjanjikan kenikmatan abadi bagi orang beriman yang berbuat baik."
+"x": "Ibnu Asyur menyebut isinya: memastikan terjadinya kebangkitan dan pembalasan; membantah anggapan pendusta kebangkitan dan risalah Muhammad ﷺ serta tuduhan bahwa mereka bicara tanpa kepastian; mengancam mereka dengan azab yang mengujinya; menjanjikan orang beriman kenikmatan abadi dan menyebut iman serta ihsan yang membuat mereka layak."
 },
 {
 "t": "p",
-"x": "Setelah itu surat berdalil atas keesaan Allah dan mungkinnya kebangkitan lewat ciptaan yang bisa mereka lihat, dan menyindir mereka dengan kisah umat-umat yang binasa karena mendustakan rasul. Ia juga menghibur Nabi ﷺ, menegaskan beliau tidak tercela karena berpalingnya mereka, dan mengingatkan tujuan penciptaan manusia dan jin: beribadah kepada Allah. Surat ditutup dengan ancaman bagi yang kafir pada hari yang dijanjikan."
+"x": "Lalu menegakkan dalil keesaan Allah dan kemungkinan serta pasti terjadinya kebangkitan, lewat sebagian makhluk yang mereka lihat dan rasakan: ia menunjukkan luasnya kuasa dan hikmah Allah, yang lebih besar daripada mengembalikan manusia setelah binasa, dan bahwa manusia diciptakan untuk dibalas."
+},
+{
+"t": "p",
+"x": "Sindiran peringatan lewat apa yang menimpa umat-umat yang mendustakan rasul, dengan kemiripan penuh antara mereka dan para pendusta ini; ajakan kepada pendusta untuk kembali kepada Allah, membenarkan Nabi ﷺ, dan membuang syirik; pembebasan Rasul dari tanggung jawab atas berpalingnya mereka, dan pencatatan atas mereka sebagai pengingkar nikmat penciptaan dan rezeki, dengan ancaman serupa yang menimpa orang-orang semisal mereka."
 }
 ]
 },
 {
 "type": "segment",
-"title": "Adz-Dzariyat 1–6 — Sumpah demi angin: janji itu pasti benar",
-"ref": "Adz-Dzariyat (page_id 9159–9163) · At-Tahrir wa at-Tanwir juz 26–27",
+"title": "Ayat 1–4 — Sumpah demi yang menebarkan, yang memikul, yang berlayar, dan yang membagi",
+"ref": "Adz-Dzariyat (page_id 9159–9162) · At-Tahrir wa at-Tanwir juz 26–27",
 "ayat": [
 "وَالذَّارِيَاتِ ذَرْوًا (1)",
 "فَالْحَامِلَاتِ وِقْرًا (2)",
 "فَالْجَارِيَاتِ يُسْرًا (3)",
-"فَالْمُقَسِّمَاتِ أَمْرًا (4)",
+"فَالْمُقَسِّمَاتِ أَمْرًا (4)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Makna sumpah.** Menurut Ibnu Asyur, sumpah pembuka ini untuk memastikan hal yang disumpahkan dan menguatkan terjadinya. Allah bersumpah dengan makhluk yang besar; pada hakikatnya itu sumpah dengan kuasa dan hikmah-Nya, sekaligus memuliakan makhluk itu karena nikmat dan petunjuk yang ada dalam keadaannya, dan mengingatkan nikmat Allah di dalamnya. Yang disumpahkan ialah sifat-sifat yang menuntut adanya pemilik sifat, sehingga sumpah berujung kepada pemilik-pemilik sifat itu. Menyebut sifat tanpa nama pemiliknya memberi kelonggaran bagi pendengar untuk membayangkan segala kemungkinan."
+},
+{
+"t": "p",
+"x": "**Sambungan dengan huruf \"fa\".** Sifat yang disambung dengan \"fa\" menuntut keserasian dan kesamaan jenis; bisa sifat satu jenis (beliau menyebut bait Ibnu Ziyabah; syair tidak saya salin) atau pemilik berbeda yang berdekatan, seperti penyambungan tempat-tempat bersebelahan dalam bait Imru'ul Qais dan Labid (syair tidak saya salin), seperti dibahas di Ash-Shaffat."
+},
+{
+"t": "p",
+"x": "**Penafsiran salaf.** Yang paling masyhur dari 'Ali bin Abi Thalib, Ibnu 'Abbas, dan Mujahid: \"adz-dzariyat\" ialah angin yang menerbangkan debu; \"al-hamilat wiqra\" awan; \"al-jariyat\" kapal; \"al-muqassimat amra\" malaikat. Ini berarti jenis yang disumpahi berbeda-beda. Beliau mentakwilkan bahwa tiap yang disambungi mengingatkan yang disambung lewat kesamaan bayangan: angin mengingatkan hitungan, awan membawa air mengingatkan kapal membawa muatan, dan semuanya mengingatkan malaikat. Sebagian mufassir menjadikan keempat sifat itu sifat angin, seperti dalam *Al-Kasysyaf*, dinukil sebagian dari Al-Hasan, dan dianggap baik oleh Ar-Razi; menurut beliau itulah yang paling sesuai dengan penyambungan sifat dengan \"fa\" ⚠️ *(riwayat 'Ali, Ibnu 'Abbas, Mujahid hanya dirujuk lewat beliau; belum saya cek)*."
+},
+{
+"t": "p",
+"x": "**Rincian bila semuanya angin.** \"Adz-dzariyat dzarwa\": menurut beliau paling baik dimaknai angin yang menebarkan potongan awan seperti menebar; asal \"dzarw\" melempar benda berkumpul ke udara agar jatuh ke bumi, seperti benih saat menanam dan bulu domba; asalnya angin menerbangkan debu, lalu diumpamakan dengan angin menggiring potongan awan sampai menyatu menjadi awan utuh (cf. Ar-Rum 48). Ada pula pendapat: menerbangkan debu lebih dahulu sebagai pembuka penyebaran awan. \"Dzarwan\" dinashabkan sebagai mashdar penegas untuk pengagungan."
+},
+{
+"t": "p",
+"x": "**\"Al-hamilat wiqra\".** Angin ketika awan terkumpul dan berat oleh air; menghimpunnya diumpamakan memikul, sebab yang berat dipikul pemikul (cf. Ar-Rum 48, Ar-Ra'd 12, An-Nur 43). \"Wiqr\" ialah beban berat. Bisa juga yang dimaksud awan yang penuh uap air yang akan menjadi hujan, disambung \"fa\" pada angin karena ia muncul darinya ⚠️ *(penjelasan meteorologi ini penuturan beliau yang disesuaikan dengan lafaz ayat; sifatnya \"perlu dicek\")*."
+},
+{
+"t": "p",
+"x": "**\"Al-jariyat yusra\" dan \"al-muqassimat amra\".** Angin berjalan membawa awan setelah menumpuk dan menjadi berat oleh air hujan; \"yusr\" berarti lembut dan ringan, jalan pelan seperti membawa beban (beliau mengutip bait Al-A'sya; syair tidak saya salin). Lalu \"al-muqassimat amra\": angin yang menggiring awan hingga sampai ke tempat yang dituju: ia menurunkan air awan atau awan menurunkan hujan ke berbagai tempat. Menyandarkan pembagian kepada angin atau awan adalah majaz karena penyerupaan. Dari Al-Hasan: \"al-muqassimat\" ialah awan, dengan itu Allah membagi rezeki hamba-hamba (cf. Qaf 9–11) ⚠️ *(riwayat Al-Hasan hanya dirujuk lewat beliau)*."
+},
+{
+"t": "p",
+"x": "**Keserasian dengan yang disumpahkan.** Menurut beliau, tafsir angin ini punya keserasian halus dengan isi sumpah \"yang dijanjikan kepada kalian benar dan pembalasan pasti terjadi\": angin bermula dengan tiupan, lalu pembentukan, lalu penghidupan; begitu pula kebangkitan bermula dengan tiupan sangkakala, lalu terhimpunnya jasad yang sudah tiada atau terserak, lalu ditiupkan ruh sehingga mereka berdiri menunggu. Kata \"amran\" mungkin mengisyaratkan ruh sebagai sebab kehidupan (Al-Isra' 85) ⚠️ *(pengaitan ini renungan beliau, bukan keterangan dari riwayat)*."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 5–6 — Yang dijanjikan kepada kalian pasti benar, dan pembalasan pasti terjadi",
+"ref": "Adz-Dzariyat (page_id 9162–9163) · At-Tahrir wa at-Tanwir juz 26–27",
+"ayat": [
 "إِنَّمَا تُوعَدُونَ لَصَادِقٌ (5)",
 "وَإِنَّ الدِّينَ لَوَاقِعٌ (6)"
 ],
 "blocks": [
 {
 "t": "p",
-"x": "**Sumpah dan isinya.** Surat ini dibuka dengan sumpah supaya isi yang disumpahkan terasa pasti. Allah bersumpah dengan makhluk-Nya yang besar. Menurut Ibnu Asyur, artinya sumpah dengan kuasa dan hikmah-Nya, sekaligus memuliakan makhluk itu karena nikmat yang ada padanya. Yang disumpahkan: \"Apa yang dijanjikan kepada kalian pasti benar, dan hari pembalasan pasti terjadi.\""
+"x": "**Siapa yang disapa dan apa yang dijanjikan.** Menurut Ibnu Asyur, \"ma\" pada \"inna ma tu'adun\" bermakna \"yang\", dan sapaan ditujukan kepada musyrik, sesuai penguatan dengan sumpah dan kelanjutan \"sesungguhnya kalian dalam ucapan yang berselisih\" (ayat 8). Maka \"tu'adun\" dari \"wa'id\" (ancaman, kata kerja *au'ada*), yang dijanjikan ialah azab akhirat dan azab dunia, misalnya kelaparan pada tujuh tahun paceklik, doa Nabi ﷺ \"ya Allah, jadikan atas mereka tahun-tahun seperti tahun-tahun Yusuf\", yang diisyaratkan Ad-Dukhan 10–11, serta azab pedang dan penawanan di Badar yang diancamkan dalam Ad-Dukhan 16 ⚠️ *(hadits doa itu hanya dirujuk lewat beliau; mengaitkan dengan Badar adalah penafsiran beliau; belum saya cek)*."
 },
 {
 "t": "p",
-"x": "**Sifat, bukan nama.** Yang disebut adalah sifat-sifatnya, lalu maknanya kembali ke benda-benda yang bersifat demikian. Ini ringkas tapi dalam. Sifat-sifat itu dirangkai dengan huruf *fa*, yang biasanya menandakan satu jenis yang berurutan. Karena itu Ibnu Asyur menilai pendapat yang menafsirkan keempatnya sebagai angin paling sesuai dengan susunan ayat. Ia menyebut dua syair Arab sebagai contoh rangkaian dengan *fa*; hanya saya rujuk."
+"x": "**Bisa pula \"janji\".** Dari akar *wa'd*: kabar tentang sesuatu yang terjadi di masa depan, seperti Luqman 33; yang dimaksud janji kebangkitan. Menyebut \"benar\" (shadiq) untuk yang dijanjikan adalah majaz akal, sebab yang benar ialah janji itu sendiri, seperti Al-Jatsiyah 21 \"dalam kehidupan yang diridai\". \"Ad-din\" ialah pembalasan, yang dimaksud penetapan kebangkitan yang mereka ingkari. \"Waqi'\" berarti pasti terjadi di masa depan. Menyebut pembalasan menambah kiasan atas penetapan kebangkitan dan sindiran ancaman atas pengingkarannya."
 },
 {
 "t": "p",
-"x": "**Dua tafsir yang dinukil.** Riwayat yang paling masyhur dari Ali bin Abi Thalib, Ibnu Abbas, dan Mujahid: *adz-dzariyat* adalah angin yang menerbangkan debu; *al-hamilat wiqra* adalah awan yang membawa beban; *al-jariyat yusra* adalah kapal yang berlayar ringan; *al-muqassimat amra* adalah malaikat yang membagi urusan. Maknanya berbeda-beda jenis, dan Ibnu Asyur menjelaskan bahwa tiap sifat mengingatkan pada yang berikutnya. Pendapat kedua, dari Az-Zamakhsyari (*Al-Kasysyaf*), dinukil sebagian dari Al-Hasan, dan disukai Ar-Razi: keempatnya sifat angin."
-},
-{
-"t": "p",
-"x": "**Menurut pendapat kedua.** *Dzarw* menaburkan: angin menerbangkan dan menyebarkan potongan awan sampai menjadi gumpalan. *Al-hamilat wiqra*: angin yang membawa awan yang berat oleh air (*wiqr* artinya beban berat). *Al-jariyat yusra*: angin yang menggiring awan itu dengan lembut dan perlahan. *Al-muqassimat amra*: angin yang mengantar awan ke tempat air itu akan turun, atau awan yang menurunkan hujannya di berbagai tempat. Menyebut mereka \"membagi\" adalah majas. Dinukil dari Al-Hasan: awan itu, melalui hujannya, Allah bagikan rezeki hamba."
-},
-{
-"t": "p",
-"x": "**Hubungan dengan kebangkitan.** Ibnu Asyur menunjuk keselarasan yang indah: gerak angin dimulai dari tiupan, lalu pembentukan, lalu menghidupkan. Kebangkitan juga begitu: tiupan sangkakala, bersatunya tubuh yang hilang atau tercerai, lalu ruh ditiupkan. Ia menyebut bahwa kata *amra* bisa mengisyaratkan ruh, karena \"ruh itu urusan Tuhanku\" (Al-Isra' 85). *(Ini ijtihad Ibnu Asyur.)*"
-},
-{
-"t": "p",
-"x": "**\"Apa yang dijanjikan.\"** Kata *tu'adun* ditafsirkan sebagai ancaman (dari *aw'ada*), karena yang diajak bicara kaum musyrik. Yang diancamkan adalah azab akhirat dan azab dunia: kelaparan tujuh tahun karena doa Nabi ﷺ, \"Ya Allah, jadikan atas mereka tahun-tahun seperti tahun-tahun Yusuf\" (dikaitkan dengan Ad-Dukhan 10–11), dan pukulan di Badar (Ad-Dukhan 16). Bisa juga dari kata *wa'd*, yaitu janji kebangkitan. \"Benar\" di sini majas akal: yang benar adalah isi janjinya. *Ad-din* artinya pembalasan, dan menyebutnya sekaligus mengancam orang yang mengingkari kebangkitan. Ibnu Asyur juga membahas penulisan *innama* yang bersambung di mushaf, tidak mengikuti kaidah ejaan, karena ejaan belum sempurna di zaman Utsman."
+"x": "**Catatan rasm.** Dalam mushaf \"innama\" ditulis bersambung walau dua kata, tidak mengikuti kaidah rasm yang dibakukan kemudian, karena di zaman Utsman penulisan belum sempurna dibakukan ⚠️ *(klaim sejarah penulisan mushaf ini penuturan beliau; perlu dicek)*."
 }
 ],
-"notes": [
-"⚠️ Doa Nabi ﷺ \"sinina ka-sinini Yusuf\" dan atsar Ali, Ibnu Abbas, Mujahid, serta Al-Hasan hanya saya tandai seperti dinukil Ibnu Asyur; sanadnya tidak diperiksa.",
-"Syair (Ibnu Zayyabah, Imru'ul Qais, Labid, Al-A'sya) hanya dirujuk, tidak disalin. Keselarasan dengan kebangkitan adalah ijtihad Ibnu Asyur."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Adz-Dzariyat 7–9 — Langit yang berjalur, ucapan yang bertentangan",
+"title": "Ayat 7–9 — Demi langit yang berjalur: kalian berada dalam ucapan yang saling bertentangan",
 "ref": "Adz-Dzariyat (page_id 9163–9166) · At-Tahrir wa at-Tanwir juz 26–27",
 "ayat": [
 "وَالسَّمَاءِ ذَاتِ الْحُبُكِ (7)",
@@ -92,32 +119,64 @@
 "blocks": [
 {
 "t": "p",
-"x": "**Ayat 7–8.** Allah bersumpah lagi, kali ini dengan langit yang punya *hubuk*, untuk menegaskan bahwa ucapan kaum musyrik saling bertentangan. Menurut Ibnu Asyur, hubungan sumpah dan isinya halus: langit punya jalur-jalur (*tharaiq*) dan ucapan mereka juga bercabang-cabang. Ayat ini juga \"disisipkan\" sebagai dalil kuasa Allah sekaligus nikmat karena indahnya pemandangan."
+"x": "**Sumpah kedua.** Menurut Ibnu Asyur, ini sumpah lagi, untuk memastikan kacaunya ucapan mereka dalam mencela agama; ia seperti penutup bagi yang sebelumnya, karena sebelumnya khusus pembalasan sedangkan ini mencakup pembatalan semua ucapan sesat mereka. Mereka tak sadar keadaan mereka sendiri dan malah berlebihan melakukannya, sehingga mereka bodoh dengan kebodohan berlapis: bodoh terhadap kekacauan ucapan sendiri, yang adalah penolakan terhadap ilmu yang benar. Pembahasan sumpah dengan langit seperti sumpah dengan \"adz-dzariyat\"."
 },
 {
 "t": "p",
-"x": "**Apa itu *hubuk*.** Bentuk jamak dari *hibak* atau *habikah*, dari akar kata \"menenun dengan rapi dan kokoh\". Maknanya: bintang-bintang (seperti jalur pada kain yang tenunannya rapi); atau jalur Bima Sakti (dari Al-Hasan dan Sa'id bin Jubair); atau jalur awan; atau \"kokohnya ciptaan\" (dari Ibnu Abbas, Ikrimah, dan Qatadah). Ada riwayat bacaan Al-Hasan *hibuk*; Ibnu Asyur menilai bentuk itu tak dikenal dalam bahasa Arab dan rawinya kemungkinan keliru, dan menolak penjelasan Abu Hayyan."
+"x": "**\"Dzat al-hubuk\".** Kecocokan sumpah dengan isi sumpah ada pada sifat langit: ia berjalur-jalur, sedangkan ucapan mereka beraneka ragam jalur. \"Hubuk\" bentuk jamak dari \"hibak\" atau \"habikah\", berasal dari ketelitian tenunan dan kerapian buatan. Mungkin yang dimaksud bintang-bintang langit karena mirip jalur-jalur yang dihias pada kain tenunan yang rapi. Dari Al-Hasan dan Sa'id bin Jubair: jalur-jalur Bima Sakti yang tampak malam di kubah langit; ada pula yang berkata jalur awan; dan ditafsirkan \"kesempurnaan penciptaan\" dari Ibnu 'Abbas, 'Ikrimah, Qatadah ⚠️ *(riwayat tafsir ini hanya dirujuk lewat beliau; penjelasan astronomi \"perlu dicek\")*. Menyebut sifat ini pada langit disisipkan sebagai dalil kuasa Allah sekaligus nikmat keindahan pemandangan."
 },
 {
 "t": "p",
-"x": "**\"Ucapan yang berbeda-beda.\"** Ucapan yang saling menafikan. Contohnya tentang Al-Qur'an: sihir, syair, dongeng orang dahulu, buatan sendiri, \"kami bisa membuat yang seperti ini\", wahyu setan. Tentang Nabi ﷺ: penyair, penyihir, orang gila, dukun, diajari manusia, padahal sebelumnya mereka menyebut beliau Al-Amin. Dalam kemusyrikan: mereka mengakui Allah pencipta segalanya, tapi menyembah selain-Nya \"agar mendekatkan kami kepada Allah\" (Az-Zumar 3)."
+"x": "**Bacaan ganjil.** Diriwayatkan dari Al-Hasan Al-Bashri bahwa ia membaca \"hibuk\" dengan kasrah ha' dan dhammah ba'; beliau menilai wazan itu tak dikenal dalam bahasa Arab dan periwayatnya diduga keliru, sedang pembenaran Abu Hayyan lebih lemah, sehingga tak perlu dipaksakan ⚠️ *(masalah qira'at hanya dirujuk lewat beliau; bagi pembaca awam boleh dilewati)*."
 },
 {
 "t": "p",
-"x": "**\"Dipalingkan darinya orang yang dipalingkan.\"** *Ufk* berarti memalingkan, biasanya dari hal baik (kata Mujahid). Kata ganti \"darinya\" bisa kembali ke ucapan yang berbeda itu (maknanya: dipalingkan dari iman karenanya), ke yang dijanjikan, atau ke \"pembalasan\". Ibnu Asyur menyebut ketiganya tanpa menutup yang lain."
+"x": "**\"Qaulin mukhtalif\".** Ucapan yang saling bertentangan, sebagian membatalkan yang lain. Beliau mencontohkan: tentang Al-Qur'an mereka berkata sihir, syair, dongeng orang dahulu yang ditulis (Al-Furqan 5), kebohongan (Shad 7), \"kalau mau kami pun bisa mengatakan seperti ini\" (Al-Anfal 31), \"di telinga kami ada sumbatan dan antara kami dan engkau ada tabir\" (Fushshilat 5), dan \"wahyu setan\". Tentang Rasul ﷺ: penyair, penyihir, orang gila, dukun, diajari manusia, padahal sebelumnya mereka menjulukinya \"Al-Amin\". Dan tentang pokok syirik: mereka mengakui Allah pencipta segala sesuatu namun berkata \"kami menyembah mereka hanya agar mendekatkan kami kepada Allah\" (Az-Zumar 3), dan ketika berbuat keji berkata \"kami dapati nenek moyang kami melakukannya dan Allah memerintahkannya\" (Al-A'raf 28)."
+},
+{
+"t": "p",
+"x": "**\"Fi\" dan maksud kiasannya.** \"Fi\" menunjukkan keterlibatan yang sangat erat seperti wadah dengan isinya (cf. Al-Baqarah 15). Yang dimaksud kiasan atas akibat perselisihan, yakni kebimbangan dalam keyakinan, dan itu menuntut batilnya ucapan mereka; di situlah titik penguatan dengan sumpah, \"inna\", dan lam."
+},
+{
+"t": "p",
+"x": "**Ayat 9 \"yu'faku 'anhu man ufik\".** \"Ifk\" ialah memalingkan, dan paling sering dipakai untuk memalingkan dari hal baik (disebut Mujahid dalam *Lisan*). Kalimat ini bisa sifat kedua bagi \"qaul mukhtalif\", bisa pula kalimat penjelas yang timbul dari ayat 6, sehingga kalimat sumpah ayat 7–8 menjadi sisipan. Kata ganti \"'anhu\" bisa kembali kepada ucapan (artinya dipalingkan karenanya dari iman, \"'an\" bermakna sebab seperti Hud 53 dan At-Taubah 114), bisa kepada \"yang dijanjikan\" atau \"pembalasan\": siapa yang dipalingkan dari beriman kepada kebangkitan dan pembalasan, dipalingkan ⚠️ *(pilihan makna kata ganti ini perdebatan tafsir; sebagian lain mengarahkan ke Rasul atau Al-Qur'an, dan itu perlu dicek)*."
 }
 ],
-"notes": [
-"Ibnu Asyur membahas qira'at Al-Hasan dan pendapat Abu Hayyan dengan cukup teknis; saya ringkas. Rujuk langsung bila ingin menukil."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Adz-Dzariyat 10–14 — Celakalah para penebak, yang lalai dalam arus kesibukan",
-"ref": "Adz-Dzariyat (page_id 9166–9169) · At-Tahrir wa at-Tanwir juz 26–27",
+"title": "Ayat 10–11 — Celakalah para penebak yang tenggelam dalam kelalaian",
+"ref": "Adz-Dzariyat (page_id 9166–9167) · At-Tahrir wa at-Tanwir juz 26–27",
 "ayat": [
 "قُتِلَ الْخَرَّاصُونَ (10)",
-"الَّذِينَ هُمْ فِي غَمْرَةٍ سَاهُونَ (11)",
+"الَّذِينَ هُمْ فِي غَمْرَةٍ سَاهُونَ (11)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Doa kebinasaan.** \"Qutila\" menurut Ibnu Asyur adalah doa kebinasaan atas pemilik ucapan yang saling bertentangan tadi; maksudnya Allah membinasakan mereka, karena itu lazim dikatakan \"qatalahullah\". Lalu dipakai sebagai laknat, penghinaan, dan rasa heran akan buruknya keadaan yang didoakan. Kalimat doa ini tidak disambung dengan huruf sambung karena sangat erat dengan kalimat sebelumnya: ia memberi isyarat bahwa yang sebelumnya menjadi sebab doa itu. Beliau menyebutnya keindahan yang ringkas."
+},
+{
+"t": "p",
+"x": "**\"Al-kharrashun\".** \"Kharsh\" ialah dugaan tanpa dalil bagi pemiliknya, sehingga mudah salah. Itu kiasan untuk kesesatan, sengaja atau karena menggampangkan. Jadi \"al-kharrashun\" ialah pemilik ucapan yang bertentangan itu, dan ini menunjukkan ucapan mereka lahir dari lintasan pikiran tanpa dalil (cf. Al-An'am 116). Yang dimaksud di sini menebak-nebak tentang Zat dan sifat Allah."
+},
+{
+"t": "p",
+"x": "**Menebak dalam akidah tercela.** Menurut beliau, menebak dalam pokok-pokok keyakinan tercela karena ia hanya boleh dibangun di atas keyakinan, mengingat besarnya urusannya, dan itulah pokok celaan ayat ini. Adapun menaksir dalam muamalah sesama manusia tidak tercela seperti itu; sebagian tercela bila menjurus ke untung-untungan dan judi. Sebagian taksiran diizinkan karena kebutuhan. Beliau menyebut riwayat dalam *Al-Muwaththa'* dari Zaid bin Tsabit dan Abu Hurairah bahwa Nabi ﷺ memberi keringanan jual beli 'araya dengan taksiran ⚠️ *(hadits ini hanya dirujuk lewat beliau; belum saya cek)*. Beliau menjelaskan bentuknya: pemilik kebun memberikan buah beberapa pohon kurma kepada seseorang untuk satu tahun; bila pemilik ingin membeli buah itu sebelum matang, boleh dibayar dengan kurma sejenis yang ditaksir saat panen, bila tak banyak, dibatasi lima wasaq atau kurang. Ini penuturan beliau tentang fikih, bukan fatwa."
+},
+{
+"t": "p",
+"x": "**\"Ghamrah\" dan \"sahun\".** \"Ghamrah\" dari \"ghamr\" (menutupi dengan air); maknanya dijelaskan oleh kata yang disandarkan, seperti \"ghamarat al-maut\" (Al-An'am 93) dan \"fi ghamratihim hatta hin\" (Al-Mu'minun 54). Di sini maksudnya kesibukan memusuhi Islam yang membuat mereka tak sempat merenungi dakwah Nabi ﷺ. \"Sahw\" berarti lalai; mereka berpaling seperti orang lalai padahal tidak lalai, sebab seruan Al-Qur'an mengetuk telinga mereka tiap saat. Pemakaian serupa dalam Al-Ma'un 5."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 12–14 — Kapan hari pembalasan? Hari ketika mereka diuji di atas api",
+"ref": "Adz-Dzariyat (page_id 9167–9169) · At-Tahrir wa at-Tanwir juz 26–27",
+"ayat": [
 "يَسْأَلُونَ أَيَّانَ يَوْمُ الدِّينِ (12)",
 "يَوْمَ هُمْ عَلَى النَّارِ يُفْتَنُونَ (13)",
 "ذُوقُوا فِتْنَتَكُمْ هَذَا الَّذِي كُنْتُمْ بِهِ تَسْتَعْجِلُونَ (14)"
@@ -125,40 +184,56 @@
 "blocks": [
 {
 "t": "p",
-"x": "**Ayat 10–11.** \"Terkutuklah para penebak, yaitu mereka yang lalai dalam arus yang menenggelamkan.\" *Qutila* adalah doa kebinasaan atas pemilik ucapan yang bertentangan tadi. Maksudnya Allah membinasakan mereka; lalu dipakai sebagai kutukan, penghinaan, dan rasa heran akan buruknya keadaan mereka. Kalimat ini tidak disambung dengan huruf karena sangat erat dengan ayat sebelumnya: ucapan yang bertentangan itulah sebab kutukannya. Ibnu Asyur menyebutnya keringkasan yang indah."
+"x": "**Pertanyaan mengejek.** Menurut Ibnu Asyur, kalimat \"yas'alun ayyana yaumud-din\" bisa menjadi keterangan keadaan dari para penebak, bisa juga penjelasan atas keheranan di ayat 10: pertanyaan mereka bernada mengejek, maksudnya hari pembalasan mustahil terjadi (cf. An-Naba' 1–3). \"Ayyana\" ialah kata tanya tentang waktu: \"kapan\" kejadiannya."
 },
 {
 "t": "p",
-"x": "**Siapa \"penebak\".** *Kharsh* adalah dugaan tanpa dasar, yang mudah salah. Itu sindiran tentang kesesatan, disengaja atau karena menyepelekan. Jadi mereka adalah pemilik ucapan yang bertentangan tadi. Ibnu Asyur menegaskan bahwa menebak-nebak dalam pokok akidah itu tercela, karena akidah hanya dibangun di atas keyakinan, sebab bahayanya. Menaksir dalam muamalah tidak dicela sekeras itu, malah ada yang diizinkan karena kebutuhan."
+"x": "**Jawaban yang mengalihkan.** Ayat 13 menjawab dengan gaya bijak, yaitu menjawab sesuatu yang berbeda dari yang dimaksud penanya karena jawaban itu lebih menyembuhkan ejekan mereka, seperti Al-Baqarah 189 tentang bulan sabit. Maksudnya: hari pembalasan terjadi pada hari ketika kalian dibakar di neraka dan dikatakan \"rasakan fitnah kalian\". \"Fitn\" di sini berarti penyiksaan dan pembakaran; asalnya \"menguji\", seperti melelehkan emas di api untuk memisahkan logam lain; di sini kiasan untuk pembakaran yang keras."
 },
 {
 "t": "p",
-"x": "**Jual beli *araya*.** Ia mencontohkan: dalam *Al-Muwattha'* dari Zaid bin Tsabit dan Abu Hurairah, Nabi ﷺ memberi keringanan jual beli *araya* dengan taksiran. *Ariyyah* adalah pemilik kebun memberi buah beberapa pohon kurma kepada seseorang untuk satu musim. Bila pemilik kebun ingin membeli buah itu sebelum matang, boleh, dengan ditaksir (*kharsh*) dan dibayar kurma sejumlah itu saat panen, selama tidak lebih dari lima *wasaq*. Pembahasan fikih rincinya di luar fokus ini. Ini penuturan Ibnu Asyur, bukan fatwa."
+"x": "**\"Dzuqu fitnatakum\".** Perintah \"rasakan\" bermakna memberi hukuman yang menjerakan. \"Dzauq\" dipinjam untuk rasa yang kuat sebab lidah anggota paling peka. Penyandaran \"fitnah\" kepada \"kalian\" bisa berarti hukuman atas fitnah kalian; Ibnu 'Abbas: yakni pendustaan kalian ⚠️ *(riwayat itu hanya dirujuk lewat beliau)*. Beliau juga menyebut kemungkinan: mengingatkan mereka pada fitnah (penyiksaan) yang dulu mereka lakukan terhadap orang beriman seperti Bilal, Khabbab, 'Ammar, dan Sumayyah, dan ia menyebut Al-Buruj 10 sebagai ancaman serupa ⚠️ *(nama-nama korban itu penuturan beliau; belum saya cek)*. Menyebut amal untuk menamai balasannya sering dalam Al-Qur'an, misalnya Al-Waqi'ah 82."
 },
 {
 "t": "p",
-"x": "**\"Arus\" dan \"lalai\".** *Ghamrah* adalah genangan yang menenggelamkan; maknanya mengikuti apa yang disandarkan padanya, di sini kesibukan memusuhi Islam yang membuat mereka tak sempat merenungi dakwah. *Sahw* adalah lalai, tapi sebenarnya mereka tidak lalai: seruan Al-Qur'an terus mengetuk telinga mereka. Mereka berpaling seperti orang lalai (seperti \"orang-orang yang lalai dari shalatnya\", Al-Ma'un 5)."
-},
-{
-"t": "p",
-"x": "**Ayat 12–14.** Mereka bertanya mengejek, \"Kapan hari pembalasan?\" Maksudnya hari itu tidak akan terjadi. Jawabannya tidak menyebut tanggal, melainkan: itu pada hari mereka *dibakar (yuftanun)* di atas api. Ibnu Asyur menamai gaya ini *uslub hakim* (menjawab di luar yang diminta), seperti jawaban tentang bulan sabit di Al-Baqarah 189. *Fitnah* di sini berarti menyiksa dan membakar; asal katanya \"menguji\", seperti melelehkan emas di api untuk memisahkan campuran. Lalu dikatakan kepada mereka, \"Rasakanlah fitnah kalian!\" Perintah ini bermakna hukuman. Mencicipi dipakai untuk rasa yang kuat, karena lidah paling peka."
-},
-{
-"t": "p",
-"x": "**Fitnah kalian.** Bisa berarti azab yang pantas untuk mereka, atau balasan atas \"fitnah\" mereka. Ibnu Abbas menafsirkan: pendustaan kalian. Maknanya juga mengingatkan mereka bagaimana dulu mereka menyiksa orang beriman seperti Bilal, Khabbab, Ammar, dan Sumayyah (Ibnu Asyur menulis \"Syumaisah\"), seperti Al-Buruj 10. \"Inilah yang dulu kalian minta disegerakan.\" Mereka dulu meminta disegerakan karena menganggapnya mustahil (lihat Al-Mulk 25)."
+"x": "**\"Hadzal ladzi kuntum bihi tasta'jilun\".** Penunjuk \"ini\" merujuk pada sesuatu yang ada di depan mata mereka. Maksud \"tasta'jilun\": dahulu di dunia mereka meminta dipercepat, dan itu permintaan untuk menunjukkan bahwa hal itu mustahil, seperti Al-Mulk 25. Kalimat ini sambungan teguran untuk menghitung dosa-dosa mereka."
 }
 ],
-"notes": [
-"Contoh jual beli *araya* adalah penjelasan Ibnu Asyur tentang kata *kharsh*; saya ringkas, bukan fatwa. ⚠️ Nama-nama para sahabat yang disiksa dan hadits keringanan *araya* hanya ditandai, tidak diperiksa sanad atau matannya."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Adz-Dzariyat 15–19 — Ciri orang bertakwa: sedikit tidur, banyak istighfar, bagi hak yang lemah",
-"ref": "Adz-Dzariyat (page_id 9170–9174) · At-Tahrir wa at-Tanwir juz 26–27",
+"title": "Ayat 15–16 — Orang bertakwa di taman dan mata air, menerima apa yang Tuhan berikan",
+"ref": "Adz-Dzariyat (page_id 9170–9171) · At-Tahrir wa at-Tanwir juz 26–27",
 "ayat": [
 "إِنَّ الْمُتَّقِينَ فِي جَنَّاتٍ وَعُيُونٍ (15)",
-"آخِذِينَ مَا آتَاهُمْ رَبُّهُمْ إِنَّهُمْ كَانُوا قَبْلَ ذَلِكَ مُحْسِنِينَ (16)",
+"آخِذِينَ مَا آتَاهُمْ رَبُّهُمْ إِنَّهُمْ كَانُوا قَبْلَ ذَلِكَ مُحْسِنِينَ (16)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Kabar gembira setelah ancaman.** Menurut Ibnu Asyur, ayat ini sisipan yang menyandingkan keadaan orang beriman pada hari pembalasan dengan keadaan pendusta, sesuai kebiasaan Al-Qur'an: ancaman diikuti kabar gembira, ketakutan diikuti dorongan. \"Fi jannatin wa 'uyun\" serupa Ad-Dukhan 51–52. Kata \"jannat\" jamak karena orang bertakwa banyak; surga itu banyak dan beragam. Beliau menyebut hadits bahwa surga itu banyak dan Firdaus di antaranya ⚠️ *(hadits hanya dirujuk lewat beliau; belum saya cek)*. Bentuk tak tentu menunjukkan keagungan."
+},
+{
+"t": "p",
+"x": "**\"Akhidzina ma atahum rabbuhum\".** Mereka menerima dan rida dengan apa yang Allah berikan. Kata \"mengambil\" di sini memuat dua kiasan dan satu majaz, kata beliau: kiasan bahwa pemberian itu sempurna pada jenisnya, sampai semua orang yang berbeda selera sama-sama menganggapnya terbaik; dan makna harfiah serta majaz sekaligus, sebab sebagian pemberian bisa diambil tangan seperti buah, minuman, dan wewangian, sebagian tidak bisa diambil tangan seperti pemandangan indah, suara lembut, kemuliaan, dan rida Allah, dan yang terakhir ini lebih banyak. Itu perumpamaan yang mengandaikan hal tak terindra dengan yang terindra, seperti Al-Baqarah 63 dan Al-A'raf 145."
+},
+{
+"t": "p",
+"x": "**Hadits Abu Sa'id Al-Khudri.** Beliau menyebut riwayat bahwa Allah memanggil penghuni surga, mereka menjawab \"labbaika\", Dia bertanya apakah mereka rida, mereka menjawab bagaimana tidak rida padahal telah diberi yang tak diberikan kepada siapa pun, lalu Dia berfirman akan memberi yang lebih utama, yaitu rida-Ku, sehingga Dia tak murka kepada mereka selamanya ⚠️ *(hadits hanya dirujuk lewat beliau; belum saya cek)*."
+},
+{
+"t": "p",
+"x": "**Kata \"Rabb\" dan alasan balasan.** Menyebut Allah dengan \"Rabb\" yang disandarkan kepada mereka mengandung kekhususan kemuliaan dan isyarat bahwa sebabnya iman mereka kepada ketuhanan-Nya. \"Innahum kanu qabla dzalika muhsinin\" adalah alasan bagi ayat 15: itu balasan atas ihsan mereka, seperti \"rasakan fitnah kalian\" untuk musyrikin. \"Muhsinin\" ialah pelaku kebaikan, yaitu ketaatan. Kata \"sebelum itu\" merujuk pada nikmat yang disebut dan membesarkan nilainya, lalu dijelaskan ihsan mereka di ayat berikutnya: taat kepada Allah dan yakin pada janji-Nya sebelum melihatnya. Beliau menyebut ungkapan \"yang tak pernah dilihat mata dan didengar telinga\" ⚠️ *(kutipan hadits hanya dirujuk lewat beliau)*."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 17–19 — Sedikit tidur, istighfar di waktu sahur, dan hak bagi yang meminta dan yang tak meminta",
+"ref": "Adz-Dzariyat (page_id 9171–9174) · At-Tahrir wa at-Tanwir juz 26–27",
+"ayat": [
 "كَانُوا قَلِيلًا مِنَ اللَّيْلِ مَا يَهْجَعُونَ (17)",
 "وَبِالْأَسْحَارِ هُمْ يَسْتَغْفِرُونَ (18)",
 "وَفِي أَمْوَالِهِمْ حَقٌّ لِلسَّائِلِ وَالْمَحْرُومِ (19)"
@@ -166,41 +241,34 @@
 "blocks": [
 {
 "t": "p",
-"x": "**Pelipur setelah ancaman.** Seperti kebiasaan Al-Qur'an, peringatan diikuti kabar gembira. Ayat 15 mirip Ad-Dukhan 51–52. \"Jannat\" berbentuk jamak karena banyak, berbeda-beda; Ibnu Asyur menyebut sabda \"sungguh surga itu banyak, dan dia (yang disebut) di Firdaus\". ⚠️"
+"x": "**Tiga kebiasaan sebagai contoh ihsan.** Menurut Ibnu Asyur, ayat 17 menjadi pengganti ayat 16: tiga kebiasaan ini sebagian dari ihsan. Ia contoh ihsan terbesar karena mengorbankan dua hal yang paling berat bagi jiwa: pertama istirahat di saat paling dibutuhkan, yaitu malam, terlebih akhirnya; kedua harta, yang biasanya dijaga erat oleh jiwa. Empat amal itu (shalat malam, tidur sedikit, istighfar, memberi hak) menghimpun dua pokok: memperbaiki diri dan memperbaiki sesama. Shalat malam menyucikan batin dan mencari rida Allah; istighfar menyucikan lahir dengan ucapan baik; menjadikan hak bagi peminta memberi manfaat nyata kepada orang yang menampakkan kebutuhannya; dan hak bagi \"mahrum\" memberi manfaat kepada orang yang menahan diri dari menampakkan kebutuhan serta bersabar atas kesulitannya."
 },
 {
 "t": "p",
-"x": "**\"Menerima apa yang Tuhan mereka berikan.\"** *Akhidzin* berarti menerima dan rela. Ia menyebut tiga makna sekaligus: sindiran bahwa pemberian itu sempurna di mata semua orang; arti sebenarnya (menerima buah, minuman, wewangian dengan tangan); dan kiasan untuk yang tak tersentuh tangan (pemandangan, suara halus, kehormatan, ridha), yang lebih banyak. Ia membawa hadits Abu Sa'id Al-Khudri tentang Allah memanggil ahli surga, \"Apakah kalian ridha?\"... lalu menurunkan ridha-Nya sehingga tidak murka lagi selamanya. ⚠️ Disebutnya \"Tuhan mereka\" menunjukkan kekhususan bagi mereka: sebabnya adalah iman kepada ketuhanan Allah yang khusus bagi mereka."
+"x": "**Arti \"ma\" dan \"hujuk\".** Huruf \"ma\" dalam \"qalilan minal laili ma yahja'un\" tambahan untuk penegasan, bukan penafian; artinya mereka tidur sedikit dari malam. \"Hujuk\" ialah tidur ringan. Ayat ini sejalan dengan perintah Al-Muzzammil 2–4. Beliau menyebut hadits 'Abdullah bin 'Amr bin Al-'Ash bahwa Nabi ﷺ melarangnya terus qiyam malam sambil puasa siang, \"bangunlah dan tidurlah, sebab dirimu punya hak atasmu, keluargamu punya hak atasmu\" ⚠️ *(hadits hanya dirujuk lewat beliau; belum saya cek)*. Pelajaran praktisnya: ini keteladanan orang bertakwa, bukan dalil untuk meninggalkan tidur sama sekali; penuturan fikih beliau, bukan fatwa."
 },
 {
 "t": "p",
-"x": "**Sebab: \"mereka dahulu berbuat baik.\"** Ayat 17–19 merinci kebaikan itu, bagai contoh yang paling berat atas jiwa, yaitu dua hal: istirahat pada waktu paling butuh (malam, apalagi akhirnya), dan harta yang jiwa kikir terhadapnya. Di sana terkumpul pokok perbaikan diri dan perbaikan orang lain."
+"x": "**Lima keindahan susunan kalimat.** Beliau menyebut lima kekhasan balaghah. Pertama, \"kanu\" menunjukkan kebiasaan yang tetap. Kedua, beralih dari \"mereka shalat malam\" ke \"sedikit dari malam mereka tidur\", sebab menyebut tidur mengingatkan keadaan yang diinginkan jiwa lalu mereka lawan (cf. As-Sajdah 16). Ketiga, menyebut \"min al-lail\" untuk menggambarkan mereka meninggalkan tidur pada waktu yang mengajak tidur. Keempat, membatasi tidur dengan \"sedikit\" menunjukkan mereka tak menuntaskan tidur sepenuhnya; beliau mengatakan makna ini terlewat oleh Abu Qais bin Al-Aslat dalam baitnya (syair tidak saya salin). Kelima, melebih-lebihkan sedikitnya tidur mereka."
 },
 {
 "t": "p",
-"x": "**\"Sedikit dari malam yang mereka tidur.\"** *Ma* di sini tambahan penegas, bukan penafian. *Hujuu'* adalah tidur ringan. Ayat ini menandakan mereka tidur sedikit, mengikuti perintah kepada Nabi ﷺ di Al-Muzzammil 2–4. Ibnu Asyur menimbangnya dengan hadits Abdullah bin Amr yang diperingatkan agar tak memberatkan diri: \"Bangunlah dan tidurlah, karena dirimu punya hak atasmu, keluargamu punya hak atasmu.\" ⚠️ Ia menunjukkan keindahan susunan ayat: kata *kana* menandakan kebiasaan tetap; menyebut \"tidur\" mengingatkan keadaan yang diminati jiwa lalu mereka tinggalkan; \"dari malam\" menggambarkan agungnya mereka meninggalkan tidur pada waktunya; dan \"sedikit\" menunjukkan mereka tidak menuntaskan tidur. Ia menunjuk bahwa syair Abu Qais bin Al-Aslat tidak sampai ke nuansa itu; hanya dirujuk."
+"x": "**Istighfar di waktu sahur.** Sesudah itu, jika malam hampir berakhir mereka memohon ampun setelah tahajud yang mereka harapkan mendekatkan kepada rida Allah. Ini menunjukkan tidur mereka terjadi di tengah malam sebelum sahur; pada waktu sahur mereka bertahajud. Karena itu Ibnu 'Umar dan Mujahid menafsirkan istighfar dengan shalat di waktu sahur ⚠️ *(riwayat tafsir hanya dirujuk lewat beliau; belum saya cek)*; sejalan dengan Ali 'Imran 17. Bukan sekadar istighfar lisan di tempat tidur, sebab itu tak menampakkan kekhasan \"di waktu sahur\". \"Ashar\" ialah akhir malam, yaitu waktu rasa kantuk sering menang, sehingga shalat dan istighfar saat itu lebih mengagumkan. Bentuk jamak karena berulang tiap sahur. Menyebut \"bil-ashar\" lebih dulu menekankan perhatian pada waktu itu."
 },
 {
 "t": "p",
-"x": "**\"Di waktu sahur mereka beristighfar.\"** Sahur adalah akhir malam, saat kantuk paling kuat, sehingga shalat dan istighfar saat itu lebih mengagumkan. Ibnu Umar dan Mujahid menafsirkan istighfar dengan shalat di waktu sahur (mirip Ali Imran 17). Bentuk jamak \"sahur\" karena berulang tiap malam. Ibnu Asyur menjelaskan bahwa hanya \"di lisan\" saja bukan yang dimaksud, karena jika demikian tak ada gunanya mengaitkan dengan waktu sahur."
+"x": "**Hak bagi peminta dan \"mahrum\".** \"Haqq\" di sini ialah bagian yang mereka berikan. Disebut \"hak\" bisa karena Allah mewajibkan sedekah sekadar mampu sebelum zakat diwajibkan setelah hijrah, atau karena mereka mewajibkan hal itu atas diri sendiri hingga seperti hak. Dengan itu dipahami ucapan sebagian orang bahwa hak ini ialah zakat. \"As-sa'il\" ialah fakir yang menampakkan kefakirannya lalu meminta; \"al-mahrum\" fakir yang tak diberi karena orang mengira ia tak butuh sebab menjaga kehormatan diri, seperti Al-Baqarah 273. Beliau menyebut sabda Nabi ﷺ bahwa orang miskin bukan yang cukup dengan sesuap dua suap, melainkan yang tak punya kecukupan, malu, dan tak meminta-minta ⚠️ *(hadits hanya dirujuk lewat beliau; belum saya cek)*. Disebut \"mahrum\" itu majaz: akibat akhirnya sama dengan orang yang terhalang, agar hati iba dan orang mencarinya (serupa Al-Ma'arij)."
 },
 {
 "t": "p",
-"x": "**\"Pada harta mereka ada hak bagi peminta dan yang terhalang.\"** Hak itu bagian yang mereka beri. Disebut \"hak\" karena Allah sudah mewajibkan sedekah sebelum zakat difardhukan setelah hijrah (surat ini Makkiyah), atau karena mereka mewajibkannya atas diri sendiri. Dengan itu ia mengartikan pendapat bahwa \"hak\" adalah zakat. *Sa'il* adalah fakir yang menampakkan kebutuhan; *mahrum* adalah fakir yang menjaga kehormatan hingga orang mengira ia cukup (Al-Baqarah 273), dikaitkan dengan hadits \"orang miskin itu bukan yang ditolak sesuap dua suap...\" ⚠️ Kata \"mahrum\" majas: hampir sampai kepadanya rezeki tapi tak sampai. Tujuannya melunakkan hati dan mendorong orang mencari mereka."
-},
-{
-"t": "p",
-"x": "**Siapa \"mahrum\" itu.** Ibnu Athiyyah menilai perbedaan pendapat itu hanya contoh-contoh dari ulama salaf yang dijadikan pendapat oleh ulama kemudian. Al-Qurthubi menyebut sebelas pendapat; Ibnu Asyur menerima yang pas dengan konteks, menolak yang tidak (seperti tafsir \"anjing\"). Ia menukil Asy-Sya'bi, \"Aku sudah tujuh puluh tahun bertanya soal 'mahrum', dan tidak lebih tahu dari saat pertama.\" ⚠️"
+"x": "**Silang pendapat tentang \"mahrum\".** Ibnu 'Athiyyah menurut beliau menilai perbedaan itu hanyalah contoh-contoh dari salaf yang oleh ulama belakangan dijadikan pendapat; Al-Qurthubi menyebut sebelas, semuanya contoh makna terhalang, ada yang dekat dan ada yang ditolak, seperti penafsiran \"anjing\". Dari Asy-Sya'bi disebut ia berkata sudah tujuh puluh tahun bertanya dan belum lebih tahu ⚠️ *(riwayat ini hanya dirujuk lewat beliau; belum saya cek)*."
 }
 ],
-"notes": [
-"⚠️ Hadits Firdaus, Abu Sa'id (ridha), Abdullah bin Amr (jangan memberatkan diri), dan hadits \"orang miskin\" hanya ditandai sebagaimana dibawa Ibnu Asyur. Atsar Ibnu Umar, Mujahid, dan Asy-Sya'bi juga hanya ditandai.",
-"Hubungan hak dengan zakat adalah penuturan Ibnu Asyur, bukan fatwa. Syair Abu Qais bin Al-Aslat hanya dirujuk."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Adz-Dzariyat 20–21 — Tanda-tanda di bumi dan di dalam dirimu",
+"title": "Ayat 20–21 — Tanda-tanda di bumi, dan di dalam dirimu sendiri",
 "ref": "Adz-Dzariyat (page_id 9175–9177) · At-Tahrir wa at-Tanwir juz 26–27",
 "ayat": [
 "وَفِي الْأَرْضِ آيَاتٌ لِلْمُوقِنِينَ (20)",
@@ -209,24 +277,26 @@
 "blocks": [
 {
 "t": "p",
-"x": "**Dalil setelah sumpah.** Setelah memastikan kebangkitan dengan sumpah, Allah mendekatkannya dengan dalil, seperti Fushshilat 39 (bumi gersang dihidupkan oleh air). Maknanya: pada keadaan bumi yang terlihat ada tanda bagi *al-muuqinin* (orang-orang yang yakin): hal-hal yang menunjukkan adanya sesuatu setelah ketiadaan yang serupa, seperti tumbuhnya tanaman baru setelah yang lama kering. Dalilnya jelas dan berulang sehingga tidak disertai ajakan berpikir keras."
+"x": "**Dari sumpah ke dalil.** Menurut Ibnu Asyur, setelah menguatkan kepastian kebangkitan dengan sumpah, ayat 20 beralih mendekatkannya dengan dalil, untuk membatalkan anggapan mustahil dari mereka, seperti Fushshilat 39 (bumi gersang lalu hidup oleh air). Maksudnya: pada keadaan bumi yang kasat mata ada tanda-tanda bagi orang yang yakin, yaitu keadaan yang menunjukkan adanya sesuatu setelah ketiadaan yang serupa dan asalnya, misalnya tumbuh tanaman baru setelah yang lama kering menjadi serpihan. Dalil ini jelas dan berulang, tak perlu menyelam dalam berpikir, sehingga tak disertai ajakan merenung seperti pada ayat 21."
 },
 {
 "t": "p",
-"x": "**Tanda bumi juga menunjukkan keesaan.** Bagaimana bumi dihamparkan bagi manusia dan hewan, dibagi menjadi dataran, gunung, dan laut, serta tumbuhnya tumbuhan dan manfaatnya. Karena itu ayat ini tidak menyebut tanda itu menunjuk kepada apa. Dikhususkan \"bagi yang yakin\" karena merekalah yang memetik manfaat. Julukan ini juga pujian: ketajaman paham dan keadilan, karena banyak pengingkar kebenaran terdorong oleh keras kepala atau dengki."
+"x": "**Tanda yang lebih luas.** Keadaan bumi juga menunjukkan keesaan Allah dalam cara penciptaan dan penghamparannya bagi hewan dan manusia, pembagiannya menjadi dataran, gunung, dan laut, serta aturan tumbuhnya tanaman dan pohon beserta manfaatnya. Karena itu kata \"ayat\" tak diberi keterangan agar mencakup semuanya. Mendahulukan \"di bumi\" untuk perhatian dan penarik minat."
 },
 {
 "t": "p",
-"x": "**\"Dan pada dirimu sendiri, tidakkah kalian melihat?\"** Dibaca \"pada diri kalian ada tanda-tanda\", dan \"tidakkah kalian melihat\" adalah celaan. *Ibshar* adalah kiasan untuk merenung. Ibnu Asyur menunjuk: Allah menciptakan kalian dari air, bertahap-tahap; tiap tahap adalah penciptaan baru dari tiada. Isi pada anak tidak ada saat masih janin, isi pada orang dewasa tidak ada saat masih anak. Maka mengakhiri penciptaan setelah mati serupa dengan itu. Penciptaan yang menakjubkan itu juga menunjukkan keesaan Pencipta: akal, bicara, ilham bahasa, indra, peredaran darah, tersusunnya organ utama, sendi, otot, saraf, dan nadi. Ia menyebut jika kaku mendominasi datang kelemahan, jika lunak mendominasi datang kematian."
+"x": "**Mengapa \"orang yang yakin\".** Tanda itu dikhususkan bagi \"muqinin\" karena merekalah yang mengambil manfaat sehingga yakin akan kebangkitan. Memilih sebutan \"orang yang yakin\" menandakan mereka dikenal dengan keyakinan; pujian ini mencakup tajamnya pemahaman, sebab yakin lahir dari dalil yang berupa penalaran, dan juga sikap adil serta tak keras kepala, karena kebanyakan pengingkar kebenaran terdorong oleh keras kepala atau iri terhadap orang yang mereka kira akan mengancam kepentingan mereka."
+},
+{
+"t": "p",
+"x": "**\"Wa fi anfusikum afala tubshirun\".** Ayat 21 disambung kepada \"di bumi\": di dalam diri kalian pun ada tanda-tanda. Sapaannya kepada musyrikin dan pertanyaannya bernada pengingkaran; \"melihat\" dipinjam untuk merenung. Beliau mengajak berpikir: bagaimana Allah menciptakan kita dari air, melalui tahap demi tahap; setiap tahap menghadirkan ciptaan yang sebelumnya tak ada. Yang ada pada bayi tak ada pada janin; yang ada pada orang dewasa tak ada pada anak-anak; maka menghidupkan setelah mati sejalan dengan itu. Penciptaan ini sekaligus menunjukkan hanya Allah yang berhak disembah, sebab tak ada yang sanggup menciptakan manusia selain-Nya: akal, ucapan, ilham berbahasa, pancaindra, peredaran darah, kerja sama organ utama, sendi, otot, saraf, dan urat, yang tak boleh terlalu kaku atau terlalu lemas ⚠️ *(uraian fisiologi ini penuturan beliau sebagai renungan; klaim ilmiah \"perlu dicek\")*."
 }
 ],
-"notes": [
-"Uraian Ibnu Asyur tentang tubuh manusia ditulis dengan istilah zamannya; saya ringkas dan tidak menilai kecocokannya dengan ilmu kedokteran sekarang."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Adz-Dzariyat 22–23 — Rezeki di langit, dan sumpah: \"sepasti kalian bicara\"",
+"title": "Ayat 22–23 — Rezekimu ada di langit, dan sumpah: pasti benar, seperti kalian bisa bicara",
 "ref": "Adz-Dzariyat (page_id 9177–9179) · At-Tahrir wa at-Tanwir juz 26–27",
 "ayat": [
 "وَفِي السَّمَاءِ رِزْقُكُمْ وَمَا تُوعَدُونَ (22)",
@@ -235,30 +305,96 @@
 "blocks": [
 {
 "t": "p",
-"x": "**Ayat 22.** \"Di langit ada rezeki kalian dan apa yang dijanjikan kepada kalian.\" Setelah dalil bumi dan diri manusia, ayat ini beralih ke langit, sebagai pengantar sumpah di ayat 23 dan karena langit membawa tanda hujan yang menghidupkan bumi kering. Ibnu Asyur membaca \"rezeki\" sebagai hujan: dalil sekaligus nikmat (qiyas tamtsil pada tumbuhan). \"Langit\" di sini adalah lapisan udara."
+"x": "**Dalil dari langit.** Menurut Ibnu Asyur, setelah menyebut dalil bumi dan dalil diri yang termasuk bagian bumi, ayat 22 menyebut langit karena kecocokan, sekaligus menjadi pembuka untuk sumpah ayat 23 \"demi Tuhan langit dan bumi\". Di langit ada tanda hujan yang dengannya bumi menumbuhkan tanaman setelah kering. Disebut \"rezeki\" sebagai ganti \"hujan\" untuk menyisipkan nikmat dalam dalil: dalilnya ialah hujan menghidupkan bumi yang mati, dan ini perbandingan dengan tumbuhan. Maka \"rezeki\" ialah hujan yang dibawa awan; \"langit\" di sini lapisan atmosfer ⚠️ *(pemaknaan \"langit\" sebagai lapisan atmosfer adalah pemahaman beliau; perlu dicek)*."
 },
 {
 "t": "p",
-"x": "**\"Dan apa yang dijanjikan.\"** Disisipkan di antara dalil sebagai nasihat menyeluruh: ancaman atas kemusyrikan dan janji atas iman. Bentuk *tu'adun* bisa dari *wa'd* (janji) atau *i'ad* (ancaman), jadi cocok untuk kabar gembira dan peringatan sekaligus. Ibnu Asyur menyebut ini salah satu kekhasan kemukjizatan Al-Qur'an. Maksud \"di langit\": pasti dalam pengetahuan para malaikat yang mengaturnya, atau tempat terjadinya (surga atau neraka, jika keduanya sudah ada sebelum kiamat). Ia menyebut perbedaan itu tak perlu dibahas. Bisa juga isyarat bahwa ancaman datang dari arah langit, seperti Ad-Dukhan 10–11."
+"x": "**\"Wa ma tu'adun\".** Sambungan ini disisipkan di antara dalil kebangkitan untuk nasihat yang mencakup ancaman atas kemusyrikan dan janji bagi yang beriman, agar nasihat segera disampaikan saat peluangnya terbuka. Bentuk \"tu'adun\" dipilih karena itu keistimewaan mukjizat Al-Qur'an: ia bisa dari \"wa'd\" (janji) dan bisa dari \"i'ad\" (ancaman), sehingga memuat kabar gembira sekaligus peringatan."
 },
 {
 "t": "p",
-"x": "**Ayat 23.** \"Maka demi Tuhan langit dan bumi, sungguh itu benar, sebagaimana kalian bisa berbicara.\" Sumpah kedua ini mengunci sumpah pembuka. Nama \"langit dan bumi\" disebut terang untuk menanamkan kegentaran. Perumpamaannya: kebenaran yang dijanjikan sama pastinya dengan kenyataan bahwa kalian berbicara, seperti ungkapan \"sebagaimana kemarin sebelum hari ini\". Jumhur membaca *mitsla* dengan nashab; Hamzah, Al-Kisa'i, Abu Bakr dari Ashim, dan Khalaf dengan rafa'. Kata kerja masa kini dalam \"berbicara\" menggambarkan bicara yang selalu terjadi dan terindra, lebih kuat sebagai perumpamaan. Ibnu Asyur mengutip bait Zuhair (hanya dirujuk)."
+"x": "**Di mana letak yang dijanjikan?** Beliau menyebut dua kemungkinan makna \"di langit\": bahwa hal itu pasti dalam pengetahuan penghuni langit, yakni malaikat yang ditugasi mengaturnya; atau tempat terjadinya di langit, yaitu surga atau neraka, dengan dasar keduanya sudah ada sebelum kiamat, dan dalam hal itu ada perbedaan pendapat yang tak perlu dibahas. Ada pula isyarat bahwa yang diancamkan datang dari arah langit, seperti Ad-Dukhan 10–11, dan asap itu berada di lapisan atmosfer."
+},
+{
+"t": "p",
+"x": "**Ayat 23: sumpah kedua.** Setelah sumpah pembuka, ayat ini menambah penegasan dengan bersumpah demi Pencipta langit dan bumi bahwa yang dijanjikan itu benar. Nama langit dan bumi disebut terang (bukan kata ganti) untuk menanamkan wibawa kebesaran Tuhan. \"Innahu\" kembali ke \"ma tu'adun\" (ayat 22), dan ini mengembalikan akhir kalimat kepada pembukaannya, yaitu ayat 5, lalu tujuan selesai."
+},
+{
+"t": "p",
+"x": "**\"Mitsla ma annakum tanthiqun\".** Menurut Ibnu Asyur, ini menambah penegasan dengan menyerupakan kepastiannya pada sesuatu yang diketahui seperti keharusan, yaitu bahwa kalian benar-benar berbicara. Seperti ungkapan Arab \"sebagaimana sebelum hari ini ada kemarin\" (syair Zuhair tidak saya salin). \"Tanthiqun\" memakai bentuk kini, berarti ucapan yang terus diperbarui dan dirasakan, jadi lebih kuat. Bacaan: jumhur membaca \"mitsla\" dengan nashab sebagai sifat bagi keadaan yang dibuang; Hamzah, Al-Kisa'i, Abu Bakr dari 'Ashim, dan Khalaf membacanya dengan rafa' sebagai sifat bagi \"haqq\" ⚠️ *(rincian qira'at hanya dirujuk lewat beliau; belum saya cek)*."
 }
 ],
-"notes": [
-"Pembahasan nahwu (nashab dan rafa' *mitsla*) dan qira'at diringkas. Pendapat tentang \"di langit\" sebagai surga atau neraka yang sudah ada saya sebut tanpa memilih, mengikuti Ibnu Asyur."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Adz-Dzariyat 24–30 — Tamu Ibrahim yang dimuliakan, kabar gembira bagi yang mandul",
-"ref": "Adz-Dzariyat (page_id 9179–9184) · At-Tahrir wa at-Tanwir juz 26–27",
+"title": "Ayat 24–25 — Tamu Ibrahim yang dimuliakan",
+"ref": "Adz-Dzariyat (page_id 9179–9181) · At-Tahrir wa at-Tanwir juz 26–27",
 "ayat": [
 "هَلْ أَتَاكَ حَدِيثُ ضَيْفِ إِبْرَاهِيمَ الْمُكْرَمِينَ (24)",
-"إِذْ دَخَلُوا عَلَيْهِ فَقَالُوا سَلَامًا قَالَ سَلَامٌ قَوْمٌ مُنْكَرُونَ (25)",
+"إِذْ دَخَلُوا عَلَيْهِ فَقَالُوا سَلَامًا قَالَ سَلَامٌ قَوْمٌ مُنْكَرُونَ (25)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Pindah ke pelajaran dari umat terdahulu.** Menurut Ibnu Asyur, ayat 24 berpindah dari peringatan, nasihat, dan dalil kepada pelajaran dari keadaan umat lalu yang sama dengan musyrikin: kafir dan mendustakan rasul. Gaya bicara berubah dari menghadapi mereka langsung menjadi sindiran, dengan kisah Ibrahim sebagai pembuka menuju inti, yakni yang menimpa kaum Luth saat mereka mendustakan rasul mereka. Inti itu dimulai dari \"Qala fa ma khathbukum ayyuhal-mursalun\" (ayat 31)."
+},
+{
+"t": "p",
+"x": "**Mengapa kaum Luth disebut lebih dulu.** Beliau menyebut urutan lazim Al-Qur'an: kaum Nuh, 'Ad, Tsamud, lalu Luth. Di sini lain karena musyrikin baru saja digambarkan \"dalam kelalaian yang menenggelamkan\", mirip kaum Luth yang \"dalam mabuk mereka bingung\" (Al-Hijr 72); azab kaum Luth berupa batu dari langit seperti hujan (Al-Furqan 40, Hud 82). Kisah kedatangan malaikat kepada Ibrahim dan istrinya juga pelajaran bahwa kebangkitan mungkin: kabar anak setelah putus asa melahirkan seperti hidup setelah mati."
+},
+{
+"t": "p",
+"x": "**Menghibur Nabi.** Karena sapaan \"Apakah telah sampai kepadamu\" ditujukan kepada Nabi ﷺ, tujuan pokoknya menghibur beliau atas pendustaan kaumnya; menyertainya sindiran bagi pendengar bahwa mereka akan menghadapi azab serupa karena sebab yang sama. Ungkapan itu lazim membuka kabar besar (cf. Shad 21)."
+},
+{
+"t": "p",
+"x": "**\"Dhaif\" dan siapa mereka.** \"Dhaif\" satu kata untuk satu atau banyak, asalnya mashdar dari \"dhafa\" yang berarti condong; dipakai bagi yang singgah. Di sini ia nama kumpulan, karena itu disifati \"al-mukramin\". Yang dimaksud malaikat yang ditampakkan Allah kepada Ibrahim ﵇, lalu mereka memberi tahu bahwa mereka utusan untuk menimpakan azab kepada kaum Luth. Disebut tamu karena datang berwujud tamu, seperti dua malaikat yang datang kepada Dawud disebut \"khashm\" (Shad 21). Dalam Kitab Kejadian Taurat dikatakan mereka tiga; dari Ibnu 'Abbas: Jibril, Mikail, dan Israfil; dari 'Atha': Jibril dan Mikail bersama satu malaikat lain ⚠️ *(riwayat jumlah dan nama ini hanya dirujuk lewat beliau; belum saya cek)*. Beliau menduga tiga karena kebiasaan rombongan musafir minimal tiga, dengan hadits \"satu itu setan, dua itu dua setan, tiga itu rombongan\" yang diriwayatkan Al-Hakim dan disebut sanadnya sahih ⚠️ *(penilaian itu penilaian Al-Hakim sebagaimana dikutip beliau; belum saya cek)*; atau karena azab itu beraneka jenis dan tiap jenis dipegang satu malaikat. Itu dugaan beliau."
+},
+{
+"t": "p",
+"x": "**\"Al-mukramin\".** Ungkapan bermakna ganda: seakan karena Ibrahim memuliakan mereka (beliau perintis tradisi menjamu tamu), padahal yang dimaksud Allah memuliakan mereka dengan derajat tinggi, sebab malaikat itu dekat di sisi-Nya (Al-Anbiya' 26, Al-Infithar 11)."
+},
+{
+"t": "p",
+"x": "**Salam dan \"qawmun munkarun\".** Mereka berkata \"salaman\", Ibrahim menjawab \"salamun\" (kisah serupa di Hud). Jumhur membaca \"salamun\"; Hamzah dan Al-Kisa'i membaca \"silmun\" ⚠️ *(qira'at hanya dirujuk lewat beliau)*. \"Qawmun munkarun\" ucapan Ibrahim; menurut beliau diucapkan pelan, sebab tak pantas menyatakannya terang kepada tamu: \"kalian kaum yang tak kukenal\". \"Munkar\" di sini orang yang keadaannya tak dikenal dan dikhawatirkan menyimpan niat buruk (cf. Hud 70; bait Al-A'sya tidak saya salin)."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 26–27 — Ibrahim menyingkir ke keluarganya dan membawa anak sapi gemuk",
+"ref": "Adz-Dzariyat (page_id 9181–9183) · At-Tahrir wa at-Tanwir juz 26–27",
+"ayat": [
 "فَرَاغَ إِلَى أَهْلِهِ فَجَاءَ بِعِجْلٍ سَمِينٍ (26)",
-"فَقَرَّبَهُ إِلَيْهِمْ قَالَ أَلَا تَأْكُلُونَ (27)",
+"فَقَرَّبَهُ إِلَيْهِمْ قَالَ أَلَا تَأْكُلُونَ (27)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**\"Faragha\".** Menurut Ibnu Asyur, \"raugh\" ialah menyimpang ke satu sisi saat berjalan, seperti gerak rubah: Ibrahim menyingkir dari tempat para tamu ke rumahnya. Abu 'Ubaid Al-Qasim bin Sallam menambahkan syarat: menyimpang sambil menyembunyikan maksudnya; diikuti Ar-Raghib, Az-Zamakhsyari, dan Ibnu 'Athiyyah. Dari situ Az-Zamakhsyari mengambil pelajaran halus: Ibrahim menyembunyikan kepergiannya agar tamu tak merasa dirinya hendak menyiapkan jamuan lalu mencegahnya. Beliau menyebut Taurat mengatakan Ibrahim duduk di depan pintu kemahnya di bawah pohon dan menurunkan tamu di bawah pohon itu, dan rumah Ibrahim berada di tempat bernama Bulut-Mamre di tanah Hebron ⚠️ *(keterangan Taurat dan tempat ini hanya dirujuk lewat beliau; belum saya cek)*."
+},
+{
+"t": "p",
+"x": "**Anak sapi yang gemuk.** Di sini disifati \"gemuk\", di Hud disifati \"hanidz\" (panggang), jadi anak sapi gemuk yang dipanggang lalu dihidangkan; memanggang adalah masakan tercepat orang pedalaman (beliau mengutip bait Imru'ul Qais; syair tidak saya salin)."
+},
+{
+"t": "p",
+"x": "**\"Faqarrabahu ilaihim\".** Ia menaruhnya dekat mereka, tak memindahkan mereka dari tempat duduk; itu kesempurnaan memuliakan tamu, berbeda dengan peminta yang dipanggil ke tempat makanan (beliau mengutip bait Al-Farazdaq; syair tidak saya salin). Huruf \"fa\" yang berurutan pada \"faragha, faja'a, faqarraba\" menunjukkan semuanya cepat, dan bersegera menjamu bagian dari kemurahan hati; pepatah \"sebaik-baik kebaikan ialah yang disegerakan\"."
+},
+{
+"t": "p",
+"x": "**\"Ala ta'kulun\".** Menurut beliau \"ala\" satu kata, huruf penawaran, bukan hamzah tanya ditambah \"la\" penafi. Menawari tamu setelah menaruh hidangan menambah penghormatan dengan menunjukkan perhatian pada kebaikannya. Fuqaha menganggap itu izin dalam undangan walimah, berbeda dari sekadar adanya hidangan atau hamparan makan yang mungkin disiapkan bagi orang lain. Itu penuturan beliau tentang fikih, bukan fatwa."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 28–30 — Takut, kabar gembira seorang anak, dan istri yang menepuk wajahnya",
+"ref": "Adz-Dzariyat (page_id 9183–9184) · At-Tahrir wa at-Tanwir juz 26–27",
+"ayat": [
 "فَأَوْجَسَ مِنْهُمْ خِيفَةً قَالُوا لَا تَخَفْ وَبَشَّرُوهُ بِغُلَامٍ عَلِيمٍ (28)",
 "فَأَقْبَلَتِ امْرَأَتُهُ فِي صَرَّةٍ فَصَكَّتْ وَجْهَهَا وَقَالَتْ عَجُوزٌ عَقِيمٌ (29)",
 "قَالُوا كَذَلِكِ قَالَ رَبُّكِ إِنَّهُ هُوَ الْحَكِيمُ الْعَلِيمُ (30)"
@@ -266,43 +402,58 @@
 "blocks": [
 {
 "t": "p",
-"x": "**Peralihan.** Setelah peringatan dan dalil, surat beralih ke pelajaran dari umat terdahulu yang sama kafirnya. Gaya bicara berubah dari menghadapkan peringatan kepada sindiran. Kisah Ibrahim jadi pengantar tujuan pokok: apa yang menimpa kaum Luth. Kisah Luth disebut pertama karena kaum musyrik tadi digambarkan \"lalai dalam arus\" (seperti kaum Luth, Al-Hijr 72), dan azab mereka berupa batu dari langit seperti hujan. Dalam kisah ini ada pula pelajaran kebangkitan: kabar anak bagi yang putus asa melahirkan, seperti kebangkitan setelah mati."
+"x": "**Takut karena mereka tak makan.** Menurut Ibnu Asyur, huruf \"fa\" pada \"fa awjasa minhum khifah\" menyiratkan kalimat yang dibuang: \"mereka tak makan, maka ia merasa takut\", sebagaimana Hud 70 menyebut tangan mereka tak menjangkau hidangan. \"Awjasa\" berarti merasakan di hati tanpa menampakkan. Para tamu berkata \"jangan takut\" karena tahu isi hatinya dari raut wajahnya."
 },
 {
 "t": "p",
-"x": "**\"Sudahkah sampai kepadamu kisah tamu Ibrahim yang dimuliakan?\"** Pertanyaan ini pembuka kabar penting. Sapaan kepada Nabi ﷺ menegaskan tujuan utamanya: menghibur beliau atas pendustaan kaumnya. *Dhaif* satu kata untuk satu atau banyak (asalnya *mashdar*). Yang dimaksud para malaikat yang tampak bagi Ibrahim dan mengabarkan bahwa mereka diutus untuk mengazab kaum Luth; disebut tamu karena penampilan mereka. Menurut Taurat (Kitab Kejadian) mereka tiga. Ibnu Abbas: Jibril, Mikail, Israfil. 'Atha': Jibril, Mikail, dan satu malaikat lain. Ibnu Asyur menduga tiga orang karena kebiasaan musafir tidak kurang dari tiga, dan menyebut hadits \"yang satu setan, dua setan, tiga rombongan\" yang diriwayatkan Al-Hakim. ⚠️ Mereka disebut \"dimuliakan\" karena kedudukan malaikat di sisi Allah (Al-Anbiya' 26), meski juga mengisyaratkan Ibrahim memuliakan mereka; ia perintis tradisi menjamu tamu."
+"x": "**Siapa anak dan siapa istri.** Anak yang dikabarkan ialah Ishaq, putra Sarah, sebab dialah yang disebut dalam kisah ini di Taurat; disifati \"'alim\". Adapun yang dikabarkan di Ash-Shaffat 101 ialah Isma'il dan disifati \"halim\". Maka istri di sini Sarah yang melahirkan setelah putus asa, sedangkan Hajar masih muda saat melahirkan ⚠️ *(identitas anak dan istri ini penentuan beliau; para mufassir berbeda pendapat, perlu dicek)*. Ia datang \"dalam seruan\" dan menepuk wajahnya, adat perempuan kala itu saat heran, mirip meletakkan tangan di mulut (Ibrahim 9). Beliau menyebut Al-Muwaththa': Malik berkata tak mengapa perempuan hadir bersama suami dan tamunya dan makan bersama mereka ⚠️ *(rujukan ini hanya lewat beliau; penuturan fikih beliau, bukan fatwa)*."
 },
 {
 "t": "p",
-"x": "**Salam dan \"kaum yang tak dikenal\".** Mereka mengucap *salaman*, ia menjawab *salamun* (Hamzah dan Al-Kisa'i: *silmun*). \"Kaum yang tidak dikenal\" diucapkan Ibrahim pelan, karena tak patut terang-terangan di hadapan tamu. *Munkar* di sini: keadaan yang dikhawatirkan menyembunyikan niat buruk (Hud 70)."
+"x": "**\"Ajuzun 'aqim\".** Maksudnya: \"aku perempuan tua yang mandul\". \"'Ajuz\" dari lemah (\"'ajz\"); \"'aqim\" dari \"'aqamaha Allah\", Allah menjadikannya tak bisa hamil, dan Sarah memang tak pernah hamil."
 },
 {
 "t": "p",
-"x": "**Menjamu dengan cepat.** *Fa-raagha* berarti bergeser diam-diam menuju keluarganya. Abu Ubaid, Ar-Raghib, Az-Zamakhsyari, dan Ibnu Athiyyah: bergeser dengan menyembunyikan maksud. Az-Zamakhsyari menarik hikmah: itu etika menjamu, agar tamu tak merasa merepotkan lalu melarang. Ibnu Asyur menyebut ini pemahaman yang halus. Anak sapi yang \"gemuk\" di sini sama dengan \"panggang\" di Hud; memanggang paling cepat bagi orang badui. Ia menyebut bait Imru'ul Qais dan Al-Farazdaq sebagai contoh; hanya dirujuk. *Fa-qarrabahu*: menaruhnya dekat mereka, tidak memindahkan tamu: kesempurnaan memuliakan. Rangkaian huruf *fa* menunjukkan kecepatan, \"sebaik-baik kebaikan adalah yang disegerakan\"."
-},
-{
-"t": "p",
-"x": "**\"Tidakkah kalian makan?\"** *Ala* di sini kata satu, penawaran. Menawarkan setelah menaruh makanan menambah penghormatan. Ibnu Asyur mencatat para fuqaha menganggap tawaran itu sebagai izin dalam undangan jamuan, berbeda dengan sekadar adanya hidangan yang mungkin disiapkan bagi orang lain. Ini penuturan Ibnu Asyur, bukan fatwa. Karena mereka tak makan, Ibrahim merasa takut dalam hati (*awjasa*) dan menyembunyikannya; malaikat berkata \"jangan takut\" karena tahu dari wajahnya (Hud 70)."
-},
-{
-"t": "p",
-"x": "**Kabar anak.** \"Anak yang berilmu\" adalah Ishaq (putra Sarah), yang dikabarkan dalam kisah ini menurut Taurat. Ibnu Asyur menyebut yang di Ash-Shaffat 101 adalah Ismail, disifati \"halim\" (sabar). Sarah menghadap, \"dalam teriakan\" (*sharrah*), \"menampar wajahnya\" (kebiasaan perempuan kala heran), dan berkata, \"Aku perempuan tua yang mandul.\" Ibnu Asyur menyebut Sarah belum pernah hamil. Malaikat menjawab, \"Demikianlah Tuhanmu berfirman,\" yaitu kami menyampaikan apa yang diperintahkan; \"Dialah Maha Bijaksana lagi Maha Mengetahui\", maka tak pantas kau heran. Ia mencatat dalam *Al-Muwattha'* Malik berpendapat tidak mengapa perempuan hadir bersama suami dan tamunya serta makan bersama mereka. Ini penuturan Ibnu Asyur."
+"x": "**Jawaban malaikat.** \"Kadzalika qala rabbuki\": begitulah Tuhanmu berfirman, kami hanya menyampaikan perintah. \"Innahu huwal-hakimul-'alim\" alasan atas itu: Allah menepati janji, tak ada tempat untuk heran, sebab Dia Mahabijak mengatur kejadian dan Mahatahu keadaan lemah dan mandulnya. Percakapan serupa terjadi dengan Ibrahim sendiri di Al-Hijr; di sini dituturkan dengan Sarah dan di sana dengan Ibrahim, padahal keadaannya satu (cf. Hud 72)."
 }
 ],
-"notes": [
-"⚠️ Hadits \"satu setan, dua setan, tiga rombongan\" (Al-Hakim) hanya saya tandai; saya tidak menilai kedudukannya. Atsar Ibnu Abbas dan 'Atha' tentang nama malaikat juga hanya ditandai. Rincian dari Taurat disebut Ibnu Asyur sebagai pembanding, bukan sumber hukum.",
-"Syair Imru'ul Qais, Al-Farazdaq, Al-A'sya hanya dirujuk. Sebutan \"belum pernah hamil\" adalah ucapan Ibnu Asyur tentang Sarah."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Adz-Dzariyat 31–37 — Kaum yang melampaui batas dan batu dari tanah liat",
-"ref": "Adz-Dzariyat (page_id 9185–9189) · At-Tahrir wa at-Tanwir juz 26–27",
+"title": "Ayat 31–34 — Apa urusan kalian, wahai para utusan? Batu dari tanah liat bagi yang melampaui batas",
+"ref": "Adz-Dzariyat (page_id 9185–9187) · At-Tahrir wa at-Tanwir juz 26–27",
 "ayat": [
 "قَالَ فَمَا خَطْبُكُمْ أَيُّهَا الْمُرْسَلُونَ (31)",
 "قَالُوا إِنَّا أُرْسِلْنَا إِلَى قَوْمٍ مُجْرِمِينَ (32)",
 "لِنُرْسِلَ عَلَيْهِمْ حِجَارَةً مِنْ طِينٍ (33)",
-"مُسَوَّمَةً عِنْدَ رَبِّكَ لِلْمُسْرِفِينَ (34)",
+"مُسَوَّمَةً عِنْدَ رَبِّكَ لِلْمُسْرِفِينَ (34)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Mengapa Ibrahim bertanya.** Menurut Ibnu Asyur, dari percakapan tadi Ibrahim tahu mereka malaikat utusan Allah. Ia bertanya perkara apa yang membuat mereka diutus, dan baru bertanya setelah menjamu mereka, sesuai adab tamu: tamu tak ditanya tujuannya sampai ia bersiap pergi, agar ia tak mengira tuan rumah bosan. Dan walau mereka telah memberi kabar besar, belum tentu itu satu-satunya tujuan. Ia juga paham dengan ilmu kenabian bahwa turunnya malaikat ke bumi dalam rupa seperti itu tak mungkin sekadar kabar anak, karena kabar itu bisa datang lewat wahyu (cf. Al-Hijr 8)."
+},
+{
+"t": "p",
+"x": "**\"Khathb\" dan \"al-mursalun\".** \"Khathb\" berarti peristiwa besar dan urusan penting. Ia menyapa \"wahai para utusan\" karena hanya sifat itu yang ia tahu; \"mursalun\" termasuk sifat malaikat (cf. Al-Mursalat 1 menurut salah satu tafsir)."
+},
+{
+"t": "p",
+"x": "**Kaum yang berdosa.** Yang dimaksud \"kaum mujrimin\" ialah penduduk Sodom dan Amurah, yaitu kaum Luth (kisahnya di Al-A'raf dan Hud). \"Irsal\" pada \"linursila 'alaihim\" dipakai majaz untuk melempar, seperti \"ia melepas panahnya\"; setelah batu itu dinaikkan ke udara lalu dilepas, karena itu disebut hujan di beberapa ayat. Ada permainan kata antara \"ursilna\" dan \"linursila\" yang berbeda makna."
+},
+{
+"t": "p",
+"x": "**Batu dari tanah liat dan bertanda.** Menurut beliau, maksud \"dari tanah liat\" ialah asalnya tanah liat yang mengeras oleh panas api, yaitu batu gunung berapi belerang yang dilontarkan bumi dari arah yang kini menjadi danau yang disebut Danau Luth, dinaikkan oleh hukum ilahi berupa tekanan ke udara lalu jatuh di desa-desa kaum Luth, atas perintah penciptaan lewat kekuatan malaikat ⚠️ *(penjelasan geologis ini penafsiran beliau, bukan keterangan ayat; perlu dicek)*. \"Musawwamah\" bertanda dengan warna-warna yang menunjukkan ia bukan batu biasa; \"di sisi Tuhanmu\" berarti tanda-tandanya dari ciptaan Allah. \"Al-musrifun\" ialah yang berlebihan dalam maksiat, yakni kekafiran mereka dan merajalelanya perbuatan keji; kata ganti diganti sebutan terang untuk mencatat keterlaluan mereka. Ini penuturan tafsir tentang azab umat terdahulu, bukan seruan kekerasan."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 35–37 — Orang beriman diselamatkan, dan yang tertinggal menjadi pelajaran",
+"ref": "Adz-Dzariyat (page_id 9187–9189) · At-Tahrir wa at-Tanwir juz 26–27",
+"ayat": [
 "فَأَخْرَجْنَا مَنْ كَانَ فِيهَا مِنَ الْمُؤْمِنِينَ (35)",
 "فَمَا وَجَدْنَا فِيهَا غَيْرَ بَيْتٍ مِنَ الْمُسْلِمِينَ (36)",
 "وَتَرَكْنَا فِيهَا آيَةً لِلَّذِينَ يَخَافُونَ الْعَذَابَ الْأَلِيمَ (37)"
@@ -310,102 +461,210 @@
 "blocks": [
 {
 "t": "p",
-"x": "**Pertanyaan Ibrahim.** Ibrahim tahu mereka malaikat, lalu bertanya, \"Apa urusan penting kalian, wahai para utusan?\" Ia bertanya setelah menjamu, sesuai adab: tamu tak ditanya tujuannya sebelum bersiap pergi, agar tak terkesan bosan menerima. Ia juga tahu malaikat tak turun dalam rupa itu hanya untuk kabar anak, sebab itu bisa dengan wahyu (Al-Hijr 8). *Khatb* adalah urusan besar. Mereka menjawab, \"Kami diutus kepada kaum yang berdosa,\" yaitu penduduk Sadum dan Amurah, kaum Luth."
+"x": "**Penutup kisah.** Menurut Ibnu Asyur, ayat 35–37 bukan ucapan malaikat, melainkan penutup kisah percakapan malaikat dengan Ibrahim. \"Fa akhrajna\" menyiratkan kalimat dibuang yang disebut di Hud: datangnya malaikat kepada Luth dan apa yang terjadi antara dia dan kaumnya, jadi: mereka tiba di desa Luth, Kami perintahkan mengeluarkan orang beriman, mereka pun mengeluarkan. Menyandarkan pengeluaran kepada Allah karena Dia yang memerintahkan malaikat menyampaikannya dan karena Dia memudahkannya, dengan menunda turunnya batu sampai orang beriman keluar, yaitu Luth dan keluarganya kecuali istrinya."
 },
 {
 "t": "p",
-"x": "**\"Batu dari tanah liat.\"** Mengutus (*irsal*) di sini majas: melempar, seperti melepas panah. Batu-batu itu mulanya tanah liat yang mengeras terbakar. Ibnu Asyur menggambarkannya sebagai batu vulkanik berbelerang yang dilontarkan bumi dari tempat yang kini menjadi \"Danau Luth\", lalu terdorong ke udara oleh hukum Ilahi, dan menimpa kota mereka, dengan perintah penciptaan lewat kekuatan malaikat. Ini penjelasan Ibnu Asyur, bukan nash. Batu itu *musawwamah*: bertanda warna yang menunjukkan ia bukan batu biasa; \"di sisi Tuhanmu\" artinya tandanya atas penciptaan-Nya. *Musrifin*: yang melampaui batas dalam maksiat, kekafiran, dan kekejian yang merajalela."
+"x": "**Mukminin dan muslimin.** Mereka disebut \"mukminin\" untuk memberi isyarat bahwa imanlah sebab selamat mereka, dan disebut \"muslimin\" karena mereka keluarga seorang nabi sedangkan iman para nabi adalah Islam (Al-Baqarah 132). Beliau memperhatikan bahwa tidak disebut \"Luth dan keluarganya\" agar kemuliaan iman dan Islam ditonjolkan: mereka selamat karena beriman kepada ajaran rasul mereka, bukan karena keluarga Luth; mereka keluarga Luth hanya karena sifat iman terbatas pada mereka di desa itu. Mukmin ialah yang membenarkan apa yang wajib dibenarkan; muslim yang tunduk pada tuntutan iman; selamat hanya dengan keduanya. Ayat ini isyarat bahwa istri Luth tampak patuh pada suami tetapi menyimpan kekafiran dan berpihak pada penduduk desa (cf. At-Tahrim 10), sehingga rumah Luth seluruhnya muslim tetapi tak seluruhnya mukmin."
 },
 {
 "t": "p",
-"x": "**\"Kami keluarkan orang beriman di sana.\"** Ayat 35–37 bukan ucapan malaikat, melainkan penutup kisah. Mereka disebut \"mukminin\" (sebab selamat adalah iman kepada Luth) dan \"muslimin\" (karena iman para nabi itu Islam, Al-Baqarah 132). Allah menyatakan, \"Kami tidak menemukan di sana kecuali satu rumah dari kaum muslimin.\" Ibnu Asyur menjelaskan, ayat tidak menyebut \"Luth dan keluarganya\" demi menekankan bahwa keselamatan karena iman, bukan karena hubungan; mereka kebetulan seluruh orang beriman di kota itu. Beliau juga mengambil isyarat: istri Luth tampak patuh tapi menyembunyikan kekafiran (At-Tahrim 10), sehingga rumah Luth seluruhnya muslim tapi tidak seluruhnya mukmin; yang selamat hanya yang punya iman dan Islam sekaligus. *Wajadna* berarti \"mengetahui\" di sini."
+"x": "**Makna \"wajadna\" dan \"tarakna\".** \"Wajadna\" di sini maksudnya pengetahuan Allah yang terkait dengan yang diketahui setelah terjadi. \"Wa taraknā fiha ayah\": desa itu dibiarkan hancur tak dihuni, sehingga puing-puingnya menjadi tanda bagi yang takut azab Allah (Al-Hijr 76); atau kata ganti kembali kepada seluruh kisah. Beliau menjelaskan bahwa \"tarkun\" secara asal ialah meninggalkan sesuatu di tempat dan meninggalkan yang bersamanya, dengan bait 'Antarah dan An-Nabighah (syair tidak saya salin); di sini kiasan membiarkan sesuatu di tempatnya."
 },
 {
 "t": "p",
-"x": "**\"Kami tinggalkan di sana tanda.\"** Kota itu tetap runtuh dan tak dihuni lagi, \"pada jalan yang tetap\" (Al-Hijr 76), menjadi tanda bagi yang takut azab pedih. Mereka adalah yang beriman kepada kebangkitan dan pembalasan dari kalangan Muslim dan Ahli Kitab, bukan kaum musyrik. Mereka tak mengambil manfaat sehingga tanda itu \"tak jadi tanda\" bagi mereka, seperti \"berilah peringatan dengan Al-Qur'an siapa yang takut ancaman-Ku\" (Qaf 45). Mereka yang takut mengambil pelajaran dan menjauhi sebab kebinasaan; yang musyrik hampir ditimpa azab pedih serupa."
+"x": "**Siapa yang mengambil pelajaran.** \"Alladzina yakhafun al-'adzab\" ialah orang yang percaya kebangkitan dan pembalasan, dari umat Islam dan ahli kitab, bukan musyrikin: mereka tak mengambil manfaat dari bekas kebinasaan, sehingga tanda itu bagi mereka seperti bukan tanda (cf. Qaf 45). Yang takut mengambil pelajaran lalu menjauhi sebab kebinasaan itu; yang syirik tak mengambil pelajaran sehingga azab pedih hampir menimpa mereka. Itu peringatan dalam konteks tafsir, bukan seruan kekerasan."
 }
 ],
-"notes": [
-"Penjelasan tentang asal batu dan \"Danau Luth\" adalah penafsiran ilmiah Ibnu Asyur pada zamannya, bukan keterangan nash; saya tidak menilainya. Syair Antarah dan An-Nabighah hanya dirujuk."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Adz-Dzariyat 38–46 — Musa, 'Ad, Tsamud, kaum Nuh: tanda bagi yang takut azab",
-"ref": "Adz-Dzariyat (page_id 9189–9195) · At-Tahrir wa at-Tanwir juz 26–27",
+"title": "Ayat 38–40 — Musa dan Fir'aun: berpaling dengan kekuatannya, lalu ditenggelamkan",
+"ref": "Adz-Dzariyat (page_id 9189–9191) · At-Tahrir wa at-Tanwir juz 26–27",
 "ayat": [
 "وَفِي مُوسَى إِذْ أَرْسَلْنَاهُ إِلَى فِرْعَوْنَ بِسُلْطَانٍ مُبِينٍ (38)",
 "فَتَوَلَّى بِرُكْنِهِ وَقَالَ سَاحِرٌ أَوْ مَجْنُونٌ (39)",
-"فَأَخَذْنَاهُ وَجُنُودَهُ فَنَبَذْنَاهُمْ فِي الْيَمِّ وَهُوَ مُلِيمٌ (40)",
+"فَأَخَذْنَاهُ وَجُنُودَهُ فَنَبَذْنَاهُمْ فِي الْيَمِّ وَهُوَ مُلِيمٌ (40)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Sambungan dengan ayat sebelumnya.** Menurut Ibnu Asyur, \"wa fi Musa\" bersambung dengan \"di dalamnya Kami tinggalkan tanda\" (ayat 37): kira-kira \"Kami tinggalkan tanda dalam kisah Musa\", dengan kata yang dibuang. Tanda itu seakan ditinggalkan di tempatnya dan tak dipindahkan. Beliau mengutip syair Mu'awiyah bin Malik (syair tidak saya salin). Kisah Musa disusulkan karena ketenaran Musa dan syariatnya. Kisah itu tanda yang kekal."
+},
+{
+"t": "p",
+"x": "**Cocok dengan kaum Luth.** Beliau mencatat keserasian: azab kedua umat itu azab bumi. Kaum Luth dengan batu tanah liat, kaum Fir'aun dengan tenggelam di laut. Sesudah itu disebut 'Ad dan Tsamud yang azabnya dari langit: 'Ad dengan angin, Tsamud dengan petir."
+},
+{
+"t": "p",
+"x": "**\"Sulthan mubin\" dan \"berpaling dengan rukun-nya\".** \"Sulthan mubin\" ialah hujjah yang jelas, yaitu mukjizat Musa: tongkat menjadi ular dan sembilan tanda sesudahnya ⚠️ *(jumlah tanda hanya dirujuk lewat beliau, yang menyebut \"delapan\"; belum saya cek)*. \"Rukn\" asalnya sandaran bangunan, dan badan disebut rukun karena ia penopang kerja manusia. \"Fa tawalla bi ruknihi\" ialah gambaran penolakan dakwah Musa seperti orang yang memalingkan diri dari seseorang; kata \"bi ruknihi\" menyempurnakan gambaran itu (cf. Al-Isra' 83)."
+},
+{
+"t": "p",
+"x": "**\"Wa huwa mulim\".** \"Mulim\" ialah yang membuat orang lain mencelanya; maksudnya ia berdosa dan Allah mencelanya, yaitu menghukumnya, seperti Ibrahim 22. Maknanya: kisah Musa dan Fir'aun tanda bagi yang takut azab pedih, sehingga mereka menjauhi sebab yang menimpa Fir'aun, yaitu sikap keras kepala menolak rasul. Orang yang tak percaya kebangkitan tak mengambil pelajaran, mereka tetap berpaling dan sombong, sehingga hampir menimpa mereka semisal yang menimpa Fir'aun. Beliau menyebut kaum muslimin dulu berkata Abu Jahal adalah Fir'aun umat ini ⚠️ *(ucapan itu hanya dirujuk lewat beliau; belum saya cek)*."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 41–42 — 'Ad dan angin yang mandul",
+"ref": "Adz-Dzariyat (page_id 9191–9192) · At-Tahrir wa at-Tanwir juz 26–27",
+"ayat": [
 "وَفِي عَادٍ إِذْ أَرْسَلْنَا عَلَيْهِمُ الرِّيحَ الْعَقِيمَ (41)",
-"مَا تَذَرُ مِنْ شَيْءٍ أَتَتْ عَلَيْهِ إِلَّا جَعَلَتْهُ كَالرَّمِيمِ (42)",
+"مَا تَذَرُ مِنْ شَيْءٍ أَتَتْ عَلَيْهِ إِلَّا جَعَلَتْهُ كَالرَّمِيمِ (42)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Umat Arab yang punah.** Menurut Ibnu Asyur, susunan ayat ini sama dengan ayat 38; beralih mengambil pelajaran dari satu umat Arab, yaitu 'Ad, yang paling terkenal dari Arab yang telah punah."
+},
+{
+"t": "p",
+"x": "**\"Ar-rih al-'aqim\".** Angin yang kosong dari manfaat yang diharapkan angin: menggiring awan, mengawinkan pohon dengan memindahkan serbuk sari. Sifat ini tak diberi \"ta marbuthah\" karena berasal dari kekhasan betina. Orang Arab membenci kemandulan pada ternak mereka; angin itu bagai unta betina mandul yang tak menghasilkan anak atau susu, jadi penyifatan itu perumpamaan yang kuat tentang sial (cf. Al-Hajj 55). Pengisahan \"awan dan serbuk sari\" adalah uraian beliau; sifatnya \"perlu dicek\" secara botani."
+},
+{
+"t": "p",
+"x": "**\"Ma tadzaru min syai'in ata 'alaihi illa ja'alathu kar-ramim\".** Kalimat ini sifat kedua atau keterangan keadaan: kenaikan dalam bahaya, sebab angin itu tak bermanfaat dan sangat merusak. Bentuk kini untuk menghadirkan keadaan yang mengherankan. Umumnya \"tak menyisakan sesuatu pun\" dikhususkan oleh akal, karena angin hanya melapukkan yang bisa lapuk: rumah, pohon, manusia, ternak; bukan gunung dan lautan (cf. Al-Ahqaf 25). \"Ramim\" ialah tulang yang telah lapuk, yakni hancur berkeping."
+},
+{
+"t": "p",
+"x": "**Pelajarannya.** Tanda dalam kisah 'Ad terletak pada sebab turunnya angin: pendustaan mereka terhadap Hud, syirik, dan ucapan \"siapa yang lebih kuat dari kami\" (Fushshilat 15). Orang beriman waspada; musyrikin yang bersikeras seperti 'Ad hampir ditimpa yang semisal."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 43–45 — Tsamud: nikmati sampai waktunya, lalu petir menyambar",
+"ref": "Adz-Dzariyat (page_id 9192–9194) · At-Tahrir wa at-Tanwir juz 26–27",
+"ayat": [
 "وَفِي ثَمُودَ إِذْ قِيلَ لَهُمْ تَمَتَّعُوا حَتَّى حِينٍ (43)",
 "فَعَتَوْا عَنْ أَمْرِ رَبِّهِمْ فَأَخَذَتْهُمُ الصَّاعِقَةُ وَهُمْ يَنْظُرُونَ (44)",
-"فَمَا اسْتَطَاعُوا مِنْ قِيَامٍ وَمَا كَانُوا مُنْتَصِرِينَ (45)",
+"فَمَا اسْتَطَاعُوا مِنْ قِيَامٍ وَمَا كَانُوا مُنْتَصِرِينَ (45)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Mengapa Tsamud menyusul 'Ad.** Menurut Ibnu Asyur, Tsamud sering disebut bersama 'Ad karena sezaman dan menggantikan mereka dalam kebesaran umat (Al-A'raf 74), serta karena keduanya masyhur di kalangan Arab. Maknanya: Kami tinggalkan tanda bagi orang beriman dalam kisah Tsamud, yaitu petir yang menyambar mereka menunjukkan sebabnya: syirik, pendustaan, dan membangkang perintah Tuhan mereka."
+},
+{
+"t": "p",
+"x": "**\"Tamattau hatta hin\".** Ucapan itu ringkasan yang mencakup peringatan Shalih tentang nikmat mereka: tinggal di bumi, membangun istana di dataran, memahat gunung jadi rumah (Al-A'raf 74), taman, mata air, ladang, dan kurma (Asy-Syu'ara' 146–148), dan Hud 61. Nikmat dunia fana, sehingga diucapkan \"nikmati sampai suatu masa\". Perintahnya bermakna izin menikmati; \"hin\" waktu yang tak ditentukan, bisa ajal tiap orang atau ajal umat (cf. Hud 3). Beliau menjelaskan bahwa ini bukan ucapan \"nikmatilah di rumah kalian tiga hari\" (Hud 65), sebab yang itu berupa ancaman dan pemutusan harapan; kalau itu yang dimaksud, \"maka mereka membangkang\" dengan huruf \"fa\" tidak cocok karena \"fa\" menuntut urutan."
+},
+{
+"t": "p",
+"x": "**\"Fa 'atau 'an amri rabbihim\" dan petir.** \"'Utuw\" berarti sombong dan keras; kata kerjanya mengandung makna berpaling, sehingga memakai \"'an\": mereka berpaling dari perintah Allah lewat rasul-Nya, Shalih. \"Menyambar\" ialah menimpa seperti musuh menawan musuhnya. \"Wa hum yanzhurun\" keadaan: mereka melihatnya."
+},
+{
+"t": "p",
+"x": "**Mereka melihatnya datang.** Beliau menjelaskan bahwa ketika mereka melihat kilat yang sangat kuat, mereka tahu itu tak biasa lalu menengadah, dan petir menimpa mereka saat melihat; itu kengerian yang menambah azab, sebab memandang siksa menambah perih seperti memandang nikmat menambah senang (cf. Al-Baqarah 50). Al-Kisa'i membaca \"ash-sha'qah\" tanpa alif ⚠️ *(qira'at hanya dirujuk lewat beliau)*. \"Fa ma istatha'u min qiyam\": mereka tak sanggup menolaknya; \"berdiri\" majaz untuk menolak, seperti \"tak seorang pun mampu menghadapinya\"; beliau menyebut hadits \"Dia murka dengan murka yang tak ada yang kuat menghadapinya\" ⚠️ *(lafaz hadits hanya dirujuk lewat beliau)*. \"Wa ma kanu muntashirin\": tak ada yang menolong mereka sehingga mereka bisa menolong diri."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 46 — Dan kaum Nuh sebelumnya: mereka kaum yang fasik",
+"ref": "Adz-Dzariyat (page_id 9194–9195) · At-Tahrir wa at-Tanwir juz 26–27",
+"ayat": [
 "وَقَوْمَ نُوحٍ مِنْ قَبْلُ إِنَّهُمْ كَانُوا قَوْمًا فَاسِقِينَ (46)"
 ],
 "blocks": [
 {
 "t": "p",
-"x": "**Musa dan Fir'aun (38–40).** Ayat ini bersambung dengan \"Kami tinggalkan di sana tanda\": \"dan pada (kisah) Musa ada tanda\". Setelah azab bumi atas kaum Luth (batu dari tanah liat) dan Fir'aun (tenggelam di laut), disebut azab langit atas 'Ad (angin) dan Tsamud (petir). *Sulthan mubin* adalah hujjah jelas: mukjizat tongkat menjadi ular dan sembilan tanda lainnya. Ibnu Asyur mengutip bait Mu'awiyah bin Malik, hanya dirujuk."
+"x": "**Dua bacaan.** Menurut Ibnu Asyur, jumhur membaca \"qawma Nuh\" dengan nashab (\"ingatlah\" atau \"Kami binasakan\"); Abu 'Amr, Hamzah, Al-Kisa'i, Ya'qub, dan Khalaf membacanya dengan jar, disambung kepada Tsamud: \"dan pada kaum Nuh\" ⚠️ *(daftar qira'at hanya dirujuk lewat beliau; belum saya cek)*."
 },
 {
 "t": "p",
-"x": "**\"Ia berpaling dengan rukunnya.\"** *Rukn* adalah sandaran; dipakai untuk badan, karena badan penopang kerja manusia. Gambarnya: ia menolak dakwah Musa seperti orang yang membuang muka (Al-Isra' 83). Ia berkata, \"Penyihir atau orang gila.\" Lalu Allah menyiksanya dan pasukannya, melemparkan mereka ke laut \"sedang ia tercela (*mulim*)\", yaitu pantas dihukum. Siapa yang takut azab mengambil pelajaran menjauhi sebab-sebabnya, yaitu keangkuhan Fir'aun menolak rasul. Kaum Muslimin dulu berkata, \"Abu Jahal adalah Fir'aun umat ini.\" ⚠️"
-},
-{
-"t": "p",
-"x": "**'Ad (41–42).** \"Angin yang mandul\": angin tanpa manfaat (menggiring awan, menyerbukkan pohon), jadi hanya merugikan. Orang Arab membenci kemandulan pada ternaknya, jadi ini sifat sial yang kuat. Cabangnya: \"tidak membiarkan apa pun yang dilaluinya kecuali menjadikannya seperti *ramim*\" (tulang yang hancur lapuk). \"Apa pun\" itu umum, tetapi dibatasi akal: angin tidak menghancurkan gunung dan laut, hanya rumah, pohon, manusia, ternak (cf. Al-Ahqaf 25). Alasan 'Ad dibinasakan: mendustakan Hud dan syirik, \"siapa yang lebih kuat dari kami\" (Fushshilat 15)."
-},
-{
-"t": "p",
-"x": "**Tsamud (43–45).** Disebut berpasangan dengan 'Ad karena sezaman dan pengganti 'Ad (Al-A'raf 74). \"Bersenang-senanglah sampai waktu tertentu\" merangkum peringatan Shalih tentang nikmat mereka (istana di dataran, rumah di gunung). Ibnu Asyur menegaskan ayat ini bukan \"tiga hari\" di Hud 65, yang bermakna ancaman. *Hin* adalah waktu tak tentu, bisa ajal tiap orang atau ajal umat. \"Mereka membangkang (*'ataw 'an*) terhadap perintah Tuhan mereka\": *'ataw* dimaknai berpaling. Disambar petir \"sedang mereka melihat\" (mereka sempat melihat kilatnya dan menengadah), menambah derita. Al-Kisa'i membaca *ash-sha'qah*. \"Mereka tak mampu berdiri\" maksudnya menolak azab; \"dan tidak dibela.\""
-},
-{
-"t": "p",
-"x": "**Kaum Nuh (46).** Dibaca nashab oleh jumhur (kata kerja tersirat: Kami binasakan), atau jarr oleh Abu Amr, Hamzah, Al-Kisa'i, Ya'qub, dan Khalaf (dan pada kaum Nuh). \"Sebelumnya\" menandai mereka umat pertama yang dibinasakan. Disebut terakhir karena urutan penyebutan mengikuti kaitan makna, bukan urutan waktu; Ibnu Asyur menyebut ini selaras dengan An-Najm 50–52."
+"x": "**\"Min qablu\".** Mereka dibinasakan sebelum yang lain, jadi mereka umat pendusta rasul pertama yang dibinasakan. \"Innahum kanu qauman fasiqin\" alasan: mereka kena hukuman karena kefasikan. Kisah mereka diakhirkan karena tarik-menarik keserasian dalam urutan azab yang disebut, dan \"min qablu\" mengingatkan bahwa susunan ini berbeda dari kebiasaan Al-Qur'an yang mengurutkan umat menurut masa wujudnya (cf. An-Najm 50–52)."
 }
 ],
-"notes": [
-"Hadits tentang Nuh sebagai rasul pertama (hadits syafaat) dan ucapan \"Abu Jahal Fir'aun umat ini\" hanya saya tandai ⚠️. Qira'at (Al-Kisa'i *ash-sha'qah*, nashab/jarr *qaum Nuh*) saya ringkas. Syair Mu'awiyah bin Malik hanya dirujuk."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Adz-Dzariyat 47–51 — Langit yang dibangun, bumi yang dihamparkan, dan seruan: lari kepada Allah",
-"ref": "Adz-Dzariyat (page_id 9195–9200) · At-Tahrir wa at-Tanwir juz 26–27",
+"title": "Ayat 47–48 — Langit dibangun dengan kekuatan, bumi dihamparkan",
+"ref": "Adz-Dzariyat (page_id 9195–9197) · At-Tahrir wa at-Tanwir juz 26–27",
 "ayat": [
 "وَالسَّمَاءَ بَنَيْنَاهَا بِأَيْدٍ وَإِنَّا لَمُوسِعُونَ (47)",
-"وَالْأَرْضَ فَرَشْنَاهَا فَنِعْمَ الْمَاهِدُونَ (48)",
-"وَمِنْ كُلِّ شَيْءٍ خَلَقْنَا زَوْجَيْنِ لَعَلَّكُمْ تَذَكَّرُونَ (49)",
+"وَالْأَرْضَ فَرَشْنَاهَا فَنِعْمَ الْمَاهِدُونَ (48)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Membantah anggapan mustahil.** Menurut Ibnu Asyur, syubhat pengingkar kebangkitan adalah anggapan mustahil mengembalikan tubuh setelah binasa. Setelah ancaman, ayat ini membongkar anggapan itu: Allah menciptakan makhluk terbesar yang sebelumnya tak ada, sehingga mengembalikan benda yang fana jauh lebih ringan (cf. Ghafir 57). Kalimat-kalimat ini sisipan antara kisah kaum Nuh dan ayat 52. Langit disebut pertama karena ia makhluk terbesar yang dilihat manusia, lalu bumi, lalu aneka hewan karena dekat dipandang tanpa membebani akal."
+},
+{
+"t": "p",
+"x": "**\"Banaynaha bi aydin\".** Penciptaan langit dipinjami kata \"membangun\" karena langit tampak seperti kubah. Ini dalil dari bekas ciptaan yang mereka lihat tanpa menyaksikan caranya. \"Al-ayd\" ialah kekuatan (Shad 17), jadi: Kami bangun dengan kuasa yang tak dimiliki yang lain. Menyebut \"langit\" lebih dulu untuk perhatian, lalu pola isytighal menguatkan keterkaitan. \"Wa inna lamusi'un\": Kami Mahaluas kuasa-Nya; \"wus'\" dipinjam untuk melimpahnya sesuatu. Dengan \"inna\" seakan mereka menolak luasnya kuasa Allah karena menganggap mustahil menghidupkan lagi."
+},
+{
+"t": "p",
+"x": "**Bumi yang dihamparkan.** \"Farsy\" ialah membentangkan; menyerupakan Allah membentuk bumi dalam keadaan terbentang dengan membentangkan hamparan. Hikmahnya: andai tak terbentang, ia berbukit-bukit yang menyakiti yang berjalan, apalagi yang berbantal dan berbaring. \"Fa ni'mal-mahidun\" ialah pujian Allah atas diri-Nya, sekaligus mengajari manusia memuji-Nya agar bersyukur (cf. Al-Fatihah 2). Beliau juga mencatat bahwa yang dilihat orang hanya permukaan bumi dan kubah langit, tidak dibahas bentuk bulatnya atau banyaknya alam, karena di luar jangkauan mereka."
+},
+{
+"t": "p",
+"x": "**Renungan Ar-Razi.** Beliau menyebut keistimewaan Fakhruddin Ar-Razi: empat umat disebut karena Allah membinasakan mereka dengan unsur penyusun wujud mereka: tanah, air, udara, api. Kaum Luth dengan batu dari tanah liat, kaum Fir'aun dengan air, 'Ad dengan angin (udara), Tsamud dengan api ⚠️ *(pengaitan ini renungan Ar-Razi yang dikutip beliau; hanya dirujuk lewat beliau, perlu dicek; Tsamud disebut disambar petir)*."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 49 — Segala sesuatu Kami ciptakan berpasangan, agar kalian ingat",
+"ref": "Adz-Dzariyat (page_id 9197–9198) · At-Tahrir wa at-Tanwir juz 26–27",
+"ayat": [
+"وَمِنْ كُلِّ شَيْءٍ خَلَقْنَا زَوْجَيْنِ لَعَلَّكُمْ تَذَكَّرُونَ (49)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Nikmat dan dalil.** Menurut Ibnu Asyur, setelah ayat 48 mengisyaratkan nikmat bagi makhluk di bumi, ayat ini menyebut penciptaan makhluk itu sebagai dalil bahwa hanya Allah yang mencipta, sehingga hanya Dia yang berhak disembah. \"Zauj\" ialah jantan dan betina; \"syai'\" di sini jenis dari golongan hewan; bentuk dua dipakai karena yang dimaksud pasangan jantan dan betina."
+},
+{
+"t": "p",
+"x": "**Dalil yang mereka saksikan.** Pemikiran ini mengajak mereka melihat penciptaan yang cara dan tahapnya terlihat setiap kali mata dilayangkan: jantan dan betina yang darinya lahir ciptaan baru yang menggantikan yang lalu. Itu perumpamaan terdekat untuk penciptaan setelah kebinasaan, yaitu kebangkitan yang mereka ingkari, sebab sesuatu didekatkan dengan keadaan semisalnya yang jelas."
+},
+{
+"t": "p",
+"x": "**\"La'allakum tadzakkarun\".** Maksudnya agar kalian berpikir lagi tentang beda antara yang mungkin dan yang mustahil, supaya anggapan jauh dan tak biasa tidak dikira mustahil. \"Tadzakkur\" dipakai untuk mengulang berpikir seperti mengingat yang terlupa; serupa Al-Waqi'ah 60–62, yang penutupnya anjuran mengingat, sedangkan di sini harapan mengingat. Beliau menyimpulkan penciptaan jantan dan betina dari setetes mani ialah penciptaan pertama yang menjadi dalil penciptaan akhir. Soal harapan dari Allah, beliau merujuk pembahasan di Al-Baqarah 52."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 50–51 — Maka larilah kepada Allah, dan jangan menyekutukan-Nya",
+"ref": "Adz-Dzariyat (page_id 9198–9200) · At-Tahrir wa at-Tanwir juz 26–27",
+"ayat": [
 "فَفِرُّوا إِلَى اللَّهِ إِنِّي لَكُمْ مِنْهُ نَذِيرٌ مُبِينٌ (50)",
 "وَلَا تَجْعَلُوا مَعَ اللَّهِ إِلَهًا آخَرَ إِنِّي لَكُمْ مِنْهُ نَذِيرٌ مُبِينٌ (51)"
 ],
 "blocks": [
 {
 "t": "p",
-"x": "**Ayat 47.** Syubhat orang yang mengingkari kebangkitan adalah mustahilnya mengembalikan jasad yang sudah hancur. Allah mengingatkan bahwa Dia menciptakan makhluk terbesar yang tadinya tak ada, sehingga mengembalikan yang binasa jauh lebih ringan (Ghafir 57). Kalimat ini dan yang sesudahnya sampai ayat 51 adalah sisipan di antara kisah umat dan ayat 52. Langit disebut dahulu karena ia makhluk terbesar yang terlihat. *Bina'* adalah pinjaman kata: langit tampak seperti kubah. *Aid* berarti kekuatan (asalnya jamak *yad*), jadi \"Kami bangun dengan kekuatan\". \"Sungguh Kami Maha Meluaskan\" (*musi'un*): luas kuasa. Ia ditegaskan dengan *inna* karena mereka dianggap mengingkari luasnya kuasa Allah."
+"x": "**Dari dalil ke seruan.** Menurut Ibnu Asyur, setelah menjelaskan sesatnya pendusta kebangkitan dengan dalil terang, dan mengumpamakan mereka dengan umat terdahulu yang mendustakan rasul (nasihat bagi yang sesat sekaligus penghibur bagi Rasul ﷺ dan orang beriman), serta setelah dalil-dalil menunjukkan keesaan Allah dalam mencipta yang membatalkan syirik, Allah mengajari Rasul ﷺ kesimpulannya: ajak mereka kembali kepada kebenaran."
 },
 {
 "t": "p",
-"x": "**Ayat 48.** \"Bumi Kami hamparkan, maka sebaik-baik yang meratakan (Kami).\" Kata *farasy* berarti membentangkan kasur: bumi dibuat datar agar hewan bisa berjalan, bersandar, tidur; jika bergelombang akan menyakiti. Ibnu Asyur menunjuk bahwa ayat ini berbicara tentang permukaan yang dilihat manusia, tanpa membahas bola bumi yang belum terjangkau pemahaman mereka, sama seperti langit hanya yang tampak sebagai kubah. Sebaik-baik yang meratakan adalah pujian bagi diri-Nya, agar manusia bersyukur. Ia juga mengutip Fakhruddin Ar-Razi: empat umat yang dibinasakan itu dengan unsur asal mereka: tanah (Luth), air (Fir'aun), udara (Ad), api (Tsamud, petir). Ini catatan halus yang ia nukil, bukan nash. *(Ini pendapat Ar-Razi.)*"
+"x": "**\"Fafirru ilallah\".** Kalimat ini dalam bentuk \"katakanlah: larilah\", dengan kata \"qul\" dibuang, sebab \"sungguh aku bagi kalian pemberi peringatan yang nyata\" tak mungkin ucapan penyampai biasa. Gaya nasihat dialihkan ke ucapan Nabi ﷺ karena banyaknya pemberi nasihat berpengaruh pada jiwa. Menurut beliau, yang paling cocok: \"lari kepada Allah\" kiasan perumpamaan untuk meninggalkan syirik dan pengingkaran kebangkitan, seperti orang di tempat menakutkan yang lari kepada pelindungnya, dan Rasul ﷺ seperti pemberi peringatan bagi kaum yang negerinya terancam serbuan musuh. Yang disapa musyrikin, sebab mukminin sudah lari kepada Allah dari syirik. \"Firar\" ialah lari cepat dari tempat yang menyakitkan, makanya memakai \"min\" (dari); di sini kepada-Nya, jadi maknanya menghadap kepada-Nya semata."
 },
 {
 "t": "p",
-"x": "**Ayat 49.** \"Dari segala sesuatu Kami ciptakan berpasangan, agar kalian ingat.\" Pasangan di sini jantan dan betina, yaitu jenis-jenis hewan. Dalilnya diambil dari hal yang selalu mereka lihat: dari jantan dan betina lahir ciptaan baru yang menggantikan yang lampau, perumpamaan terdekat bagi penciptaan sesudah binasa. \"Agar kalian ingat (*tadzakkarun*)\" berarti mengulang berpikir agar tahu bahwa yang dianggap mustahil hanya asing, bukan mustahil. Ia menyamakannya dengan Al-Waqi'ah 60–62."
+"x": "**\"Inni lakum minhu nadzirun mubin\".** Alasan bagi perintah itu, sebab tujuan peringatan ialah selamat dari hukuman. \"Minhu\" sifat bagi \"nadzir\" yang didahulukan sehingga menjadi keterangan keadaan, \"min\" bermakna asal secara majaz: aku diperintah menyampaikannya."
 },
 {
 "t": "p",
-"x": "**Ayat 50–51.** \"Maka larilah kepada Allah! Aku adalah pemberi peringatan yang nyata dari-Nya kepada kalian. Dan jangan menjadikan tuhan lain bersama Allah.\" Ini ucapan Nabi ﷺ (ada kata \"katakanlah\" yang dihapus), dan nada ajakannya diganti dari nasihat langsung menjadi ucapan beliau karena banyaknya penasihat menambah pengaruh. Menurut Ibnu Asyur, *firaar* adalah kiasan: meninggalkan syirik dan pengingkaran kebangkitan, digambarkan seperti orang dalam tempat yang menakutkan yang lari kepada penolongnya, dan Nabi ﷺ seperti penjaga yang memperingatkan kaumnya dari serbuan musuh. Yang ditujukan adalah musyrik, karena orang beriman telah lari kepada Allah. Perintah lalu larangan menegaskan dengan menafikan lawannya. Ia membawa catatan halus dari Ar-Razi bahwa kata \"pemberi peringatan dari-Nya\" menghimpun rasul, yang diutus, dan pengutus."
+"x": "**Perintah dan larangan sekaligus.** Ayat 51 \"jangan menjadikan sembahan lain bersama Allah\" disambung kepada perintah: menghimpun perintah dan larangan sebagai penegasan dengan menafikan lawan untuk menetapkan lawannya, seperti Thaha 79. Ar-Razi menurut beliau menyebut kehalusan: \"aku bagi kalian pemberi peringatan dari-Nya\" mengumpulkan rasul, yang diutus, dan yang mengutus ⚠️ *(kutipan itu hanya dirujuk lewat beliau; belum saya cek)*."
 }
 ],
-"notes": [
-"Catatan Ar-Razi tentang empat unsur adalah kutipan Ibnu Asyur; saya tidak memeriksa kesesuaiannya dengan kitab Ar-Razi. Pembahasan nahwu diringkas."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Adz-Dzariyat 52 — Semua rasul dituduh: penyihir atau orang gila",
+"title": "Ayat 52 — Setiap rasul dituduh penyihir atau orang gila",
 "ref": "Adz-Dzariyat (page_id 9200–9202) · At-Tahrir wa at-Tanwir juz 26–27",
 "ayat": [
 "كَذَلِكَ مَا أَتَى الَّذِينَ مِنْ قَبْلِهِمْ مِنْ رَسُولٍ إِلَّا قَالُوا سَاحِرٌ أَوْ مَجْنُونٌ (52)"
@@ -413,82 +672,124 @@
 "blocks": [
 {
 "t": "p",
-"x": "**\"Demikianlah.\"** Kata *kadzalika* menandai selesainya satu pembicaraan dan masuk yang lain; menunjuk kepada ucapan mereka yang saling bertentangan (ayat 8). Maknanya: seperti ucapan mereka yang berubah-ubah itu, begitu pula kata orang-orang sebelum mereka ketika didatangi rasul. Jadi tak ada harapan mereka akan sadar dari kekerasan kepala; jawaban mereka terhadap seruan \"larilah kepada Allah\" akan sama dengan jawaban orang dahulu."
+"x": "**\"Kadzalika\".** Menurut Ibnu Asyur, kata ini pemisah wacana: menandai selesainya satu pembicaraan dan mulainya yang lain, atau kembali ke yang sebelumnya; artinya \"begitulah keadaannya\" (cf. Al-Kahfi 91). Atau kembali pada ucapan \"kalian dalam ucapan yang berselisih\" (ayat 8): seperti ucapan mereka yang berselisih itulah ucapan umat sebelum mereka kepada rasul. Intinya keadaan musyrikin Arab sama seperti pendahulu mereka, sehingga tak ada harapan mereka mundur dari kekeraskepalaan."
 },
 {
 "t": "p",
-"x": "**\"Tidak datang kepada orang sebelum mereka seorang rasul pun, kecuali mereka berkata: penyihir atau orang gila.\"** Tambahan *min* (\"seorang rasul pun\") menegaskan keumuman: tiap rasul dituduh salah satu, ada yang mengatakan keduanya (seperti Fir'aun kepada Musa). Kaum Nuh hanya berkata \"orang gila\" karena sihir belum dikenal zamannya (Al-Mu'minun 25). Kaum Hud berkata \"sebagian tuhan kami menimpamu keburukan\" (Hud 54), yaitu semakna. Nuh disebut rasul pertama, \"seperti jelas dalam hadits syafaat\" ⚠️. Karena itu tidak dipersoalkan bahwa Adam dan nabi-nabi Bani Israil seperti Yusya' dan Isya'ya tidak didustakan kaumnya, sebab ayat berbicara tentang *rasul*, yang lebih khusus daripada *nabi*. Itu penjelasan Ibnu Asyur."
+"x": "**Rasul, bukan nabi, dan siapa yang pertama.** Tambahan \"min\" pada \"min rasul\" menegaskan keumuman: tiap rasul pasti dituduh sebagian kaumnya penyihir, sebagian lagi gila; kaum Nuh hanya menyebut gila karena sihir belum dikenal (Al-Mu'minun 25), dan Fir'aun menyebut keduanya. Kaum Hud berkata \"sebagian tuhan kami menimpamu dengan keburukan\" (Hud 54). Rasul pertama ialah Nuh sebagaimana hadits sahih tentang syafaat ⚠️ *(hadits hanya dirujuk lewat beliau)*. Maka tak perlu ditanyakan bahwa Adam tak didustakan keluarganya atau nabi Bani Israil seperti Yusya' dan Yesaya tak didustakan kaumnya, sebab ayat berbicara tentang \"rasul\", yang lebih khusus dari \"nabi\". Penyebutan nama Yusya' dan Yesaya itu penuturan beliau; belum saya cek."
+},
+{
+"t": "p",
+"x": "**Batas \"hanya\" dan siapa yang disebut.** Menurut Ibnu Asyur, pembatasan \"kecuali\" di sini pembatasan berlebihan: umat-umat punya ucapan lain, tetapi dipusatkan pada keadaan yang aneh ini, yaitu tuduhan gila kepada orang paling berakal dan sihir kepada yang paling lurus. Menyandarkan ucapan kepada \"mereka yang sebelumnya\" berdasar sebagian besar, sebab yang dinisbatkan kepada kaum mengikuti yang dominan."
 }
 ],
-"notes": [
-"⚠️ Hadits syafaat (Nuh rasul pertama) hanya saya tandai; tidak saya periksa. Perbedaan rasul dan nabi di sini mengikuti penjelasan Ibnu Asyur."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Adz-Dzariyat 53–55 — Apakah mereka saling berpesan? Tidak, mereka sama-sama melampaui batas",
-"ref": "Adz-Dzariyat (page_id 9202–9204) · At-Tahrir wa at-Tanwir juz 26–27",
+"title": "Ayat 53 — Apakah mereka saling berwasiat? Tidak, mereka kaum yang melampaui batas",
+"ref": "Adz-Dzariyat (page_id 9202–9203) · At-Tahrir wa at-Tanwir juz 26–27",
 "ayat": [
-"أَتَوَاصَوْا بِهِ بَلْ هُمْ قَوْمٌ طَاغُونَ (53)",
+"أَتَوَاصَوْا بِهِ بَلْ هُمْ قَوْمٌ طَاغُونَ (53)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Keheranan, bukan pertanyaan.** Menurut Ibnu Asyur, pertanyaan ini dipakai untuk menunjukkan heran atas kesepakatan mereka pada ucapan yang sama, seakan mereka saling berwasiat mengucapkannya, dan keheranan lazimnya ditanyakan. Kalimat ini jawaban atas pertanyaan yang muncul dari kemiripan ucapan umat-umat itu. \"Tawashau\" berkaitan dengan \"hadza al-qaul\" (ayat 52); beliau mengutip Al-'Ashr 3."
+},
+{
+"t": "p",
+"x": "**\"Bal hum qawmun thaghun\".** \"Bal\" mengalihkan: sebenarnya bukan saling berwasiat, melainkan sebab yang sama. Kemiripan ucapan lahir dari kemiripan cara berpikir dan pendorong: semuanya kaum yang melampaui batas; kesombongan mencegah mereka mengikuti rasul yang mereka kira lebih rendah; dan karena tak menemukan aib untuk mencelanya, mereka mengada-ada alasan tak terukur: gila atau penyihir. Menyebut kata \"qaum\" menunjukkan bahwa melampaui batas sudah mengakar menjadi bagian jati diri kaum (cf. Al-Baqarah 164)."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 54–55 — Berpalinglah dari mereka, dan tetaplah mengingatkan",
+"ref": "Adz-Dzariyat (page_id 9203–9204) · At-Tahrir wa at-Tanwir juz 26–27",
+"ayat": [
 "فَتَوَلَّ عَنْهُمْ فَمَا أَنْتَ بِمَلُومٍ (54)",
 "وَذَكِّرْ فَإِنَّ الذِّكْرَى تَنْفَعُ الْمُؤْمِنِينَ (55)"
 ],
 "blocks": [
 {
 "t": "p",
-"x": "**Ayat 53.** \"Apakah mereka saling mewasiatkan hal ini? Tidak, mereka kaum yang melampaui batas.\" Pertanyaan ini mengandung rasa heran: kenapa umat-umat itu menuduh rasulnya dengan kata yang sama, seakan mereka berpesan satu sama lain sampai ke kaum yang ada sekarang. Lalu jawabannya: bukan berpesan, melainkan akar penyebabnya sama. Semuanya \"kaum yang melampaui batas (*thaghun*)\": kesombongan mencegah mengikuti rasul yang mereka kira lebih rendah. Karena tak menemukan cela, mereka membuat-buat alasan yang tak bisa diukur: gila atau penyihir. Kata *qaum* di sini menandakan sifat melampaui batas sudah mengakar menjadi bagian jati diri mereka."
+"x": "**Berpaling bukan berhenti berdakwah.** Menurut Ibnu Asyur, \"fa tawalla 'anhum\" akibat dari ayat 52–53: mereka jauh dari menerima dalil dan peringatan, maka hentikan mendesak berdebat dengan mereka. Nabi ﷺ sangat ingin mereka beriman dan sedih karena kekafiran mereka, sehingga Allah berulang menghiburnya (Asy-Syu'ara' 3, Al-Kahfi 6, An-Nahl 127). Maknanya bukan meninggalkan dakwah, sebab setelah ayat seperti ini Al-Qur'an masih mengajak dan mendebat mereka; lihat Ash-Shaffat 174–175."
 },
 {
 "t": "p",
-"x": "**Ayat 54.** \"Maka berpalinglah dari mereka, engkau tidak tercela.\" Ini kelanjutan setelah ayat 52–53: tak ada harapan mereka dibuat puas dengan tanda dan peringatan. Maknanya: berhentilah mendesak berdebat dengan mereka. Nabi ﷺ sangat ingin mereka beriman dan bersedih karena kekafiran mereka, sehingga Allah berkali-kali menghibur (Asy-Syu'ara' 3; Al-Kahfi 6; An-Nahl 127). Berpaling di sini tidak berarti berhenti berdakwah, karena Al-Qur'an sesudahnya masih mengajak dan mendebat mereka. Ayat ini menegaskan beliau tak tercela; susunan kalimat nama menunjukkan tetapnya penafian itu, dan penyebutan \"engkau\" menegaskan kemuliaan beliau."
+"x": "**\"Fa ma anta bimalum\".** Tak ada celaan bagimu atas berpalingnya mereka. Bentuk kalimat nominal menunjukkan penafian yang tetap; memakai kata ganti \"engkau\" untuk memuliakan yang disapa; huruf \"ba'\" tambahan menguatkan penafian celaan."
 },
 {
 "t": "p",
-"x": "**Ayat 55.** \"Dan berilah peringatan, karena peringatan itu bermanfaat bagi orang beriman.\" Penyambung ini mencegah salah paham bahwa berpaling berarti meninggalkan peringatan. Beliau tetap memberi peringatan setelah ayat-ayat seperti ini dan sebagian orang beriman. Ia juga menambah tegak hujjah atas yang berpaling dan mencegah mereka merasa menang. Hanya satu alasan disebut: manfaat bagi orang beriman, sebagai penegasan perhatian kepada mereka di saat sikap acuh terhadap yang kafir ditampakkan (Al-A'la 9–11). Manfaatnya: ilmu bertambah kokoh karena diulang, ilmu baru diperoleh, hujjah mukmin semakin tampak, dan musyrik berulang kali gagal menandingi."
+"x": "**\"Wa dzakkir\".** Disambung sebagai penjaga agar tak dikira berpaling berarti menggugurkan peringatan: peringatan tetap, sebab Nabi ﷺ terus mengingatkan lalu sebagian yang belum beriman beriman; dan terus mengingatkan menambah tegaknya hujjah atas yang berpaling, serta agar mereka tak makin melampaui batas dengan berkata \"kami telah membungkamnya\". Alasan hanya satu: \"peringatan bermanfaat bagi orang beriman\", karena manfaatnya pasti, dan menunjukkan perhatian kepada orang beriman di saat sedikit peduli kepada kafir (cf. Al-A'la 9–11). Manfaatnya: ilmu makin kokoh dengan diulang, ilmu baru bagi yang belum mendengar atau lalai, dan makin tampak hujjah mukminin atas kafirin dari hari ke hari karena musyrikin terus gagal menandingi dan kalam mukjizat melimpah."
 }
 ],
-"notes": [
-"Penafsiran \"berpaling\" sebagai berhenti mendesak (bukan berhenti berdakwah) adalah penjelasan Ibnu Asyur."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Adz-Dzariyat 56–58 — Untuk apa jin dan manusia diciptakan?",
-"ref": "Adz-Dzariyat (page_id 9204–9210) · At-Tahrir wa at-Tanwir juz 26–27",
+"title": "Ayat 56 — Untuk apa jin dan manusia diciptakan?",
+"ref": "Adz-Dzariyat (page_id 9204–9208) · At-Tahrir wa at-Tanwir juz 26–27",
 "ayat": [
-"وَمَا خَلَقْتُ الْجِنَّ وَالْإِنْسَ إِلَّا لِيَعْبُدُونِ (56)",
+"وَمَا خَلَقْتُ الْجِنَّ وَالْإِنْسَ إِلَّا لِيَعْبُدُونِ (56)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Kaitan dengan ayat sebelumnya.** Menurut Ibnu Asyur, ayat ini yang paling jelas disambung kepada ayat 52. Setelah menyamakan keadaan mereka dengan umat pendusta, Allah mengingatkan betapa buruknya mereka menyimpang dari tujuan penciptaan yang ditanamkan dalam fitrah mereka. Maka ayat 56 adalah sindiran bagi musyrikin yang menyimpang dari fitrah karena mengikuti penyesat."
+},
+{
+"t": "p",
+"x": "**Jin dan manusia.** Jin ialah makhluk yang tersembunyi dari pandangan manusia, mencakup setan (Al-Kahfi 50: Iblis dari golongan jin). Yang terutama dituju kabar ini ialah manusia; jin disebut sebagai tambahan. Menurut beliau, jin disebut lebih dulu karena kabar ini asing bagi musyrikin yang menyembah jin: agar mereka tahu bahwa jin pun hamba Allah, seperti Al-Anbiya' 26 dan ucapan jin dalam Al-Jinn 4."
+},
+{
+"t": "p",
+"x": "**Apa arti \"liya'budun\".** Lam ialah lam alasan: Aku tidak menciptakan mereka karena alasan apa pun kecuali alasan beribadah kepada-Ku; dalam takdir kalimat: karena kehendak-Ku agar mereka menyembah-Ku, dan ayat 57 menjadi penunjuknya. Menurut beliau \"kehendak\" di sini berarti rida dan cinta, bukan sifat kehendak ilahi yang menentukan segala yang mungkin sesuai ilmu-Nya. Karena itu ayat ini tak berarti semua orang pasti menyembah-Nya. Tindakan makhluk bisa bertentangan dengan kehendak dalam arti rida itu. Beliau berpendapat penyelesaian ini membuat tak perlu menempuh penakwilan lain, seperti membatasi \"jin dan manusia\" pada yang beriman, menyisipkan kata \"agar Aku perintahkan\", atau mengartikan ibadah sebagai merendah saat susah seperti sakit dan paceklik, yang disebut Ibnu 'Athiyyah; semuanya terbentur kenyataan bahwa banyak manusia tak beribadah dan Allah menceritakan sebagian jin tak beribadah ⚠️ *(ini jawaban Ibnu Asyur sendiri atas perbedaan penakwilan; mufassir lain memilih jalan lain, dan ini pembahasan akidah yang perlu ditimbang bersama guru)*."
+},
+{
+"t": "p",
+"x": "**Penjelasan beliau tentang sebab penyimpangan.** Menurut beliau, Allah menciptakan makhluk dengan susunan yang mengajak memikirkan adanya Tuhan dan menuntun kepada tauhid, tetapi usaha manusia membelokkan amal mereka dari jalan penciptaannya, sebab saling berkait aneka pendorong, tindakan, alat, dan penghalang; ada pertentangan antara urusan penciptaan (takwini) dan urusan syariat (tasyri'i) sehingga Allah memagari makhluk dengan syariat. Ini pemaparan beliau; sifatnya penjelasan akidah, bukan fatwa."
+},
+{
+"t": "p",
+"x": "**Arti ibadah dalam bahasa Arab.** Menurut beliau, sebelum istilah syariat, ibadah ialah memperlihatkan ketundukan kepada yang disembah serta meyakini bahwa Dia memiliki manfaat dan mudarat bagi penyembah secara tetap dan dari diri-Nya sendiri; sebab itu yang disembah menjadi \"ilah\", seperti ucapan Fir'aun \"kaum mereka berdua menyembah kami\" (Al-Mu'minun 47). Maka pembatasan \"hanya untuk beribadah\" menurut beliau pembatasan idhafi (relatif), yaitu \"agar menyembah-Ku saja\", jadi bantahan bagi syirik, bukan pembatasan hakiki, sebab hikmah penciptaan banyak dan kita tak menjangkau semuanya; Allah menyebut hikmah lain, misalnya Hud 118–119 dan Maryam 21 tentang Isa."
+},
+{
+"t": "p",
+"x": "**Ibadah dalam makna syariat.** Beliau menambahkan bahwa jika mereka mengakui keesaan Allah, hilanglah pendustaan terhadap Rasul ﷺ, lalu mereka tunduk kepada syariat. Itu makna ibadah dalam istilah sunnah, seperti \"engkau menyembah Allah seakan melihat-Nya\" ⚠️ *(hadits hanya dirujuk lewat beliau; belum saya cek)*, yang menurut beliau tidak cocok dijadikan alasan penciptaan karena taklif syariat tak ada di masa fatrah antar rasul. Beliau menyimpulkan: taklif dimaksudkan untuk kebaikan dunia dan akhirat serta kesempurnaan jiwa, jadi hikmah penciptaan manusia ialah kesempurnaan dan tertibnya masyarakat dengan berhenti pada batas-batas perintah dan larangan. Beliau menyebut tafsir Mujahid dan Zaid bin Aslam, \"agar Aku perintahkan dan larang mereka\", yang diikuti Asy-Syathibi dalam *Al-Muwafaqat*, dan menilai pemakaian tafsir itu untuk ayat ini perlu ditinjau ⚠️ *(rujukan kepada Mujahid, Zaid bin Aslam, dan Asy-Syathibi hanya lewat beliau; belum saya cek)*."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 57–58 — Aku tak menginginkan rezeki dari mereka, sebab Allah-lah Sang Pemberi rezeki",
+"ref": "Adz-Dzariyat (page_id 9208–9210) · At-Tahrir wa at-Tanwir juz 26–27",
+"ayat": [
 "مَا أُرِيدُ مِنْهُمْ مِنْ رِزْقٍ وَمَا أُرِيدُ أَنْ يُطْعِمُونِ (57)",
 "إِنَّ اللَّهَ هُوَ الرَّزَّاقُ ذُو الْقُوَّةِ الْمَتِينُ (58)"
 ],
 "blocks": [
 {
 "t": "p",
-"x": "**Ayat 56 dan konteksnya.** \"Aku tidak menciptakan jin dan manusia kecuali agar mereka menyembah-Ku.\" Menurut Ibnu Asyur ini bersambung dengan ayat 52 dan menyindir kaum musyrik yang menyimpang dari fitrah mereka sendiri. Sasaran utamanya manusia; jin disebut sebagai tambahan (*idmaj*), dan didahulukan untuk mengingatkan musyrik yang menyembah jin bahwa jin pun hamba Allah (seperti Al-Anbiya' 26; Al-Jin 4)."
+"x": "**Menolak anggapan pembuat butuh pada buatannya.** Menurut Ibnu Asyur, ayat 57 menguatkan makna ayat 56 dengan menolak sebagian tujuan yang lazimnya dikejar pembuat sesuatu, sebab menurut kebiasaan orang membuat sesuatu demi manfaat dirinya. Ayat ini kiasan atas ketidakbutuhan Allah kepada mereka: kebutuhan manusia paling besar ialah makanan, pakaian, dan tempat tinggal, yang diperoleh dengan harta (\"rizq\"), lalu ditambah \"memberi makan\" karena itu kebutuhan paling mendesak, sampai pemilik harta pun bisa tak mendapatkannya saat paceklik. Ada sindiran bagi musyrikin yang mempersembahkan harta dan makanan kepada berhala yang diterima para penjaganya. \"Rizq\" di sini harta (Al-'Ankabut 17, Ar-Ra'd 26, Ath-Thalaq 7), bukan makanan, karena makanan disebut tersendiri."
 },
 {
 "t": "p",
-"x": "**Makna \"agar menyembah-Ku\".** Huruf *lam* adalah *lam* alasan; maksudnya \"karena Aku menghendaki (ridha dan cinta) mereka menyembah-Ku\". Ini bukan *iradah* sebagai sifat Ilahi yang menentukan kejadian (itu penggunaan lain dari kata yang sama); karena kenyataannya perbuatan makhluk bisa berlawanan dengan yang Allah ridhai. Ia menyebut Allah menciptakan manusia dengan susunan yang mengajak berpikir tentang adanya Tuhan dan menuntun ke tauhid, namun usaha manusia membelokkan amal dari jalur itu karena banyak sebab. Menurut Ibnu Asyur ini menggantikan beberapa penakwilan: mengkhususkan jin dan manusia pada yang beriman, menambah kata \"agar Aku perintahkan\", atau mengartikan ibadah sebagai rendah diri saat kesulitan (yang Ibnu Athiyyah sebut). Ia membantah semuanya dengan kenyataan bahwa banyak manusia dan jin tidak menyembah."
+"x": "**\"Innallaha huwar-razzaqu dzul-quwwatil-matin\".** Alasan bagi dua kalimat sebelumnya; \"rizq\" di sini mencakup harta dan makanan. \"Razzaq\" ialah yang banyak memberi rezeki; \"dzul-quwwah\" pemilik kekuatan yang bersih dari kekurangan; \"matin\" yang sangat kuat; beliau mengutip Al-Ghazali bahwa nama itu kembali ke makna kuasa, dan *Ma'arij An-Nur* yang menjelaskan \"matin\" sebagai kesempurnaan kekuatan yang tak ditandingi dan tak didekati ⚠️ *(kutipan Al-Ghazali dan Ma'arij An-Nur hanya lewat beliau; belum saya cek)*. Makna keseluruhannya: Allah Mahakaya mutlak, sehingga penciptaan makhluk bukan untuk menarik manfaat bagi-Nya, tetapi untuk memakmurkan alam dan menjalankan tatanan dengan mengikuti syariat yang dihimpun makna ibadah di ayat 56."
 },
 {
 "t": "p",
-"x": "**Arti ibadah dan sifat \"pembatasan\".** Dalam bahasa Arab sebelum istilah syariat, ibadah ialah menampakkan ketundukan kepada yang disembah serta meyakini ia memiliki manfaat dan mudarat secara hakiki dan terus-menerus; sehingga yang disembah adalah *ilah* (Al-Mu'minun 47). Pembatasan \"tidak ... kecuali\" menurut Ibnu Asyur adalah pembatasan *idhafi* (relatif), yaitu \"agar menyembah-Ku saja, bukan menyekutukan\", jadi bantahan terhadap syirik, bukan pembatasan hakiki: hikmah penciptaan banyak dan kita tak menyeluruh mengetahuinya (contoh: Hud 118–119; Maryam 21)."
-},
-{
-"t": "p",
-"x": "**Dua tingkat ibadah.** Pertama pengakuan tauhid, yang melenyapkan pendustaan terhadap Rasul; setelah beriman kepada Allah semata mereka patuh pada syariat yang disampaikan. Ibadah dalam arti istilah sunnah (seperti \"engkau menyembah Allah seakan melihat-Nya\" ⚠️) tidak cocok dijadikan alasan penciptaan karena taklif tidak merata di semua umat dan zaman, terutama masa fatrah. Namun taklif itu bertujuan maslahat manusia dunia-akhirat dan kesempurnaan jiwa, serta tertib masyarakat; jadi ibadah manusia pada Tuhannya tetap menjadi cara tercapainya maksud penciptaan secara kebiasaan. Ibnu Asyur menyebut Mujahid dan Zaid bin Aslam menafsirkan \"kecuali agar Aku perintah dan larang mereka\", dan Asy-Syathibi mengikutinya dalam *Al-Muwafaqat* (bagian tujuan syariat); ia menyatakan di pemahamannya ada yang perlu dikaji, dan mengajak pembaca memeriksa sendiri. *(Ini ijtihad Ibnu Asyur.)*"
-},
-{
-"t": "p",
-"x": "**Ayat 57–58.** \"Aku tidak menginginkan rezeki dari mereka dan tidak menginginkan mereka memberi-Ku makan.\" Ini penegasan bahwa penciptaan bukan demi manfaat bagi Allah, berbeda dengan kebiasaan pembuat yang membuat sesuatu untuk kepentingannya. Disebut rezeki (harta) lalu makanan karena itulah kebutuhan manusia yang paling berat, dan menyindir kaum musyrik yang menghadiahkan harta dan makanan kepada berhala yang diterima para penjaganya. Ayat 58: \"Sungguh Allah-lah Maha Pemberi Rezeki, Pemilik Kekuatan, Yang Maha Kokoh.\" Sebagai alasan bagi ayat sebelumnya. Menurut Ibnu Asyur nama *Al-Matin* termasuk asma' Allah, dikaitkan dengan kesempurnaan kekuatan sehingga tak ada yang menandingi. Pembatasan lewat kata ganti *huwa* menafikan sifat itu dari berhala. Ia menyebut Allah menciptakan makhluk demi kemakmuran bumi dan tertib masyarakat dengan mengikuti syariat yang terhimpun dalam makna ibadah."
+"x": "**Struktur kalimat.** Nama \"Allah\" disebut terang (bukan \"Aku\") agar kalimat itu berdiri sendiri seperti ungkapan penuh hikmah. Kata ganti pemisah \"huwa\" memberi pembatasan: tak ada pemberi rezeki, pemilik kekuatan, dan yang kuat selain Allah; pembatasan relatif terhadap berhala. Huruf ya pada \"ya'budun\" dan \"yuth'imun\" dibuang untuk meringankan."
 }
 ],
-"notes": [
-"⚠️ Hadits \"engkau menyembah Allah seakan melihat-Nya\" hanya saya tandai. Pendapat Mujahid, Zaid bin Aslam, dan Asy-Syathibi tentang \"agar Aku perintah dan larang\" dinukil sebagaimana Ibnu Asyur; saya tidak memeriksa *Al-Muwafaqat*. Penjelasan Ibnu Asyur tentang *iradah* dan perbedaan istilah Asy'ariyah dan Mu'tazilah saya ringkas; tanyakan kepada ustadz bila ingin memakainya untuk bahasan akidah."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Adz-Dzariyat 59–60 — Bagian azab yang setimpal, dan celaka pada hari yang dijanjikan",
+"title": "Ayat 59–60 — Bagian azab yang setimpal, dan celaka pada hari yang dijanjikan",
 "ref": "Adz-Dzariyat (page_id 9210–9213) · At-Tahrir wa at-Tanwir juz 26–27",
 "ayat": [
 "فَإِنَّ لِلَّذِينَ ظَلَمُوا ذَنُوبًا مِثْلَ ذَنُوبِ أَصْحَابِهِمْ فَلَا يَسْتَعْجِلُونِ (59)",
@@ -497,24 +798,30 @@
 "blocks": [
 {
 "t": "p",
-"x": "**Ayat 59.** \"Sungguh bagi orang-orang zalim ada bagian (*dzanub*) sebagaimana bagian kawan-kawan mereka, maka jangan minta Aku menyegerakan.\" Ini kesimpulan dari ayat 56: jika kaum musyrik tak mengesakan Allah dalam ibadah, bagi mereka ada bagian azab seperti umat-umat dahulu (ayat 32–46). Yang dimaksud \"zalim\" adalah syirik. *Dzanub* adalah timba besar yang penuh air; gambaran orang-orang yang menimba dari satu sumur dan masing-masing mendapat jatah yang sama. Ibnu Asyur menyebut hadits mimpi (Abu Bakar menimba satu atau dua timba) ⚠️ dan syair Alqamah bin Abdah yang memuji raja Al-Harits sehingga ia membebaskan saudaranya Sya's; hanya saya rujuk."
+"x": "**Ancaman bagi yang tak mengesakan Allah.** Menurut Ibnu Asyur, ayat 59 akibat dari ayat 56: karena maksudnya membatalkan penyembahan selain Allah. Jika musyrikin tak mengesakan-Ku dalam ibadah, mereka punya \"dzanub\" seperti \"dzanub\" kawan-kawan mereka, merujuk hukuman umat terdahulu di ayat 32–46. Maknanya: bila mereka menyerupai umat itu, mereka mendapat bagian azab yang besar seperti bagian umat itu. \"Alladzina zhalamu\" ialah musyrikin Arab, dan zalim di sini syirik."
 },
 {
 "t": "p",
-"x": "**\"Maka jangan meminta Aku menyegerakan.\"** Mereka mengejek dengan meminta azab disegerakan, seakan itu kabar dusta. Larangan di sini bernada sindiran, memperlihatkan murka Allah. Permintaan itu sebenarnya ditujukan kepada Nabi ﷺ, tetapi disandarkan kepada Allah untuk menunjukkan bahwa beliau hanya menyampaikan dari-Nya."
+"x": "**Makna \"dzanub\".** \"Dzanub\" (dengan dzal difathah) ialah ember besar untuk menimba dari sumur, dan tak disebut demikian kecuali penuh. Beliau menyebut hadits mimpi: Abu Bakar mengambil timba, menimba satu atau dua ember ⚠️ *(hadits hanya dirujuk lewat beliau; belum saya cek)*. Ungkapan ini perumpamaan: bagian musyrikin Arab disamakan dengan bagian orang-orang zalim umat lalu, seperti orang-orang menimba dari satu sumur dan bagian airnya sama, perumpamaan dari yang tak terindra ke yang terindra. Karena sesumur, umat lalu disebut \"ashhab\" (kawan) mereka. Beliau mengutip bait 'Alqamah bin 'Abadah dan jawaban sang raja (syair tidak saya salin)."
 },
 {
 "t": "p",
-"x": "**Ayat 60.** \"Maka celakalah orang-orang kafir dari hari yang dijanjikan kepada mereka.\" *Wail* berarti keburukan dan kondisi buruk; bisa pemberitahuan atau kutukan dan keheranan. Kata \"orang kafir\" diganti dari \"orang zalim\" karena sinonim sekaligus menyindir bahwa mereka tak bersyukur atas nikmat Pencipta. \"Hari mereka\" disandarkan pada mereka menandakan kekhususan. Ibnu Asyur menimbang dua tafsir: hari kiamat atau azab di dunia; ia menilai lebih kuat hari Badar karena disandarkan pada kafir Makkah yang tertentu, sedangkan hari kiamat umum bagi semua kafir. Ia menyebut keselarasan dengan kubur Badar, tempat jasad para pembesar mereka dilemparkan, serta syair Syaddad bin Al-Aswad (hanya dirujuk) dan sabda Nabi ﷺ di tepi sumur itu ⚠️."
+"x": "**\"Fala yasta'jilun\".** Ayat ini juga menghibur Nabi ﷺ dan dimaksudkan didengar musyrikin sebagai sindiran; dikuatkan dengan \"inna\" karena mereka mendustakan ancaman. Larangan \"jangan minta disegerakan\" akibatnya, karena mereka dahulu meminta azab disegerakan sebagai ejekan, seolah ancaman itu dusta. Meminta disegerakan disandarkan kepada Allah padahal mereka memintanya kepada Nabi ﷺ untuk menunjukkan bahwa Nabi menyampaikan dari Allah. Larangan di sini bermakna ejekan yang menunjukkan murka Allah; huruf ya dibuang untuk meringankan."
 },
 {
 "t": "p",
-"x": "**Penutup surat.** \"Dari hari mereka yang dijanjikan\" mengulang awal surat \"apa yang dijanjikan kepada kalian pasti benar\" (ayat 5). Ibnu Asyur menyebut ini *radd al-'ajz 'ala ash-shadr*, tanda bahwa surat telah selesai dan termasuk keindahan akhir surat."
+"x": "**\"Fawailul lilladzina kafaru min yaumihimulladzi yu'adun\".** Ancaman lain: celaka. \"Wail\" berarti keburukan dan buruknya keadaan (Al-Baqarah 79), dengan bentuk tak tentu untuk pengagungan; bisa berarti berita \"ada celaka bagi mereka\" atau seruan kecaman dan keheranan atas buruk keadaan mereka di hari yang dijanjikan. \"Alladzina kafaru\" ialah \"alladzina zhalamu\" juga, dengan sebutan terang untuk menegaskan dan menyiratkan mereka tak bersyukur atas nikmat Pencipta."
+},
+{
+"t": "p",
+"x": "**Hari apa itu?** Hari itu waktu turunnya azab. Bisa hari kiamat, bisa azab di dunia. Karena kata ganti merujuk kafir Makkah tertentu, beliau cenderung memaknainya hari yang khusus bagi mereka, yaitu hari Badar, sebab kiamat umum bagi semua kafir umat, tidak khusus mereka (bandingkan Al-Anbiya' 103 yang untuk orang beriman). Beliau mencatat kecocokan: \"dzanub\" cocok dengan \"qalib\" (sumur), dan sumur Badar tempat mayat para pemuka mereka dilempar; Nabi ﷺ berdiri di sumur itu berkata \"kami telah mendapati apa yang dijanjikan Tuhan kami benar, apakah kalian mendapati apa yang dijanjikan Tuhan kalian benar\" ⚠️ *(kisah Badar dan sabda ini hanya dirujuk lewat beliau; belum saya cek; beliau juga mengutip syair Syaddad bin Al-Aswad yang tidak saya salin)*. Menurut beliau ini dugaan makna yang \"lebih unggul\", bukan satu-satunya; kiamat tetap mungkin. Ini konteks tafsir sejarah, bukan ajakan kekerasan."
+},
+{
+"t": "p",
+"x": "**Penutup surat.** Ayat terakhir \"min yaumihimulladzi yu'adun\" dikembalikan kepada pembukaan \"innama tu'adun la shadiq\" (ayat 5), menandai selesainya surat; beliau menyebutnya keindahan penutup (\"bara'atul maqtha'\")."
 }
 ],
-"notes": [
-"⚠️ Hadits mimpi (Abu Bakar menimba) dan sabda Nabi ﷺ di sumur Badar hanya ditandai sebagaimana dibawa Ibnu Asyur. Syair Alqamah dan Syaddad bin Al-Aswad hanya dirujuk. Pilihan Ibnu Asyur bahwa \"hari\" yang dimaksud adalah Badar adalah pendapatnya sendiri; ia juga menyebut kemungkinan kiamat."
-]
+"notes": []
 },
 {
 "type": "verify",
@@ -524,19 +831,15 @@
 "blocks": [
 {
 "t": "p",
-"x": "Ini draf tafsir penuh yang saya tulis dari teks Ibnu Asyur, belum dibaca dan disahkan Ustadz. Jangan menyebutnya \"terverifikasi\"."
+"x": "Ini draf tafsir penuh dari teks Ibnu Asyur, belum dibaca dan disahkan Ustadz. Jangan menyebutnya \"terverifikasi\"."
 },
 {
 "t": "p",
-"x": "Hadits dan atsar hanya ditandai ⚠️, tidak dinilai. Fikih dan akidah (misalnya *araya*, makna ibadah, *iradah*) adalah penuturan Ibnu Asyur, bukan fatwa. Pendapatnya sendiri ditandai sebagai ijtihadnya."
+"x": "Hadits, atsar, sebab turun, qira'at, dan riwayat sejarah hanya ditandai ⚠️ dan dirujuk lewat beliau; tidak saya nilai dan belum saya cek. Pembahasan akidah, kebangkitan, azab, dan kisah umat terdahulu adalah penuturan Ibnu Asyur, bukan fatwa dan bukan seruan kekerasan. Klaim kebahasaan, sejarah, dan sains ditandai \"perlu dicek\". Syair yang dikutip beliau tidak saya salin."
 },
 {
 "t": "p",
-"x": "Syair yang dikutip Ibnu Asyur (Ibnu Zayyabah, Imru'ul Qais, Labid, Al-A'sya, Zuhair, Abu Qais bin Al-Aslat, Al-Farazdaq, Antarah, An-Nabighah, Alqamah, Syaddad bin Al-Aswad, dan lain-lain) tidak saya salin."
-},
-{
-"t": "p",
-"x": "Bagian awal surat (ayat 1–6) dan penjelasan nahwu serta qira'at hanya diringkas. Rentang halaman Shamela mengikuti urutan baca saya dan bisa meleset satu-dua halaman per bagian."
+"x": "Rentang halaman Shamela mengikuti urutan baca saya dan bisa meleset satu-dua halaman."
 }
 ]
 }
