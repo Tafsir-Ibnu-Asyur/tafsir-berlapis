@@ -122,6 +122,18 @@ async function route() {
   view.focus({ preventScroll: true });
 }
 
+const HAJI = [
+  ["Al-Baqarah 125–127", "Ka'bah, Maqam Ibrahim, membangun Rumah", '002', 339],
+  ["Al-Baqarah 158", "Shafa dan Marwah, haji dan umrah", '002', 413],
+  ["Al-Baqarah 196", "Sempurnakan haji dan umrah, ihshar, tamattu'", '002', 517],
+  ["Al-Baqarah 197", "Bulan haji, rafats-fusuq-jidal, bekal takwa", '002', 521],
+  ["Al-Baqarah 198–202", "Berdagang, Arafah, ifadhah, dzikir setelah manasik", '002', 524],
+  ["Ali 'Imran 96–97", "Rumah pertama, tanda nyata, kewajiban haji", '003', 84],
+  ["Al-Hajj 25–29", "Seruan haji, thawaf di Rumah yang Atiq", '022', 13],
+  ["Al-Hajj 30–37", "Syiar, hadyu, takwa hati", '022', 17],
+  ["Al-Fath 27", "Mimpi Rasulullah \ufdfa dan masuk Masjidil Haram", '048', 17],
+];
+
 // ---------- beranda ----------
 async function viewHome() {
   const idx = await getIndex();
@@ -147,7 +159,7 @@ async function viewHome() {
     <div id="lists">
       ${idx.some((s) => s.kind === 'muqaddimat') ? `<div class="group">Muqaddimat (pengantar kitab)</div><div class="list">${idx.filter((s) => s.kind === 'muqaddimat').map(item).join('')}</div>` : ''}
       <div class="group">Pembuka</div><div class="list">${idx.filter((s) => s.n === 1).map(item).join('')}</div>
-      ${pilihan.length ? `<div class="group">Ayat haji &amp; umrah (pilihan)</div><div class="list">${pilihan.map(item).join('')}</div>` : ''}
+      <div class="group">Pintasan ayat haji &amp; umrah</div><div class="list">${HAJI.map(([t, sub, id, i]) => `<a class="item" href="#/s/${id}/${i}" data-n="" data-name="${esc((t + ' ' + sub).toLowerCase())}"><span class="num">&#x2192;</span><span class="nm">${esc(t)}<small>${esc(sub)}</small></span><span class="ara"></span></a>`).join('')}</div>
       <div class="group">Juz 'Amma</div><div class="list">${idx.filter((s) => s.n >= 78).map(item).join('')}</div>
       <div class="group">Surat lain yang sudah tersedia</div><div class="list">${before.map(item).join('')}</div>
     </div>`;
