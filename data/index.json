@@ -110,11 +110,10 @@
 {
 "n": 2,
 "id": "002",
-"name": "Al-Baqarah (ayat pilihan)",
+"name": "Al-Baqarah",
 "ar": "سُورَةُ الْبَقَرَةِ",
-"segs": 27,
-"words": 13608,
-"kind": "pilihan"
+"segs": 765,
+"words": 142636
 },
 {
 "n": 3,
