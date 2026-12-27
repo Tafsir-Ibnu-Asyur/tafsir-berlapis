@@ -3,7 +3,7 @@
 "id": "059",
 "name": "Al-Hasyr",
 "ar": "سُورَةُ الْحَشْرِ",
-"source": "Ibnu Asyur, At-Tahrir wa at-Tanwir, juz 28, hlm. 62–128 (Shamela book_id 9776, page_id 9668–9734). Tafsir penuh satu surat, ditulis dalam bahasa ringan.",
+"source": "Ibnu Asyur, At-Tahrir wa at-Tanwir, juz 28 (Shamela book_id 9776, page_id 9668 dst.). Tafsir penuh satu surat, ditulis dalam bahasa ringan.",
 "sections": [
 {
 "type": "intro",
@@ -13,15 +13,15 @@
 "blocks": [
 {
 "t": "p",
-"x": "**Nama.** Surat ke-59 ini bernama Al-Hasyr. Ibnu Asyur menyebut bahwa Ibnu Abbas menamainya \"Surat Bani an-Nadhir\" (riwayat Al-Bukhari lewat Said bin Jubair). Ia juga membawakan hadits At-Tirmidzi dari Ma'qil bin Yasar tentang keutamaan tiga ayat terakhirnya; hadits itu hanya saya tandai ⚠️, tidak saya nilai."
+"x": "**Nama.** Menurut Ibnu Asyur, surat ini masyhur disebut \"Al-Hasyr\", dan Nabi ﷺ sendiri menyebutnya begitu. Beliau menyebut riwayat At-Tirmidzi dari Ma'qil bin Yasar tentang membaca tiga ayat terakhir surat Al-Hasyr di pagi hari ⚠️ *(hadits ini hanya dirujuk lewat beliau; belum saya cek, tidak saya nilai)*. Dalam *Shahih Al-Bukhari*, Sa'id bin Jubair bertanya kepada Ibnu 'Abbas tentang surat Al-Hasyr, dan dijawab \"katakan: surat Bani An-Nadhir\" ⚠️ *(riwayat ini juga hanya lewat beliau)*. Beliau menilai penjelasan terbaik ialah surat ini punya dua nama."
 },
 {
 "t": "p",
-"x": "**Turun di mana dan kapan.** Madaniyah, tanpa perbedaan pendapat. Jumlah ayatnya 24. Turun sesudah pengusiran Bani an-Nadhir pada tahun 4 H. Menurut urutan Jabir bin Zaid, ia surat ke-98 yang turun, sesudah Al-Bayyinah dan sebelum An-Nashr."
+"x": "**Mengapa dua nama.** \"Al-Hasyr\" karena kata \"hasyr\" disebut di dalamnya dan karena di dalamnya diceritakan pengusiran Bani An-Nadhir dari kampung mereka bernama Az-Zahrah dekat Madinah; mereka pergi ke Syam (Ariha dan Adzri'at), sebagian ke Khaibar, dan sebagian ke Al-Hirah ⚠️ *(rincian sejarah ini penuturan beliau; perlu dicek)*. \"Bani An-Nadhir\" karena kisah mereka disebut di dalamnya."
 },
 {
 "t": "p",
-"x": "**Isi pokok.** Hukum harta Bani an-Nadhir, pujian untuk Muhajirin dan Anshar, janji palsu kaum munafik kepada Yahudi, perintah bertakwa, keagungan Al-Qur'an, lalu daftar nama-nama Allah yang indah di penutup."
+"x": "**Madaniyyah dan urutan turun.** Madaniyyah menurut kesepakatan. Ke-98 dalam urutan turun menurut Jabir bin Zaid, sesudah surat Al-Bayyinah dan sebelum An-Nashr. Turun setelah Bani An-Nadhir diusir pada tahun 4 H. Jumlah ayatnya 24 menurut kesepakatan penghitung."
 }
 ]
 },
@@ -33,297 +33,755 @@
 "blocks": [
 {
 "t": "p",
-"x": "Surat ini mengisahkan satu peristiwa lalu menariknya menjadi pelajaran. Allah menolong kaum muslimin atas Bani an-Nadhir tanpa perang besar. Ibnu Asyur membaca ini sebagai nikmat besar yang menuntut syukur, yaitu takwa."
+"x": "Menurut Ibnu Asyur, para ulama sepakat surat ini turun tentang Bani An-Nadhir, tetapi tak menetapkan tujuan pastinya. Yang tampak baginya: tujuan pokoknya hukum harta Bani An-Nadhir setelah kemenangan atas mereka."
 },
 {
 "t": "p",
-"x": "Karena itu surat ini berpindah dari kisah, ke aturan pembagian harta (*fai'*), ke pujian bagi orang-orang saleh, ke celaan bagi munafik, lalu ke seruan takwa dan renungan tentang Al-Qur'an. Penutupnya menyebut nama-nama Allah yang cocok dengan semua isi surat: ada yang menenangkan mukmin, ada yang menakutkan pembangkang."
+"x": "Isinya: apa yang ada di langit dan bumi bertasbih dan menjadi milik Allah; nikmat Allah dalam mengusir Bani An-Nadhir meski mereka kuat dan berbenteng, sebagai tanda pertolongan bagi Rasulullah ﷺ; tindakan kaum muslimin merusak harta mereka dan hukum pembagian harta itu; pengagungan Muhajirin, Anshar, dan orang-orang beriman sesudah mereka; pembongkaran rahasia kaum munafik dan janji kosong mereka kepada Bani An-Nadhir; kepengecutan dan perpecahan mereka; perumpamaan bujukan munafik dengan bujukan setan kepada manusia kafir; perintah takwa dan melihat apa yang dipersiapkan untuk esok; keagungan Al-Qur'an; dan penutup dengan sifat-sifat Allah yang agung."
+},
+{
+"t": "p",
+"x": "Menurut beliau, di sela-sela itu ada isyarat hikmah syariat perpindahan harta di antara kaum muslimin agar tak menyulitkan pemilik harta, dan perintah mengikuti apa yang Allah syariatkan lewat Rasul-Nya. Ini konteks sejarah dan hukum, bukan seruan kekerasan."
 }
 ]
 },
 {
 "type": "segment",
-"title": "Al-Hasyr 1–2 — Semua bertasbih, dan Bani an-Nadhir diusir sebelum sempat mengira",
-"ref": "Al-Hasyr 1–2 · At-Tahrir wa at-Tanwir juz 28 (Shamela page_id 9668–9734, bagian awal)",
+"title": "Ayat 1 — Semua yang di langit dan bumi bertasbih kepada Allah",
+"ref": "Al-Hasyr (page_id 9670–9671) · At-Tahrir wa at-Tanwir juz 28",
 "ayat": [
-"سَبَّحَ لِلَّهِ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ وَهُوَ الْعَزِيزُ الْحَكِيمُ (1)",
+"سَبَّحَ لِلَّهِ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ وَهُوَ الْعَزِيزُ الْحَكِيمُ (1)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Pembuka yang mengingatkan.** Menurut Ibnu Asyur, surat dibuka dengan kabar bahwa seisi langit dan bumi bertasbih kepada Allah sebagai pengingat bagi kaum mukmin agar bertasbih sebagai syukur atas kemenangan merebut negeri Bani An-Nadhir, seolah dikatakan: \"bertasbihlah kepada Allah sebagaimana seisi langit dan bumi bertasbih\". Juga sindiran bagi kaum yang surat ini turun tentang mereka: apa yang menimpa mereka akibat kesombongan mereka dari bertasbih dengan sebenar-benarnya, yaitu membenarkan Rasul-Nya, karena mereka berpaling dari memperhatikan dalil kerasulan atau menolak mengakuinya."
+},
+{
+"t": "p",
+"x": "**Beda dengan awal surat Al-Hadid.** Pembahasan lafaznya seperti awal Al-Hadid; bedanya di sana \"ma fis samawati wal ardh\" dan di sini \"ma fis samawati wa ma fil ardh\". Menurut beliau, awal Al-Hadid mencakup dalil kebesaran dan sifat Allah serta keesaan-Nya dalam menciptakan langit dan bumi, sehingga dalilnya adalah keseluruhan isi keduanya dalam satu kata \"ma\". Awal Al-Hasyr diarahkan untuk mengingat karunia Allah pada kaum muslimin dalam peristiwa di bumi, yaitu kekalahan Bani An-Nadhir, sehingga penduduk bumi dikhususkan dengan \"ma\" tersendiri. Pola ini juga ada pada pembuka Ash-Shaff, Al-Jumu'ah, dan At-Taghabun. Kata kerja lampau \"sabbaha\" dipakai karena tasbih syukur itu atas nikmat yang telah lewat sebelum surat turun, yaitu pengusiran Bani An-Nadhir."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 2 — Allah mengeluarkan Bani An-Nadhir dari rumah-rumah mereka",
+"ref": "Al-Hasyr (page_id 9671–9675) · At-Tahrir wa at-Tanwir juz 28",
+"ayat": [
 "هُوَ الَّذِي أَخْرَجَ الَّذِينَ كَفَرُوا مِنْ أَهْلِ الْكِتَابِ مِنْ دِيَارِهِمْ لِأَوَّلِ الْحَشْرِ مَا ظَنَنْتُمْ أَنْ يَخْرُجُوا وَظَنُّوا أَنَّهُمْ مَانِعَتُهُمْ حُصُونُهُمْ مِنَ اللَّهِ فَأَتَاهُمُ اللَّهُ مِنْ حَيْثُ لَمْ يَحْتَسِبُوا وَقَذَفَ فِي قُلُوبِهِمُ الرُّعْبَ يُخْرِبُونَ بُيُوتَهُمْ بِأَيْدِيهِمْ وَأَيْدِي الْمُؤْمِنِينَ فَاعْتَبِرُوا يَاأُولِي الْأَبْصَارِ (2)"
 ],
 "blocks": [
 {
 "t": "p",
-"x": "**Ayat 1.** Surat dibuka dengan tasbih: semua yang di langit dan di bumi menyucikan Allah. Ibnu Asyur menyebut ini pembuka yang pas untuk surat tentang kemenangan. Yang menang sebenarnya Allah, Yang Mahaperkasa dan Mahabijaksana. Kaum muslimin tidak boleh membanggakan diri."
+"x": "**Mengapa kalimat ini berdiri sendiri.** Menurut Ibnu Asyur, \"Dialah yang mengeluarkan orang-orang kafir dari Ahli Kitab...\" bisa dipahami tiga cara: sebagai pengagungan Allah yang berdiri sendiri dan mengisyaratkan wajibnya bersyukur atas pengusiran yang menakjubkan itu; sebagai alasan bagi ajakan bertasbih tadi sekaligus sindiran bagi Ahli Kitab dan munafik; atau sebagai penjelasan atas \"Dia Maha Perkasa, Maha Bijaksana\". Semuanya mengingatkan nikmat Allah atas kaum muslimin dan menyiapkan pokok surat: pembagian harta Bani An-Nadhir."
 },
 {
 "t": "p",
-"x": "**Ayat 2: apa itu \"awal pengumpulan\"?** Allah mengeluarkan orang kafir ahli kitab dari rumah mereka *li-awwal al-hasyr*. *Hasyr* artinya mengumpulkan dan menggiring keluar. Menurut Ibnu Asyur, \"awal\" ini bukan Hari Kiamat. Ia tidak sepakat dengan pendapat Al-Hasan itu. Maksudnya pengusiran pertama, dan juga pengusiran Yahudi pertama dari Jazirah Arab. Pengusiran itu disempurnakan kemudian oleh Umar."
+"x": "**Pembatasan yang dimaksud.** Menyebut Allah sebagai Pelaku pengusiran membatasi pengakuan itu pada-Nya. Menurut beliau pembatasan ini bersifat anggapan, karena usaha kaum mukmin dan sebab-sebab yang mereka tempuh, seperti merobohkan rumah Bani An-Nadhir, dianggap tak bernilai di samping peran Allah. Karena itu \"kalian tak mengira mereka akan keluar\" menjadi alasan pembatasan. \"Mereka mengira benteng mereka akan melindungi mereka dari Allah\": mereka yakin tak akan terusir karena bersandar pada benteng, sehingga hal yang diyakini tak disebutkan, cukup alasannya."
 },
 {
 "t": "p",
-"x": "**Benteng mereka.** Ayat ini bilang kaum muslimin tidak mengira mereka akan keluar, dan mereka sendiri mengira bentengnya melindungi dari Allah. Ibnu Asyur menyebut nama-nama benteng itu (Al-Kutaibah, Al-Watih, As-Sulalim, An-Nathat, Al-Wakhdah, Syaqq). \"Allah mendatangi mereka dari arah yang tak mereka sangka\" berarti kekalahan datang dari dalam hati: Allah melemparkan rasa takut ke dalamnya."
+"x": "**Siapa mereka.** \"Orang-orang kafir dari Ahli Kitab\" ialah Bani An-Nadhir, kabilah Yahudi yang tinggal di tanah Arab bersama sepupu mereka Quraizhah dan Yahudi Khaibar, semuanya dari keturunan Harun ﷺ menurut beliau; Bani An-Nadhir dan Quraizhah dijuluki \"dua kabilah kahin\" (penjaga urusan agama). Beliau menuturkan kisah bagaimana leluhur mereka tinggal di tanah Arab: Musa mengirim sekelompok dari nenek moyang mereka memerangi bangsa 'Amaliq di dekat Syam, mereka lalai, Musa wafat, mereka pulang ke Ariha, ditolak kaum mereka karena dianggap membangkang, lalu pergi ke Jazirah Arab dan membangun benteng serta kampung di sekitar Yatsrib bernama Az-Zahrah. Di antara mereka ada orang kaya seperti As-Samau'al bin 'Adiya, Ka'b bin Al-Asyraf, dan Ibnu Abi Al-Huqaiq; mereka bersekutu dengan Aus dan Khazraj ⚠️ *(seluruh kisah asal-usul ini penuturan beliau; perlu dicek)*. Mereka disebut \"yang kafir\" karena kufur kepada Muhammad ﷺ, dan \"dari Ahli Kitab\" dijelaskan khusus Yahudi supaya tak disangka ancaman untuk musyrik Makkah atau Madinah. Alasannya sama dengan Al-Baqarah 89–90."
 },
 {
 "t": "p",
-"x": "**Sebab-sebab yang disebut.** Ibnu Asyur membawakan beberapa penuturan: Ka'ab bin Al-Asyraf dan perjanjiannya dengan Makkah; riwayat Ibnu Ishaq tentang Amr bin Umayyah dan diyat dua orang Bani Amir; janji palsu Abdullah bin Ubay. Mereka akhirnya boleh pergi dengan syarat membawa harta yang bisa dimuat unta, tiga rumah tangga per unta. Mereka merobohkan rumah sendiri, dan kaum muslimin merobohkan sisanya."
+"x": "**Latar kejadian menurut jumhur ahli tafsir ⚠️.** Beliau menukil: Bani An-Nadhir berdamai dengan Nabi ﷺ agar tak memihak siapa pun; ada yang mengatakan damai itu setelah Badar. Setelah kekalahan di Uhud mereka melanggar janji dan hendak berdamai dengan musyrik Makkah; Ka'b bin Al-Asyraf berangkat ke Makkah dengan sekitar empat puluh penunggang dan bersekutu dengan musyrikin di Ka'bah; setelah wahyu memberitahu, Nabi memerintahkan Muhammad bin Maslamah membunuh Ka'b dan ia dibunuh secara diam-diam di bentengnya, kisah yang ada di kitab sunnah dan sirah. Ibnu Ishaq menyebut sebab lain: setelah peristiwa Bi'r Ma'unah (Safar tahun 4 H), 'Amr bin Umayyah Adh-Dhamri membunuh dua lelaki Bani 'Amir yang punya perjanjian dengan Nabi, mengira membalas Bi'r Ma'unah; Nabi berkata akan membayar diyat keduanya dan pergi ke Bani An-Nadhir meminta bantuan karena mereka bersekutu dengan Bani 'Amir; mereka menyembunyikan niat khianat terhadap Nabi, Allah memberitahu beliau, lalu beliau memerintahkan kaum muslimin bersiap. *(Semua nukilan ini hanya dirujuk lewat beliau; belum saya cek di kitab sirah, tidak saya nilai, dan rinciannya perlu dicek.)*"
 },
 {
 "t": "p",
-"x": "**\"Maka ambillah pelajaran\".** Kata *i'tibar* di akhir ayat dipakai sebagian ulama ushul sebagai dalil qiyas. Ibnu Asyur menyebutnya sebagai pendapat mereka, bukan kesepakatan."
+"x": "**Pengepungan dan pengusiran ⚠️.** Menurut penuturan beliau, pada Rabi'ul Awal tahun 4 H Nabi dan kaum muslimin mendatangi mereka dan menyuruh mereka keluar; mereka menolak dan bersiap perang; 'Abdullah bin Ubay bin Salul mengirim kabar agar jangan keluar dan berjanji membantu bersama dua ribu orang dan Quraizhah serta sekutu dari Ghathafan. Mereka dikepung, menunggu bantuan yang tak datang, lalu Allah menimpakan rasa gentar ke hati mereka, mereka meminta damai, Nabi hanya menerima pengusiran, dan disepakati setiap tiga rumah boleh membawa satu muatan unta dari harta mereka; mereka merobohkan rumah sendiri untuk membawa kayu dan pintunya. Sebagian pergi ke Khaibar, sedikit ke Syam (Ariha dan Adzri'at), dan sedikit ke Al-Hirah. *(Penuturan sejarah ini hanya dari beliau; perlu dicek.)*"
+},
+{
+"t": "p",
+"x": "**\"Li awwalil hasyr\".** Lam di sini penunjuk waktu, bermakna \"pada\", seperti \"alangkah baiknya andai aku mendahulukan untuk hidupku\" (Al-Fajr 24). Artinya Allah mengusir mereka pada awal pengumpulan yang ditentukan bagi mereka; ini isyarat bahwa Allah menakdirkan mereka keluar dari semua negeri di tanah Arab, dan \"al\" menunjuk yang sudah dikenal. \"Hasyr\" ialah mengumpulkan orang di satu tempat (Asy-Syu'ara' 36–37); di sini maksudnya mengumpulkan Yahudi Jazirah Arab untuk keluar, setara dengan \"jala'\" bila yang diusir sekelompok besar. Menurut beliau bukan hasyr hari kiamat, karena tak cocok dengan kata \"awwal\". Beliau menyebut Al-Hasan yang menafsirkannya hasyr kiamat dan lahirnya anggapan bahwa kiamat berlangsung di Syam, yang dihindari Ibnu 'Abbas dengan menamai surat ini \"Bani An-Nadhir\" ⚠️ *(pendapat Al-Hasan hanya dirujuk lewat beliau; belum saya cek)*."
+},
+{
+"t": "p",
+"x": "**\"Awwal\" dan sabda Nabi.** Menurut beliau \"awwal\" mengisyaratkan pengusiran bertahap sampai semua Yahudi keluar, yang dikaitkan dengan wasiat Nabi menjelang wafat \"tidak boleh ada dua agama di Jazirah Arab\" dan dilaksanakan 'Umar bin Al-Khaththab ketika mengusir Yahudi dari seluruh negeri Arab ⚠️ *(hadits dan pelaksanaan 'Umar hanya dirujuk lewat beliau; belum saya cek, tidak saya nilai)*. Ada juga yang menyebut \"awwal\" karena itulah pengusiran pertama mereka, sebab Yahudi diusir dari Palestina dua kali (zaman Bukhtanashar dan Titus), sedangkan Bani An-Nadhir selamat karena tinggal di tanah Arab ⚠️ *(klaim sejarah perlu dicek)*."
+},
+{
+"t": "p",
+"x": "**\"Wa zhannu annahum mani'atuhum hushunuhum\".** Menurut beliau, dugaan kaum muslimin dan Ahli Kitab sama: mustahil mengusir Bani An-Nadhir karena kuatnya benteng. Susunan kalimat memulai dengan kata ganti \"mereka\" sebelum \"benteng\" untuk menyiratkan mereka tertipu oleh diri sendiri, merasa perkasa, dan kekuatan benteng bagian dari kekuatan mereka. Beliau menyebut benteng mereka enam dengan nama-nama yang ia sebut (di antaranya Al-Kutaibah, Al-Wathih, As-Sulalim, An-Nathah, Al-Wakhdah, dan Syaqq) ⚠️ *(nama-nama ini hanya dirujuk lewat beliau; perlu dicek, sebab beliau sendiri tadi menyebut lima)*."
+},
+{
+"t": "p",
+"x": "**Urutan kalimat.** Menurut Ibnu Asyur, kata \"mani'atuhum\" (sifat) didahulukan atas \"hushunuhum\" (nama) untuk menekankan pentingnya kekuatan benteng dalam dugaan mereka, dan beliau menyebut itu pilihan balaghah dibanding kemungkinan nahwu lain. Beliau mengutip satu bait yang dinisbatkan kepada Dzur Rummah dari Al-Marzuqi sebagai contoh; syair tidak saya salin."
+},
+{
+"t": "p",
+"x": "**\"Fa ataahumullahu min haitsu lam yahtasibu\".** Menurut beliau, ini perumpamaan: Allah memudahkan sebab-sebab penyerahan diri mereka setelah mereka bertekad bertahan dan memiliki pasukan dan perbekalan, padahal pengepungan tak lama. Itu seperti orang yang berjaga dari musuh di segala arah, lalu musuh datang dari sisi yang tak dijaga; mirip perumpamaan \"fatamorgana\" di An-Nur 39. \"Ihtisab\" ialah menyangka dengan kuat: mereka hanya mempersiapkan benteng dan tak sadar kekuatan Allah di atas kekuatan mereka."
+},
+{
+"t": "p",
+"x": "**\"Wa qadzafa fi qulubihimur ru'b\".** \"Qadzf\" ialah melempar kuat dengan tangan, dipinjam untuk terjadinya sesuatu dengan cepat: rasa gentar hadir tiba-tiba tanpa sebab yang didahului. Karena itu tak dipakai kata \"qadzf\" di Ali 'Imran 151 (\"Kami akan masukkan rasa gentar\"). Ini bagian dari \"Allah mendatangi mereka dari arah tak disangka\", disebut khusus untuk menunjukkan kekaguman akan perbuatan Allah (menyebut yang khusus setelah yang umum). \"Ru'b\" ialah takut dan panik yang sangat; beliau mengaitkannya dengan sabda \"aku ditolong dengan rasa gentar (di hati musuh)\" ⚠️ *(hadits ini hanya dirujuk lewat beliau; belum saya cek)*."
+},
+{
+"t": "p",
+"x": "**\"Yukhribuna buyutahum bi aidihim wa aidil mu'minin\".** Kalimat ini keadaan yang mengandung kekaguman atas kacaunya urusan mereka: mereka merobohkan rumah sendiri dengan pilihan sendiri, tetapi pendorongnya terpaksa. Jumhur membaca \"yukhribuna\", Abu 'Amr membaca \"yukharribuna\"; keduanya satu makna dan menurut Sibawaih dua pola itu bergantian ⚠️ *(qira'at dan nukilan Sibawaih hanya dirujuk lewat beliau; belum saya cek)*. Isyaratnya: Bani An-Nadhir merobohkan rumah demi mengambil kayu dan pintu yang bisa dibawa, dan kaum mukmin merobohkan sisanya tiap kali mereka menempati tempat yang ditinggalkan. \"Dengan tangan kaum mukmin\" menurut beliau majaz akal: mereka menjadi sebab robohnya sisa rumah oleh kaum mukmin. Beliau menjelaskan secara nahwu bahwa gabungan dua kata \"tangan\" itu pemakaian yang teliti."
+},
+{
+"t": "p",
+"x": "**\"Fa'tabiru ya ulil abshar\".** \"I'tibar\" ialah memperhatikan dalil sesuatu atas konsekuensi, akibat, dan sebabnya, dari \"'ibrah\" yaitu nasihat (lihat Yusuf 111). Seruannya kepada siapa saja; \"orang yang punya penglihatan\" karena pelajaran dari keadaan Bani An-Nadhir terang bagi siapa pun yang melihat bekas negeri mereka: kuasa Allah mengusir mereka dan memenangkan kaum muslimin tanpa pertempuran, kemenangan kebenaran atas kebatilan dan kaum yakin atas kaum ragu. Beliau menyebut sebagian ulama ushul berdalil dengan ayat ini atas kehujahan qiyas dengan alasan qiyas termasuk i'tibar ⚠️ *(pendapat ulama ushul hanya dirujuk lewat beliau; tidak saya nilai; ini pembahasan ilmiah, bukan fatwa)*."
 }
 ],
-"notes": [
-"⚠️ Riwayat sebab turun (Ka'ab bin Al-Asyraf, Ibnu Ishaq, Abdullah bin Ubay) adalah penuturan Ibnu Asyur; saya tidak menilai sanadnya.",
-"Nama-nama benteng dan hitungan tiga rumah tangga per unta saya sampaikan sebagaimana beliau tulis; perlu dicek ulang bila dijadikan rujukan sejarah."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Al-Hasyr 3–5 — Ditetapkan pengusiran, menentang Allah dan Rasul, dan pohon kurma yang ditebang",
-"ref": "Al-Hasyr 3–5 · juz 28, bagian awal",
+"title": "Ayat 3 — Andai Allah tak menetapkan pengusiran, mereka diazab di dunia",
+"ref": "Al-Hasyr (page_id 9679) · At-Tahrir wa at-Tanwir juz 28",
 "ayat": [
-"وَلَوْلَا أَنْ كَتَبَ اللَّهُ عَلَيْهِمُ الْجَلَاءَ لَعَذَّبَهُمْ فِي الدُّنْيَا وَلَهُمْ فِي الْآخِرَةِ عَذَابُ النَّارِ (3)",
-"ذَلِكَ بِأَنَّهُمْ شَاقُّوا اللَّهَ وَرَسُولَهُ وَمَنْ يُشَاقِّ اللَّهَ فَإِنَّ اللَّهَ شَدِيدُ الْعِقَابِ (4)",
+"وَلَوْلَا أَنْ كَتَبَ اللَّهُ عَلَيْهِمُ الْجَلَاءَ لَعَذَّبَهُمْ فِي الدُّنْيَا وَلَهُمْ فِي الْآخِرَةِ عَذَابُ النَّارِ (3)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Kalimat sisipan.** Menurut Ibnu Asyur, kalimat ini sisipan yang timbul dari ayat 2. Maksudnya: Allah mengusir mereka sebagai hukuman atas kekufuran dan pendustaan terhadap Rasul ﷺ (seperti ayat 4); andai tak dihukum dengan pengusiran, mereka dihukum dengan pembunuhan dan penawanan karena mereka layak dihukum. Bila Allah tak memasukkan rasa gentar sehingga mereka menyerah, mereka akan dihukum dengan lapar pengepungan, dan negeri mereka ditaklukkan dengan paksa. Ini konteks sejarah, bukan seruan kekerasan."
+},
+{
+"t": "p",
+"x": "**Makna \"mengazab\" dan \"jala'\".** \"Azab\" di sini ialah rasa sakit yang tampak di badan: pembunuhan, luka, penawanan, penghinaan; sedangkan pengusiran musibah yang dirasa batin. \"Lau la\" menunjukkan terhalangnya jawaban karena adanya syarat: karena Allah menakdirkan pengusiran, azab lain di dunia tak terjadi. Menurut beliau hikmahnya agar kaum muslimin memperoleh tanah, rumah, dan kebun mereka tanpa kehilangan jiwa seperti dalam perang, sebab Allah hendak menjaga kekuatan kaum muslimin untuk penaklukan berikutnya. Jadi bukan demi kasih sayang atau kemuliaan mereka, meski mereka memilihnya daripada perang."
+},
+{
+"t": "p",
+"x": "**\"Kataba 'alaihimul jala'\".** \"Menuliskan\" berarti menakdirkan sepasti tertulis. Wujud takdir itu ialah rentetan bencana mereka: pengusiran Bani An-Nadhir, lalu penaklukan Quraizhah, lalu Khaibar ⚠️ *(urutan sejarah ini penuturan beliau; perlu dicek)*. \"Jala'\" ialah keluar dari tanah air dengan niat tak kembali; beliau mengutip satu bait Zuhair; syair tidak saya salin."
+},
+{
+"t": "p",
+"x": "**\"Wa lahum fil akhirati 'adzabun nar\".** Menurut Ibnu Asyur, kalimat ini disambung pada awal ayat 3 atau pada ayat 2, bukan pada jawaban \"lau la\", sebab azab neraka tetap menimpa mereka, tidak batal. Maksudnya berhati-hati agar tak disangka pengusiran menggantikan azab dunia dan akhirat. Beliau juga menjelaskan secara nahwu bahwa \"an\" setelah \"lau la\" adalah mashdariyah."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 4 — Sebabnya: mereka menentang Allah dan Rasul-Nya",
+"ref": "Al-Hasyr (page_id 9680–9681) · At-Tahrir wa at-Tanwir juz 28",
+"ayat": [
+"ذَلِكَ بِأَنَّهُمْ شَاقُّوا اللَّهَ وَرَسُولَهُ وَمَنْ يُشَاقِّ اللَّهَ فَإِنَّ اللَّهَ شَدِيدُ الْعِقَابِ (4)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Menunjuk semuanya.** Menurut Ibnu Asyur, \"yang demikian itu\" menunjuk pada semua yang tadi: pengusiran, rasa gentar, perobohan rumah, dan azab yang disiapkan di akhirat. Huruf \"ba\" menunjukkan sebab."
+},
+{
+"t": "p",
+"x": "**\"Syaqqu\".** \"Musyaqqah\" ialah permusuhan dan pertentangan (An-Nahl 27), dari kata \"syiqq\" (sisi), seperti \"muhadadah\" dari \"hadd\" (batas). Beliau menyebut Bani An-Nadhir memusuhi kaum muslimin setelah menetap di Madinah, merugikan munafik, dan berjanji dengan musyrik Makkah ⚠️ *(penuturan sejarah beliau; perlu dicek)*."
+},
+{
+"t": "p",
+"x": "**Nama Rasul disambung dengan nama Allah.** Pada kalimat pertama nama Rasul ﷺ disambung pada nama Allah untuk mengagungkan beliau dan menegaskan bahwa taat kepada beliau taat kepada Allah, karena beliau hanya menyeru kepada apa yang Allah perintahkan untuk disampaikan; pada kalimat kedua tak disebut karena sudah dipahami. \"Yusyaqqi\" dibaca idgham (Hijaz memakai bentuk tak diidghamkan) ⚠️ *(keterangan bahasa dan qira'at hanya dirujuk lewat beliau; belum saya cek)*. \"Fa innallaha syadidul 'iqab\" adalah penutup bersifat umum: Allah keras hukuman-Nya bagi siapa saja yang memusuhi-Nya, dari mereka maupun selain mereka."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 5 — Memotong pohon kurma atau membiarkannya: dengan izin Allah",
+"ref": "Al-Hasyr (page_id 9681–9683) · At-Tahrir wa at-Tanwir juz 28",
+"ayat": [
 "مَا قَطَعْتُمْ مِنْ لِينَةٍ أَوْ تَرَكْتُمُوهَا قَائِمَةً عَلَى أُصُولِهَا فَبِإِذْنِ اللَّهِ وَلِيُخْزِيَ الْفَاسِقِينَ (5)"
 ],
 "blocks": [
 {
 "t": "p",
-"x": "**Ayat 3–4.** Seandainya Allah tidak menetapkan pengusiran bagi mereka, Dia akan menyiksa mereka di dunia. Ibnu Asyur menjelaskan ini keringanan dalam bentuk ketetapan: pengusiran lebih ringan daripada pembunuhan dan penawanan. Sebabnya (ayat 4): mereka *syaqqu*, memisahkan diri ke satu sisi dan menentang Allah dan Rasul-Nya."
+"x": "**Awal pokok hukum harta.** Menurut Ibnu Asyur, ayat ini membuka maksud surat: hukum harta Bani An-Nadhir. Ia merujuk pada kejadian saat pengepungan: sebelum menyerah, mereka berlindung di benteng, kebun mereka di luar kampung dan disebut Al-Buwairah. Sebagian kaum muslimin menebang sebagian kurma mereka. Ada yang mengatakan atas perintah Nabi ﷺ, ada yang mengatakan tanpa perintah tetapi beliau tak melarang; sebagian mengatakan untuk meluaskan tempat perkemahan, sebagian untuk menakut-nakuti dan menyakiti musuh. Sebagian pasukan menahan diri dan berkata jangan menebang apa yang Allah anugerahkan kepada kita. Disebutkan yang ditebang enam atau dua pohon. Yahudi menyindir: \"Bukankah engkau mengaku nabi yang menghendaki perbaikan? Apakah menebang kurma dan membakar pohon itu perbaikan?\" Lalu turun ayat ini ⚠️ *(seluruh rincian ini hanya dirujuk lewat beliau; belum saya cek, tidak saya nilai)*."
 },
 {
 "t": "p",
-"x": "**Ayat 5: pohon *linah*.** Pohon kurma yang kamu tebang atau kamu biarkan berdiri, semuanya dengan izin Allah, dan agar orang fasik dihinakan. Ibnu Asyur menyebut kaum muslimin berbeda sikap: sebagian menebang, sebagian melarang. Ayat ini turun sebagai penegasan bahwa kedua-duanya sah. Ia menyebut pendapat Mujahid dan pendapat Malik bahwa merusak harta musuh boleh bila diperlukan. Ia juga meragukan riwayat bahwa pohon itu dibakar. Syair Hassan bin Tsabit dan Abu Sufyan bin Al-Harits tentang peristiwa ini hanya dirujuk."
+"x": "**Maknanya.** Menurut beliau, yang ditebang bermaksud memaksa musuh menyerah, menanamkan rasa gentar, dan merendahkan mereka dengan memperlihatkan harta terbaik mereka rentan dirusak; yang dibiarkan tak ditebang pun mengandung maslahat sebab akan menjadi milik kaum muslimin sebagai fai'. Dua maslahat bertentangan, maka Allah menetapkan pilihan bagi kaum muslimin. Keduanya \"dengan izin Allah\": diridai-Nya (kiasan \"izin\" menjadi \"rida\"), atau \"izin\" Rasul bila terbukti beliau mengizinkan di awal lalu menyuruh berhenti. Beliau menilai ucapan para imam tak jelas tentang izin awal Nabi, dan yang paling jelas ialah pendapat Mujahid: menebang dan menahan diri sama-sama terjadi di antara kaum muslimin, dan ayat turun membenarkan yang melarang dan menghalalkan dosa bagi yang menebang ⚠️ *(pendapat Mujahid hanya dirujuk lewat beliau; belum saya cek)*."
+},
+{
+"t": "p",
+"x": "**Syair Hassan dan Abu Sufyan.** Beliau menyebut Hassan bin Tsabit menyindir musyrik Makkah yang tak menolong sekutu mereka dan Abu Sufyan bin Al-Harits (waktu itu musyrik) menjawabnya; syair-syair itu tidak saya salin. Intinya sindiran: Quraisy tak menolong sekutunya, dan jawaban bahwa kerusakan itu akan menimpa tanah mereka sendiri, bukan tanah musyrik, dengan nada sindiran."
+},
+{
+"t": "p",
+"x": "**Hukum yang diambil (bukan fatwa).** Beliau menyatakan ahli fikih yang meneliti mengambil dari ayat ini bahwa membakar, merobohkan, dan menebang buah di negeri musuh boleh bila ada maslahat yang jelas; itu pendapat Malik, dan merusak sebagian harta demi menyelamatkan sisanya adalah maslahat. Ini penuturan beliau tentang pendapat ulama, bukan fatwa dan bukan ajakan perang; bagi kasus nyata tanyakan kepada ulama."
+},
+{
+"t": "p",
+"x": "**\"Min linah\".** \"Linah\" ialah pohon kurma berbuah baik; menurut jumhur ahli Madinah dan ahli bahasa, segala kurma selain 'ajwah dan barni; buahnya disebut \"lawn\". Dipilih \"linah\" karena lebih ringan daripada \"nakhlah\", dan kata \"nakhlah\" tunggal tak pernah muncul dalam Al-Qur'an, hanya \"nakhl\" sebagai kata jamak. Beliau menyebut kitab sirah mengatakan sebagian kurma dibakar, padahal Al-Qur'an tak menyebut pembakaran; mungkin kabar itu tersebar dan diriwayatkan sebagian perawi serta menjadi dasar syair, atau yang ditebang dibakar pasukan untuk memasak atau menghangatkan diri ⚠️ *(dugaan ini milik beliau; perlu dicek)*."
+},
+{
+"t": "p",
+"x": "**\"Qa'imatan 'ala ushulriha\".** Kata keadaan ini menggambarkan keindahan kurma yang berdiri; isyarat bahwa membiarkannya lebih baik. Kata ganti pada \"ushul\" kembali ke \"ma\" yang bermakna jamak. \"Fa bi idznillah\": \"fa\" tambahan pada khabar karena \"ma\" bermakna syarat. \"Wa liyukhziyal fasiqin\" menyambung alasan pada sebab, serupa Ali 'Imran 166. Maksud \"menghinakan orang fasik\" ialah kehinaan Bani An-Nadhir yang menentang Allah dan Rasul-Nya."
+},
+{
+"t": "p",
+"x": "**Penutup ayat 5.** Menurut Ibnu Asyur, maknanya: menebang dan membiarkan itu terjadi karena Allah mengizinkan kaum muslimin demi kebaikan mereka, \"dan agar Dia menghinakan orang fasik\", yaitu mempermalukan Bani An-Nadhir yang melihat harta terbaik mereka sebagian ditebang dan sebagian di tangan musuh; itu kemuliaan bagi mukmin dan kehinaan bagi kafir. Disebut \"orang fasik\" (bukan kata ganti \"mereka\") karena sifat turunan mengisyaratkan sebab hukum: dihinakan karena kefasikan, dan \"fisq\" di sini berarti kekufuran."
 }
 ],
-"notes": [
-"⚠️ Riwayat pembakaran pohon: Ibnu Asyur sendiri meragukannya. Saya hanya menyampaikan keraguan itu.",
-"Perbedaan pendapat tentang merusak harta musuh disebut ringkas; ini penuturan, bukan fatwa."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Al-Hasyr 6–7 — Fai': harta yang tidak diperoleh lewat perang, dan agar harta tidak berputar di antara orang kaya",
-"ref": "Al-Hasyr 6–7 · juz 28, bagian tengah",
+"title": "Ayat 6 — Harta fai' dari mereka: kalian tak mengerahkan kuda dan unta",
+"ref": "Al-Hasyr (page_id 9684–9687) · At-Tahrir wa at-Tanwir juz 28",
 "ayat": [
-"وَمَا أَفَاءَ اللَّهُ عَلَى رَسُولِهِ مِنْهُمْ فَمَا أَوْجَفْتُمْ عَلَيْهِ مِنْ خَيْلٍ وَلَا رِكَابٍ وَلَكِنَّ اللَّهَ يُسَلِّطُ رُسُلَهُ عَلَى مَنْ يَشَاءُ وَاللَّهُ عَلَى كُلِّ شَيْءٍ قَدِيرٌ (6)",
+"وَمَا أَفَاءَ اللَّهُ عَلَى رَسُولِهِ مِنْهُمْ فَمَا أَوْجَفْتُمْ عَلَيْهِ مِنْ خَيْلٍ وَلَا رِكَابٍ وَلَكِنَّ اللَّهَ يُسَلِّطُ رُسُلَهُ عَلَى مَنْ يَشَاءُ وَاللَّهُ عَلَى كُلِّ شَيْءٍ قَدِيرٌ (6)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Kedudukan ayat.** Menurut Ibnu Asyur, ayat ini bisa disambung pada ayat 5 sebagai anugerah dan pelengkap penyaluran harta Bani An-Nadhir, atau menyambung seluruh uraian sebelumnya sebagai peralihan ke penjelasan nasib harta mereka, agar kaum muslimin tak berselisih tentang pembagiannya dan untuk menjelaskan bahwa apa yang dilakukan Rasul ﷺ dalam pembagian itu adil bila ayat turun setelah pembagian. Yang dimaksud \"apa yang Allah kembalikan\" ialah yang mereka tinggalkan: tanah, kurma, bongkahan bangunan, dan kayu bakar."
+},
+{
+"t": "p",
+"x": "**\"Fai'\" dan \"ghanimah\".** \"Fai'\" istilah di kalangan pejuang: apa yang diperoleh pasukan dari harta musuh, lebih umum dari \"ghanimah\"; fai' bisa dengan perang dan tanpa perang, sedangkan ghanimah ialah yang diambil dengan perang. Beliau mencatat ahli bahasa tak menetapkan asal katanya. Kata ganti \"minhum\" kembali ke Bani An-Nadhir; pendapat bahwa ayat turun tentang fai' Fadak beliau nilai jauh dan menyelisihi riwayat ⚠️ *(penilaian ini milik beliau; belum saya cek)*."
+},
+{
+"t": "p",
+"x": "**\"Fa ma aujaftum 'alaihi min khailin wa la rikab\".** Kalimat ini anugerah bagi kaum muslimin: Allah mengantarkan harta Bani An-Nadhir tanpa perang (seperti Al-Ahzab 25); dan secara kiasan menyiratkan bahwa mereka tak memiliki sebab hak atasnya. Maknanya: itu bukan hak kalian, atau jangan minta dibagi karena kalian tak memperolehnya dengan perang; Allah memberikannya kepada Rasul-Nya sebagai nikmat tanpa susah payah. \"Iijaf\" ialah laju kuda; \"rikab\" ialah unta tunggangan. \"Min khail\" tambahan penguat setelah peniadaan."
+},
+{
+"t": "p",
+"x": "**\"Wa lakinnallaha yusallithu rusulahu 'ala man yasya'\".** Kalimat ini koreksi agar tak disangka tak ada yang berhak: Allah menguasakan harta itu kepada Rasul-Nya, maka Rasul lebih berhak. Ini penutup umum yang mencakup yang berperang dan tidak. Maka harta itu milik Allah yang dikelola Rasul ﷺ dan para penguasa sesudahnya."
+},
+{
+"t": "p",
+"x": "**Pembagian oleh Nabi ⚠️.** Beliau menuturkan: Nabi ﷺ tak membagi harta Bani An-Nadhir kepada semua pasukan, melainkan kepada Muhajirin, ikut perang atau tidak, karena Muhajirin tak punya harta; dengan itu beliau mencukupi mereka dan meringankan Anshar yang sebelumnya meminjami mereka kurma. Dari Anshar hanya tiga orang yang diberi karena sangat butuh: Abu Dujanah (Simak bin Kharasyah), Sahl bin Hunaif, dan Al-Harits bin Ash-Shimmah, serta Sa'd bin Mu'adz diberi pedang Abu Al-Huqaiq. Semua itu menurut ijtihad Rasul, sebab Allah menjadikan harta itu milik beliau. Beliau menyebut riwayat bahwa sebab turun ayat ini ialah pasukan meminta seperlima seperti ghanimah Badar. *(Seluruh rincian ini dan riwayatnya hanya dirujuk lewat beliau; belum saya cek, tidak saya nilai.)*"
+},
+{
+"t": "p",
+"x": "**Pendapat ulama (bukan fatwa).** Beliau menukil Abu Bakr Ibnu Al-'Arabi bahwa tak ada perbedaan ulama bahwa ayat pertama ini khusus bagi Rasulullah ﷺ, dan menukil pendapat 'Umar di hadapan 'Utsman, 'Abdurrahman bin 'Auf, Az-Zubair, dan Sa'd, serta pendapat Malik dalam riwayat Ibnul Qasim dan Ibnu Wahb bahwa harta Bani An-Nadhir murni bagi Rasul, dan bahwa mereka sepakat Nabi tak mengambil seperlimanya. Ulama berselisih apakah harta lain yang tak diperoleh dengan perang diqiyaskan kepadanya; Ibnu 'Athiyyah menyebut sebagian ulama berkata begitu pula yang Allah bukakan bagi para pemimpin tanpa perang. Ini penuturan beliau tentang pendapat, bukan fatwa; pembahasannya dilanjutkan di ayat 7 ⚠️."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 7 — Harta fai' untuk siapa, dan agar tidak beredar di kalangan kaya saja",
+"ref": "Al-Hasyr (page_id 9687–9691) · At-Tahrir wa at-Tanwir juz 28",
+"ayat": [
 "مَا أَفَاءَ اللَّهُ عَلَى رَسُولِهِ مِنْ أَهْلِ الْقُرَى فَلِلَّهِ وَلِلرَّسُولِ وَلِذِي الْقُرْبَى وَالْيَتَامَى وَالْمَسَاكِينِ وَابْنِ السَّبِيلِ كَيْ لَا يَكُونَ دُولَةً بَيْنَ الْأَغْنِيَاءِ مِنْكُمْ وَمَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانْتَهُوا وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ شَدِيدُ الْعِقَابِ (7)"
 ],
 "blocks": [
 {
 "t": "p",
-"x": "**Ayat 6.** *Fai'* adalah harta dari musuh yang diperoleh tanpa mengerahkan kuda dan unta. Ibnu Asyur menyebut ini ciri harta Bani an-Nadhir: tidak ada pertempuran. Allah memberi kekuasaan kepada rasul-rasul-Nya atas siapa yang Dia kehendaki."
+"x": "**Bagian fikih (penuturan beliau, bukan fatwa).** Menurut Ibnu Asyur, jumhur ulama menganggap ayat 7 pembicaraan baru dengan hukum berbeda dari ayat 6. Termasuk Malik dan Hanafiyah: ayat 6 khusus harta Bani An-Nadhir, sedangkan ayat 7 tentang fai' dari negeri-negeri lain yang ditaklukkan sesudahnya, seperti Quraizhah (tahun 5 H) dan Fadak (tahun 7 H), disalurkan kepada golongan yang disebut, tanpa bagian bagi pasukan. Pendapat ini selaras dengan ucapan 'Umar dalam keputusannya antara Al-'Abbas dan 'Ali tentang harta Bani An-Nadhir (dengan kemungkinan lain), dan didukung perubahan ungkapan: \"dari mereka\" (ayat 6) menjadi \"dari penduduk negeri-negeri\" (ayat 7). Sebagian ulama, termasuk Asy-Syafi'i dan penulis *Al-Kasysyaf*, menganggap ayat 7 penjelas ayat 6: ayat 6 hanya menafikan hak pasukan dan ayat 7 menetapkan siapa berhak. *(Semua pendapat ini hanya dirujuk lewat beliau; belum saya cek di kitab masing-masing. Untuk kasus nyata, tanyakan kepada ulama.)*"
 },
 {
 "t": "p",
-"x": "**Ayat 7: siapa penerimanya.** Bagian untuk Allah dan Rasul, kerabat, anak yatim, orang miskin, dan ibnu sabil. Menurut riwayat yang ia tuturkan, harta ini dibagikan kepada Muhajirin, dan tiga orang Anshar yang miskin (Abu Dujanah, Sahl bin Hunaif, Al-Harits bin Ash-Shimmah). Pedang Abu Al-Huqaiq diberikan kepada Sa'd bin Mu'adz."
+"x": "**Pertanyaan tentang seperlima.** Menurut beliau, bila ayat 7 menjelaskan ayat 6, mestinya harta Bani An-Nadhir dikhumus, padahal tak ada yang meriwayatkan Nabi ﷺ mengambil seperlimanya, bahkan sebaliknya. Maka hukum harta Bani An-Nadhir bersifat khusus, atau ayat 7 menghapus ayat 6 bila turun sesudahnya. Beliau menukil Ibnul Faras: ayat ini termasuk yang sulit bila disandingkan dengan ayat 6 dan ayat ghanimah di Al-Anfal. Tak ada perbedaan bahwa ayat 6 tentang harta yang diperoleh tanpa pengerahan pasukan, dan bahwa ayat Al-Anfal tentang harta yang diperoleh dengan pengerahan. Tentang ayat 7, sebagian ulama menyambungkannya ke ayat 6, sebagian ke Al-Anfal dengan anggapan Al-Anfal menghapus Al-Hasyr, dan sebagian berkata ia tentang makna ketiga: khusus kharaj dan jizyah, atau khusus tanah (dan ini pendapat Malik), atau pemimpin diberi pilihan. Beliau juga mencatat beberapa negeri yang disebut: Quraizhah, Fadak, 'Uraynah, Yanbu', Wadi Al-Qura, dan Ash-Shafra', dan ulama berselisih apakah ditaklukkan dengan perang, damai, atau fai'."
 },
 {
 "t": "p",
-"x": "**Hubungannya dengan ayat ghanimah.** Ibnu Asyur membawakan Ibnu Al-Arabi dan Ibnu Al-Faras tentang hubungan ayat 6–7 dengan surat Al-Anfal. Ia juga menyebut pendapat Malik, Abu Hanifah, dan Asy-Syafi'i. *(Ini ijtihad Ibnu Asyur.)* Dugaannya: desa-desa itu ditaklukkan dalam keadaan di antara fai' dan ghanimah, dan hukumnya sudah dinasakh atau diatur oleh ijma'. Itu dugaannya, bukan keputusan hukum."
+"x": "**Pendapat mazhab ⚠️ (bukan fatwa).** Beliau menyatakan Malik berpendapat fai' tanpa pengerahan tidak dikhumus, yang dikhumus ialah ghanimah dengan pengerahan dan perang. Abu Hanifah membedakan antara harta bukan tanah (dikhumus) dan tanah (pemimpin boleh membaginya atau membiarkannya milik penduduk dengan kharaj). Asy-Syafi'i berpendapat seluruh harta perang dikhumus dan menyelaraskan ayat ini dengan Al-Anfal lewat pengkhususan atau penghapusan. Qatadah dan Zaid bin Ruman dinukil berkata di awal Islam ghanimah untuk lima golongan ini lalu dihapus Al-Anfal. Beliau mencatat urutan turun menimbulkan kesulitan, dan sebagian menganggap Al-Hasyr turun belakangan. Beliau menyebut pendapat pribadinya: bisa jadi negeri yang dimaksud Al-Hasyr ditaklukkan dalam keadaan antara fai' murni dan ghanimah, sehingga dibuat hukum khusus yang tak bisa dikiaskan lalu dihapus atau disingkirkan ijma' dan pengamalan berada pada dua keadaan. Beliau juga menukil Ma'mar, bahwa ayat ini turun tentang tanah kharaj dan jizyah, dan sebagian ulama membawanya ke tanah musuh yang ditaklukkan dengan paksa seperti Sawad Irak, serta tindakan 'Umar di Sawad Irak yang dijelaskan di ayat 10. *(Seluruh bagian ini penuturan beliau tentang ikhtilaf; tidak saya nilai.)*"
 },
 {
 "t": "p",
-"x": "**Tradisi sebelum Islam.** Pemimpin Arab jahiliyah mengambil seperempat (*mirba'*), pilihan terbaik (*shafaya*), harta yang ditemukan lebih dulu (*nashithah*), dan sisa (*fudhul*). Ayat ini membatalkan kebiasaan itu. Syair Abdullah bin Anamah hanya dirujuk."
+"x": "**Siapa saja yang disebut.** Menurut beliau, golongan yang disebut dalam ayat (Allah, Rasul, kerabat, anak yatim, orang miskin, dan musafir) dijelaskan di surat Al-Anfal. Bagian \"untuk Allah\" sebagai pembuka, dan yang \"untuk Allah dan Rasul\" disalurkan sesuai perintah Rasul ﷺ; khumus ghanimah pun disalurkan ke saluran yang sama."
 },
 {
 "t": "p",
-"x": "**\"Supaya tidak beredar di antara orang kaya saja.\"** Ibnu Asyur mengaitkan ini dengan tujuan-tujuan syariat (*maqashid*): harta harus mengalir ke bawah. Lalu \"apa yang dibawa Rasul, ambillah; apa yang dilarangnya, tinggalkan\". Ibnu Asyur menyebut riwayat Ibnu Mas'ud dan Ummu Ya'qub tentang tato dan laknat; riwayat itu dari Al-Bukhari dan Muslim, hanya saya tandai."
+"x": "**\"Kay la yakuna dulatan baynal aghniya' minkum\".** Ini alasan pembagian kepada golongan yang banyak: agar fai' tak hanya berputar di antara orang kaya muslim dan orang yang membutuhkan tak mendapat bagian. Maksud lainnya membatalkan kebiasaan Arab sebelum Islam, ketika pemimpin pasukan mengambil bagian khusus: \"mirba'\" (seperempat), \"shafaya\" (barang terbaik), harta damai tanpa perang, \"nasyithah\" (yang diperoleh di jalan sebelum medan), dan \"fudhul\" (sisa yang tak bisa dibagi). Beliau menjelaskan satu bait 'Abdullah bin 'Anamah Adh-Dhabbi kepada Bisthan bin Qais yang menyebut hal-hal itu; syair tidak saya salin. Islam membatalkan semuanya dan mengarahkan fai' kepada enam saluran yang manfaatnya kembali pada kebutuhan umum dan khusus kaum muslimin."
+},
+{
+"t": "p",
+"x": "**Maqashid syariat.** Dari alasan ini, menurut beliau, tampak bahwa salah satu tujuan syariat ialah harta berputar di antara umat Islam dengan aturan yang rapi: pada harta tak bertuan (tanah mati, fai', barang temuan, harta karun), bagian tertentu (zakat, kafarat, khumus ghanimah, kharaj, warisan), akad usaha (qiradh, mughārasah, musaqah), dan harta yang didapat tanpa usaha (fai', harta karun, yang dilemparkan laut). Beliau menyebut telah menjelaskannya dalam karyanya tentang maqashid syariat Islam ⚠️ *(rujukan ke karya beliau sendiri; belum saya cek)*. \"Dulah\" (dengan dhammah) ialah yang bergilir dipakai orang; \"tadawul\" ialah bergantian dalam pemanfaatan, dan penggunaan lazimnya untuk harta."
+},
+{
+"t": "p",
+"x": "**Bacaan dan sasaran seruan.** Menurut Ibnu Asyur, \"dulah\" dengan dhammah berarti sesuatu yang bergilir; dengan fathah berarti giliran menang dan kekuasaan. Karena itu para qari masyhur sepakat membaca dengan dhammah di sini. Jumhur membaca \"dulatan\" (manshub); Hisyam dari Ibnu 'Amir dan Abu Ja'far membaca \"dulatun\" (marfu'), dan Abu Ja'far juga membaca \"takunu\" dengan ta ⚠️ *(qira'at hanya dirujuk lewat beliau; belum saya cek)*. Seruan \"di antara kalian\" ditujukan kepada kaum muslimin yang diajak bicara sejak awal surat. Ibnu 'Athiyyah menjadikannya seruan untuk Anshar karena Muhajirin saat itu tak berkecukupan. Maksud \"orang kaya\" ialah mereka yang rawan kaya, yakni para pejuang yang kaya dengan ghanimah dan nafal."
+},
+{
+"t": "p",
+"x": "**\"Wa ma ataakumur rasulu fa khudzuhu\".** Menurut beliau, ini kalimat sisipan yang menutup hukum fai' Bani An-Nadhir: perintah mengambil semua yang dibawa Rasul, termasuk ketetapan ayat-ayat ini tentang fai'. Tujuannya menghilangkan rasa kecewa sebagian pasukan karena tak mendapat bagian. \"Memberi\" dipinjam untuk menyampaikan perintah, dan \"mengambil\" untuk menerima, rida, dan mengamalkan. Pasangannya \"apa yang dilarang, tinggalkan\" menyempurnakan dua jenis syariat. Beliau menyebut ayat ini mencakup perintah mengikuti ucapan dan perbuatan Nabi ﷺ sehingga masuk seluruh dalil sunnah."
+},
+{
+"t": "p",
+"x": "**Kisah Ibnu Mas'ud dan Ummu Ya'qub ⚠️.** Beliau mengutip dari *Ash-Shahihain* bahwa Ibnu Mas'ud menyampaikan sabda Nabi ﷺ yang melaknat para pembuat dan peminta tato (hadits, lanjutannya saya ringkas). Seorang perempuan Bani Asad bernama Ummu Ya'qub datang dan berkata ia sudah membaca seluruh mushaf tapi tak menemukan larangan itu. Ibnu Mas'ud menjawab: kalau engkau membacanya engkau akan menemukannya, bukankah engkau membaca \"apa yang diberikan Rasul, ambillah; dan apa yang dilarangnya, tinggalkan\". *(Hanya dirujuk lewat beliau; belum saya cek di kitab hadits dan tidak saya nilai.)* Lalu perintah takwa disambung sebagai peringatan: takwa ialah menjalankan perintah dan menjauhi larangan, dan Allah keras hukuman-Nya bagi yang melanggar."
 }
 ],
-"notes": [
-"⚠️ Riwayat Ibnu Mas'ud dan Ummu Ya'qub: hanya saya tandai; tidak saya nilai.",
-"Rincian pembagian fai' dan perbedaan tiga mazhab adalah penuturan Ibnu Asyur; bukan fatwa.",
-"Dugaan beliau tentang status desa-desa itu ditandai sebagai ijtihad beliau."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Al-Hasyr 8–10 — Muhajirin, Anshar yang mengutamakan orang lain, dan generasi sesudahnya",
-"ref": "Al-Hasyr 8–10 · juz 28, bagian tengah",
+"title": "Ayat 8 — Untuk para fakir Muhajirin",
+"ref": "Al-Hasyr (page_id 9693–9695) · At-Tahrir wa at-Tanwir juz 28",
 "ayat": [
-"لِلْفُقَرَاءِ الْمُهَاجِرِينَ الَّذِينَ أُخْرِجُوا مِنْ دِيَارِهِمْ وَأَمْوَالِهِمْ يَبْتَغُونَ فَضْلًا مِنَ اللَّهِ وَرِضْوَانًا وَيَنْصُرُونَ اللَّهَ وَرَسُولَهُ أُولَئِكَ هُمُ الصَّادِقُونَ (8)",
-"وَالَّذِينَ تَبَوَّءُوا الدَّارَ وَالْإِيمَانَ مِنْ قَبْلِهِمْ يُحِبُّونَ مَنْ هَاجَرَ إِلَيْهِمْ وَلَا يَجِدُونَ فِي صُدُورِهِمْ حَاجَةً مِمَّا أُوتُوا وَيُؤْثِرُونَ عَلَى أَنْفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌ وَمَنْ يُوقَ شُحَّ نَفْسِهِ فَأُولَئِكَ هُمُ الْمُفْلِحُونَ (9)",
+"لِلْفُقَرَاءِ الْمُهَاجِرِينَ الَّذِينَ أُخْرِجُوا مِنْ دِيَارِهِمْ وَأَمْوَالِهِمْ يَبْتَغُونَ فَضْلًا مِنَ اللَّهِ وَرِضْوَانًا وَيَنْصُرُونَ اللَّهَ وَرَسُولَهُ أُولَئِكَ هُمُ الصَّادِقُونَ (8)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Kaitan dengan ayat 7.** Menurut Ibnu Asyur, ayat ini \"badal\" dari sebagian golongan yang disebut di ayat 7. Faedah pertama: fai' dari negeri-negeri itu tak dibagi seperti harta Bani An-Nadhir yang dibatasi pada Muhajirin dan tiga atau empat orang Anshar; fai' ini untuk yang fakir dari mereka, mencakup Muhajirin, Anshar, dan yang beriman setelah mereka. Huruf \"lam\" diulang untuk mengikat badal dengan yang digantikan karena kalimat sudah panjang."
+},
+{
+"t": "p",
+"x": "**Apakah kefakiran jadi syarat? (penuturan beliau, bukan fatwa).** Bila ayat 8 dianggap pembatas, kefakiran menjadi syarat bagi empat golongan di ayat 7. Karena itu Malik dan Abu Hanifah berkata kerabat tak diberi kecuali fakir, sebab itu pengganti dari zakat yang diharamkan atas mereka. Asy-Syafi'i dan banyak ahli fikih mensyaratkan kefakiran pada selain kerabat, karena hak kerabat berasal dari kekerabatan dengan Nabi ﷺ. Beliau menukil Imam Al-Haramain dan membantah sebagian alasannya; tulisnya pembahasan panjang ada di kitab fikih dan ushul. Sebagian ulama menganggap ayat ini kalimat baru dengan subjek dibuang (saluran lain bagi fai') atau disambung tanpa huruf sambung sebagai perincian. *(Semua ini nukilan beliau; tidak saya nilai.)*"
+},
+{
+"t": "p",
+"x": "**Sifat Muhajirin.** Mereka disifati \"diusir dari rumah dan harta mereka\" untuk mengingatkan bahwa pemberian itu menutup kerugian mereka dan memperhatikan keikhlasan mereka dalam iman dan pembelaan agama Allah dan Rasul-Nya, lalu ditutup \"merekalah orang-orang yang benar\". Isyarat \"mereka\" mengagungkan: kebenaran mereka karena sifat-sifat itu. Pekerjaan ikhlas dibuktikan oleh kesulitan yang menimpa pelakunya, padahal ia bisa lepas bila meninggalkannya. Kalimat \"mereka itulah yang benar\" membatasi secara berlebih: kebenaran selain mereka seakan bukan kebenaran dibanding kebenaran mereka, serupa \"mereka itulah orang-orang beruntung\" di Al-Baqarah ayat 5."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 9 — Kaum Anshar: mencintai, mengutamakan, bebas dari kikir",
+"ref": "Al-Hasyr (page_id 9695—) · At-Tahrir wa at-Tanwir juz 28",
+"ayat": [
+"وَالَّذِينَ تَبَوَّءُوا الدَّارَ وَالْإِيمَانَ مِنْ قَبْلِهِمْ يُحِبُّونَ مَنْ هَاجَرَ إِلَيْهِمْ وَلَا يَجِدُونَ فِي صُدُورِهِمْ حَاجَةً مِمَّا أُوتُوا وَيُؤْثِرُونَ عَلَى أَنْفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌ وَمَنْ يُوقَ شُحَّ نَفْسِهِ فَأُولَئِكَ هُمُ الْمُفْلِحُونَ (9)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Penyambungan.** Menurut Ibnu Asyur, yang paling jelas \"orang-orang yang menempati kota\" disambung kepada \"Muhajirin\" di ayat 8, yaitu golongan kedua yang berhak."
+},
+{
+"t": "p",
+"x": "**\"Tabawwa'ud dar wal iman\".** Menurut Ibnu Asyur, yang dimaksud ialah kaum Anshar. \"Ad-dar\" berarti negeri (asalnya tempat suatu kabilah), seperti Al-A'raf 78 yang menyebut kaum Tsamud mati bergelimpangan \"di dar mereka\", yaitu kota mereka. Di sini \"ad-dar\" ialah Yatsrib (Madinah). \"Tabawwu'\" ialah menjadikan tempat kembali sesudah bepergian. Pengantar ini mengantar ke kalimat \"mereka mencintai yang berhijrah kepada mereka\"."
+},
+{
+"t": "p",
+"x": "**Kata \"iman\" setelah \"menempati\".** Menurut beliau, kata \"iman\" tak bisa menjadi objek \"menempati\", maka mufassir menafsirkannya dua cara: sebagai kiasan (iman dibayangkan seperti rumah yang ditempati), atau, menurut jumhur dan penulis *Al-Kasysyaf*, ada kata kerja tersembunyi: \"dan mereka mengikhlaskan iman\". Beliau menyebut contoh bait pada kitab nahwu; syair tidak saya salin. Sebagian berpendapat huruf \"wawu\" bermakna \"bersama\" dan \"iman\" sebagai objek penyerta. Beliau memilih pendapat terakhir sebagai paling baik meski sedikit pengikutnya, dengan alasan nahwu yang panjang (dan menyebut Ibnu Hisyam dalam *Mughni Al-Labib*, serta perbedaan Bashrah dan Kufah). Intinya: ayat memuji mereka bahwa negeri hijrah itu negeri mereka, tempat mereka menampung Muhajirin, yaitu negeri orang beriman yang tak ada tandingannya pada hari itu. Keterangan nahwu ini penuturan beliau; tidak saya nilai."
+},
+{
+"t": "p",
+"x": "**Keutamaan Madinah menurut Malik ⚠️.** Beliau mengaitkan penyebutan negeri bersama iman dengan pujian atas Madinah, dan menukil dari Malik (lewat Ibnu Wahb) bahwa Madinah ditempati dengan iman dan hijrah, sedangkan negeri lain ditaklukkan dengan pedang, lalu Malik membaca ayat ini. *(Nukilan hanya dirujuk lewat beliau; belum saya cek.)*"
+},
+{
+"t": "p",
+"x": "**\"Yuhibbuna man hajara ilaihim\".** Kalimat keadaan: pujian atas ikatan persaudaraan Islam yang tertanam dalam jiwa mereka, padahal biasanya kabilah merasa sempit terhadap pendatang. Contohnya, menurut beliau, kisah dalam *Ash-Shahih* tentang Sa'd bin Ar-Rabi' yang menawarkan kepada 'Abdurrahman bin 'Auf membagi hartanya dan melepaskan salah satu istrinya, serta persaudaraan yang diikat Nabi ﷺ antara Muhajirin dan Anshar. *(Kisah ini hanya dirujuk lewat beliau; belum saya cek.)* Mereka menampung Muhajirin di rumah dan memberi sebagian kurma mereka."
+},
+{
+"t": "p",
+"x": "**\"Wa la yajiduna fi shudurihim hajatan mimma utu\".** Menurut beliau, \"menemukan\" di sini berarti menyadari dalam batin, jadi artinya: tak ada dalam diri mereka keinginan terhadap apa yang diberikan kepada Muhajirin, yaitu fai' Bani An-Nadhir. \"Hajah\" berarti kebutuhan, lalu dipakai untuk keinginan (seperti Ghafir 80 dan Yusuf 68); \"dada\" berarti jiwa. Kemungkinan lain: karena sangat cinta mereka tak merasa butuh sedikit pun dari yang diberikan kepada Muhajirin, bahkan tak sempat mengharap apalagi meminta. Beliau menyebut bait An-Nabighah dan 'Abbas bin Mirdas sebagai contoh bahasa; syair tidak saya salin."
+},
+{
+"t": "p",
+"x": "**\"Wa yu'tsiruna 'ala anfusihim\".** \"Itsar\" ialah mengutamakan sesuatu atas yang lain. Menurut beliau ini tingkat yang lebih tinggi daripada tak punya keinginan, karena mereka memilih secara sukarela. Objeknya tak disebut karena \"apa yang diberikan\" sudah menunjukkannya. Contoh yang disebut beliau dari *Ash-Shahih* ⚠️: Nabi ﷺ menawarkan kepada Anshar lahan kurma di Bahrain, dan mereka menolak kecuali Muhajirin diberi yang sama; serta riwayat Al-Bukhari dari Abu Hurairah tentang seorang Anshar (Abu Thalhah) yang menjamu tamu Rasul dengan memadamkan lampu dan menidurkan anak-anak agar makanan sedikit itu untuk tamu. *(Seluruh riwayat hanya dirujuk lewat beliau; belum saya cek di kitab hadits, tidak saya nilai.)*"
+},
+{
+"t": "p",
+"x": "**\"Wa lau kana bihim khashashah\".** Menurut Ibnu Asyur, \"lau\" di sini penguat: andai mereka sendiri sangat butuh pun mereka tetap mengutamakan orang lain, apalagi bila keadaan di bawah itu. \"Khashashah\" ialah kebutuhan yang sangat. Beliau menyebut banyak kisah serupa di kitab-kitab tafsir, dan ada yang mengatakan ayat turun karena kisah Abu Thalhah, ada yang berkata lain ⚠️ *(sebab turun hanya dirujuk lewat beliau; belum saya cek)*."
+},
+{
+"t": "p",
+"x": "**\"Wa man yuqa syuhha nafsihi\".** Menurut beliau, ini penutup umum yang menunjukkan bahwa mengutamakan orang lain bahkan dalam kekurangan ialah bukti selamat dari kikir jiwa. \"Syuhh\" ialah tabiat jiwa menahan apa yang dimilikinya, dekat dengan \"bukhl\". Ath-Thibi berkata sulit sekali membedakannya; *Al-Kasysyaf* mengisyaratkan bahwa bukhl ialah akibat syuhh, yaitu menahan apa yang seharusnya diberikan. Karena \"syuhh\" dalam Qur'an (An-Nisa 128) menyertai jiwa, ia tabiat yang tak seorang pun luput darinya. Beliau mengutip hadits tentang sedekah terbaik: engkau bersedekah ketika sehat dan kikir, takut miskin dan berharap kaya ⚠️ *(hanya dirujuk lewat beliau; belum saya cek)*. Namun tingkat kikir berbeda-beda: bila ia menang sampai menahan kebaikan, itulah yang tercela, dan tercelanya sesuai yang ditahan. Beliau menyebut satu bait tentang jiwa kikir (pengarangnya tak diketahui); syair tidak saya salin. \"Dijaga dari kikir jiwanya\" artinya dijaga dari menjadikan kikir yang tercela sebagai wataknya; yang terjaga sebagian mendapat keberuntungan sesuai bagiannya. \"Merekalah orang-orang beruntung\" bermakna sangat banyak keberuntungan bagi yang terjaga."
+},
+{
+"t": "p",
+"x": "**Pendapat lain tentang ayat 9.** Beliau menyebut sebagian mufassir menjadikan ayat 9 kalimat baru pujian untuk Anshar, tak berhak atas fai' negeri-negeri, dan membatasi fai' pada Quraizhah, Fadak, Khaibar, Yanbu', 'Uraynah, dan Wadi Al-Qura. Mereka meriwayatkan bahwa Nabi ﷺ menawarkan kepada Anshar membagi harta dan rumah dengan Muhajirin atau melepaskan bagian ghanimah ini, dan mereka memilih membagi harta mereka, lalu turun ayat 7. Beliau menilai semua itu keluar dari susunan ayat-ayat surat dan riwayatnya lemah, maka tak patut dijadikan sandaran ⚠️ *(penilaian beliau, bukan saya)*."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 10 — Generasi sesudah mereka: doa tanpa dengki",
+"ref": "Al-Hasyr (page_id 9701–9703) · At-Tahrir wa at-Tanwir juz 28",
+"ayat": [
 "وَالَّذِينَ جَاءُوا مِنْ بَعْدِهِمْ يَقُولُونَ رَبَّنَا اغْفِرْ لَنَا وَلِإِخْوَانِنَا الَّذِينَ سَبَقُونَا بِالْإِيمَانِ وَلَا تَجْعَلْ فِي قُلُوبِنَا غِلًّا لِلَّذِينَ آمَنُوا رَبَّنَا إِنَّكَ رَءُوفٌ رَحِيمٌ (10)"
 ],
 "blocks": [
 {
 "t": "p",
-"x": "**Ayat 8: Muhajirin.** Mereka miskin karena diusir dari rumah dan harta, mencari karunia dan ridha Allah, dan menolong Allah dan Rasul-Nya. Ayat ini menyebut sifat mereka sebagai *ash-shadiqun*, orang-orang yang jujur."
+"x": "**Kelompok ketiga.** Menurut Ibnu Asyur, ayat ini bersambung dengan ayat 9 menurut kedua tafsir. Menurut yang menyambungnya pada \"para fakir Muhajirin\", \"yang datang sesudah mereka\" ialah golongan ketiga dari penerima fai', yaitu orang-orang yang masuk Islam setelah Muhajirin dan Anshar (cf. At-Taubah 100). Kata \"datang\" dipakai untuk muncul dan masuk ke keadaan yang sama dengan mereka, yaitu Islam. Bentuk lampau dipilih sebagai penyertaan sebab ada kabilah yang masuk Islam setelah hijrah seperti Ghifar, Muzainah, Aslam, serta 'Abdullah bin Salam dan Salman Al-Farisi; maksudnya yang datang dan akan datang. Tujuannya menolak sangkaan bahwa fai' negeri-negeri hanya untuk Muhajirin seperti fai' Bani An-Nadhir."
 },
 {
 "t": "p",
-"x": "**Ayat 9: Anshar.** \"Mereka yang menempati rumah dan iman sebelum Muhajirin.\" Ibnu Asyur memilih membaca *al-iman* sebagai *maf'ul ma'ah* (bersama): menempati Madinah bersama iman. Ia juga menyebut pendapat Malik bahwa Madinah ditaklukkan oleh iman. Mereka mencintai orang yang berhijrah, dan di dada mereka tak ada iri atas apa yang diberikan kepada Muhajirin."
+"x": "**Berlaku sampai akhir zaman.** Beliau menyatakan ayat ini mencakup semua muslim sepanjang masa, dan begitulah pemahaman 'Umar. Beliau menukil riwayat Al-Bukhari lewat Malik, dari Zaid bin Aslam, dari ayahnya, bahwa 'Umar berkata andai bukan karena kaum muslimin yang akan datang, tak satu negeri pun ditaklukkan melainkan ia bagikan kepada penduduknya (pasukan) seperti Nabi ﷺ membagi Khaibar. Beliau juga menukil dari Al-Qurthubi bahwa 'Umar bermusyawarah dengan Muhajirin dan Anshar, membaca ayat 7–8, lalu ayat 10, dan berkata tak ada seorang muslim pun yang tak masuk di dalamnya. *(Nukilan riwayat hanya dirujuk lewat beliau; belum saya cek.)* Beliau menyatakan ini jelas pada fai'; sedangkan tanah yang ditaklukkan dengan paksa (Sawad Irak) masalah lain yang ia nilai bukan tujuan di sini dan tempatnya kitab fikih dan hadits."
 },
 {
 "t": "p",
-"x": "**Ithar.** \"Mereka mengutamakan orang lain atas diri sendiri, sekalipun mereka sendiri butuh.\" Ibnu Asyur membawakan kisah tamu Abu Thalhah (Al-Bukhari lewat Abu Hurairah) sebagai contoh. **Syuhh an-nafs** berarti kikir dan rakus. Siapa dijaga darinya, dialah yang beruntung."
+"x": "**Pendapat yang lain (penuturan beliau).** Yang menjadikan ayat 9 kalimat baru juga menjadikan ayat 10 baru, dan sebagian yang menyambung ayat 9 pada ayat 8 menjadikan ayat 10 baru; Ibnul Faras menisbatkannya kepada Asy-Syafi'i dan berpendapat tanah fai' diserahkan kepada pilihan imam, tak harus kepada golongan yang disebut. Ini nukilan beliau; tidak saya nilai dan bukan fatwa."
 },
 {
 "t": "p",
-"x": "**Ayat 10: generasi sesudahnya.** Mereka berdoa: \"Ya Tuhan kami, ampunilah kami dan saudara-saudara kami yang lebih dahulu beriman, dan jangan jadikan dengki di hati kami kepada orang beriman.\" Umar memakai ayat ini dalam urusan pembagian tanah (Al-Bukhari lewat Zaid bin Aslam, dan penuturan Al-Qurthubi). Malik berkata orang yang membenci para sahabat tak punya bagian dalam fai'."
+"x": "**\"Yaquluna rabbanagh fir lana\".** Menurut tafsir pilihan beliau, kalimat ini keadaan bagi \"yang datang sesudah mereka\". \"Ghill\" (dengan kasrah) ialah dengki dan benci; mereka memohon agar jiwa dibersihkan dari dengki kepada mukmin terdahulu atas keutamaan persahabatan Nabi, sebagian dengan hijrah dan sebagian dengan pertolongan. Allah menunjukkan bahwa mereka punya keutamaan lain: mendoakan ampun bagi pendahulu dan hati yang bersih dari benci. Maksudnya doa itu disembunyikan dalam jiwa dan hati rida atasnya."
 },
 {
 "t": "p",
-"x": "**Perselisihan sahabat.** Ibnu Asyur menyebut Abbas dan Ali di hadapan Umar, serta Perang Jamal dan Shiffin. Menurutnya para sahabat berselisih untuk menegakkan kebenaran menurut ijtihad masing-masing. Yang tanpa alasan adalah pengikut yang datang kemudian."
+"x": "**Pelajaran.** Menurut beliau, ayat ini menunjukkan kewajiban kaum muslimin menyebut pendahulu dengan baik, mencintai dan menghormati Muhajirin dan Anshar. Beliau menukil Malik: siapa yang membenci seorang sahabat Muhammad ﷺ atau hatinya menyimpan dengki kepadanya tak berhak atas fai' kaum muslimin, lalu Malik membaca ayat ini ⚠️ *(nukilan Malik hanya dirujuk lewat beliau; belum saya cek; ini penuturan beliau, bukan fatwa)*. Beliau menduga Malik memahami dari keadaan di ayat bahwa pujian itu menuntut mereka menyimpan isinya di hati."
+},
+{
+"t": "p",
+"x": "**Syarat penerima fai' dan perselisihan para sahabat (penuturan beliau, bukan fatwa).** Menurut Ibnu Asyur, fai' adalah pemberian Allah kepada golongan-golongan itu tanpa mereka berhak lewat perang, maka Allah mensyaratkan mereka mencintai pendahulu dan tak dengki. Beliau mengecualikan ketegangan antara dua orang karena sebab biasa atau syar'i, seperti antara Al-'Abbas dan 'Ali ketika mereka berperkara kepada 'Umar, serta 'Umar menegakkan had qadzaf atas Abu Bakrah. Adapun perselisihan dan pertempuran antara 'A'isyah dan 'Ali, dan antara 'Ali dan Mu'awiyah, menurut beliau terjadi demi membela kebenaran menurut ijtihad masing-masing pihak, bukan karena dengki atau merendahkan; seperti hakim memukul seseorang untuk mendidiknya. Maka generasi sesudah mereka wajib menahan diri dari membela salah satu pihak. Beliau menyebut sikap fanatik sesudah mereka sebagai sisa kebanggaan jahiliyah yang melemahkan umat. *(Ini penilaian dan penuturan sejarah beliau; saya tidak menilainya. Peristiwa-peristiwa itu sensitif dan perlu dibaca dari kitab sejarah yang bisa dicek.)*"
 }
 ],
-"notes": [
-"⚠️ Kisah tamu Abu Thalhah (Al-Bukhari lewat Abu Hurairah) dan riwayat Zaid bin Aslam hanya saya tandai.",
-"Soal pandangan Malik tentang orang yang membenci sahabat, dan komentar tentang Jamal dan Shiffin, adalah penuturan Ibnu Asyur."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Al-Hasyr 11–14 — Janji palsu munafik, takut kepada manusia lebih dari kepada Allah",
-"ref": "Al-Hasyr 11–14 · juz 28, bagian akhir sebelum ayat 15",
+"title": "Ayat 11 — Kaum munafik berjanji kepada saudara mereka, tetapi berdusta",
+"ref": "Al-Hasyr (page_id 9704–9706) · At-Tahrir wa at-Tanwir juz 28",
 "ayat": [
-"أَلَمْ تَرَ إِلَى الَّذِينَ نَافَقُوا يَقُولُونَ لِإِخْوَانِهِمُ الَّذِينَ كَفَرُوا مِنْ أَهْلِ الْكِتَابِ لَئِنْ أُخْرِجْتُمْ لَنَخْرُجَنَّ مَعَكُمْ وَلَا نُطِيعُ فِيكُمْ أَحَدًا أَبَدًا وَإِنْ قُوتِلْتُمْ لَنَنْصُرَنَّكُمْ وَاللَّهُ يَشْهَدُ إِنَّهُمْ لَكَاذِبُونَ (11)",
-"لَئِنْ أُخْرِجُوا لَا يَخْرُجُونَ مَعَهُمْ وَلَئِنْ قُوتِلُوا لَا يَنْصُرُونَهُمْ وَلَئِنْ نَصَرُوهُمْ لَيُوَلُّنَّ الْأَدْبَارَ ثُمَّ لَا يُنْصَرُونَ (12)",
-"لَأَنْتُمْ أَشَدُّ رَهْبَةً فِي صُدُورِهِمْ مِنَ اللَّهِ ذَلِكَ بِأَنَّهُمْ قَوْمٌ لَا يَفْقَهُونَ (13)",
+"أَلَمْ تَرَ إِلَى الَّذِينَ نَافَقُوا يَقُولُونَ لِإِخْوَانِهِمُ الَّذِينَ كَفَرُوا مِنْ أَهْلِ الْكِتَابِ لَئِنْ أُخْرِجْتُمْ لَنَخْرُجَنَّ مَعَكُمْ وَلَا نُطِيعُ فِيكُمْ أَحَدًا أَبَدًا وَإِنْ قُوتِلْتُمْ لَنَنْصُرَنَّكُمْ وَاللَّهُ يَشْهَدُ إِنَّهُمْ لَكَاذِبُونَ (11)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Kaitan dan makna \"alam tara\".** Menurut Ibnu Asyur, setelah menyebut nasib Bani An-Nadhir, sebabnya, dan penyaluran fai', ayat ini beralih ke keadaan kaum munafik bersama Bani An-Nadhir dan janji-janji palsu mereka, agar kaum muslimin tahu bahwa nifak watak yang tak lepas dari mereka, bahkan ketika membela kaum yang menginginkan kemenangan atas muslimin. Pertanyaan \"tidakkah engkau melihat\" bermakna heran, dan secara kiasan mengajak memperhatikan keadaan yang mengherankan itu."
+},
+{
+"t": "p",
+"x": "**Siapa yang dimaksud.** Beliau menyebut yang dimaksud \"yang bermunafik\" sekelompok dari Bani 'Auf (Khazraj): 'Abdullah bin Ubay bin Salul, 'Abdullah bin Nabtal, Rifa'ah bin Zaid, Rafi'ah bin Tabut, Aus bin Qaizhi, Wadi'ah, dan lainnya, yang mengirim pesan kepada Bani An-Nadhir saat dikepung: bertahanlah di benteng, kami bersama kalian ⚠️ *(daftar nama dan kisahnya hanya dirujuk lewat beliau; belum saya cek)*. \"Saudara mereka\" ialah Bani An-Nadhir, bersaudara dalam kekufuran terhadap risalah Muhammad ﷺ, bukan saudara nasab: munafik berasal dari Arab Madinah (Bani 'Auf, asalnya dari Azd), sedangkan Bani An-Nadhir Yahudi. Menurut beliau, kekufuran munafik ialah kekufuran syirik dan kekufuran saudara mereka kekufuran ahli kitab."
+},
+{
+"t": "p",
+"x": "**Isi janji.** Janji \"kami ikut keluar\" dan \"tak taat kepada siapa pun melawan kalian\" ditegaskan dengan sumpah (\"lam\" pengantar sumpah di \"la'in\"); janji ikut keluar kiasan untuk menolong. Beliau menyatakan kalimat \"kami tak menaati siapa pun terhadap kalian\" tak ditegaskan karena Bani An-Nadhir sudah tahu munafik tak taat kepada Rasul dan muslimin. \"Fikum\" berarti \"dalam urusan kalian\", yaitu merugikan kalian."
+},
+{
+"t": "p",
+"x": "**Kesaksian Allah.** Allah memberi tahu Rasul-Nya bahwa mereka dusta setelah menyebut sumpah mereka, untuk menenangkan hati beliau, karena ayat turun setelah Bani An-Nadhir diusir dan sebelum penyerangan Quraizhah agar Rasul tak khawatir pada kekuatan munafik. Pemberitaan itu disebut \"kesaksian\" karena pasti seperti kesaksian yang tak ditebak-tebak."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 12 — Mereka tidak akan keluar, tidak menolong, dan lari bila menolong",
+"ref": "Al-Hasyr (page_id 9706–9707) · At-Tahrir wa at-Tanwir juz 28",
+"ayat": [
+"لَئِنْ أُخْرِجُوا لَا يَخْرُجُونَ مَعَهُمْ وَلَئِنْ قُوتِلُوا لَا يَنْصُرُونَهُمْ وَلَئِنْ نَصَرُوهُمْ لَيُوَلُّنَّ الْأَدْبَارَ ثُمَّ لَا يُنْصَرُونَ (12)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Penjelasan atas tuduhan dusta.** Menurut Ibnu Asyur, ayat ini penjelas \"Allah bersaksi mereka dusta\". Kata ganti pada \"diusir\" dan \"diperangi\" kembali ke ahli kitab yang belum diusir dan belum diperangi, yaitu Quraizhah dan Khaibar, sebab Bani An-Nadhir sudah diusir sebelum surat ini turun; maka maknanya untuk masa depan. Ini jaminan Allah kepada Rasul bahwa munafik tak akan membahayakan beliau."
+},
+{
+"t": "p",
+"x": "**\"Wa la'in nasharuhum layuwallunnal adbar\".** Menurut beliau ini peningkatan pendustaan: sekalipun mereka menolong, mereka akan lari, sebab orang seperti mereka tak diharapkan teguh di medan perang (cf. At-Taubah 47). Kata \"menolong\" di sini bermakna berniat menolong, seperti \"apabila kamu hendak salat, basuhlah\" di Al-Ma'idah 6. \"Tsumma la yunsharun\" menunjukkan tingkat lebih tinggi: tak ditolongnya ahli kitab lebih besar keputusasaan mereka daripada kekalahan munafik. Tujuannya meneguhkan Rasul ﷺ dan kaum mukmin serta menenangkan mereka dari kekuatan musuh."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 13 — Kalian lebih ditakuti di dada mereka daripada Allah",
+"ref": "Al-Hasyr (page_id 9707—) · At-Tahrir wa at-Tanwir juz 28",
+"ayat": [
+"لَأَنْتُمْ أَشَدُّ رَهْبَةً فِي صُدُورِهِمْ مِنَ اللَّهِ ذَلِكَ بِأَنَّهُمْ قَوْمٌ لَا يَفْقَهُونَ (13)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Maksud awal.** Menurut Ibnu Asyur, menjelaskan lemahnya munafik di perang bertujuan menguatkan jiwa Nabi ﷺ dan kaum mukmin agar tak takut kepada munafik dan sekutu mereka (Quraizhah dan Khaibar). Maka disusul pemberitahuan bahwa munafik dan sekutu mereka takut kepada muslimin dengan ketakutan yang disifati lebih besar daripada takut kepada Allah."
+},
+{
+"t": "p",
+"x": "**Takut kepada kalian lebih besar daripada takut kepada Allah.** Menurut Ibnu Asyur, ketakutan semua makhluk kepada Allah sebenarnya lebih besar; jika ketakutan seseorang kepada manusia melebihi takut kepada Allah, itulah puncak ketakutan. Maksud ayat bukan mencela mereka kurang takut kepada Allah, melainkan memberi tahu kaum muslimin bahwa musuh mereka gentar, sehingga mereka makin berani. Seruan ditujukan kepada Nabi ﷺ dan kaum muslimin. \"Dada\" berarti jiwa; kata ganti \"mereka\" kembali ke munafik dan ahli kitab sekaligus, karena sasaran perang adalah Yahudi Quraizhah dan Khaibar, sedangkan munafik penolong mereka. Susunan kalimatnya, katanya, aneh dan indah: yang lazim ialah \"takut mereka kepada kalian lebih besar dari takut mereka kepada Allah\", tetapi diubah agar kaum muslimin didahulukan sebagai perhatian dan agar pengurangan kata \"rahbah\" tetap indah. Beliau menyebut satu bait An-Nabighah sebagai contoh bahasa; syair tidak saya salin."
+},
+{
+"t": "p",
+"x": "**Mengapa Yahudi dan munafik takut kepada manusia?** Menurut beliau, Yahudi takut kepada Allah karena mereka ahli agama dan takut azab dunia dan akhirat; munafik (yang musyrik) mengakui Allah ilah terbesar tetapi tak meyakini kebangkitan, jadi takut mereka hanya kepada azab dunia (ditelan bumi, paceklik, dibinasakan). Ayat ini kabar gembira bagi Nabi ﷺ dan kaum muslimin bahwa Allah menanamkan rasa gentar dalam diri musuh, seperti sabda beliau ⚠️ *(hadits \"aku ditolong dengan rasa gentar perjalanan sebulan\", hanya dirujuk lewat beliau; belum saya cek)*. Kata \"di dada mereka\" menunjukkan rasa gentar yang sangat tersembunyi: mereka berlagak siap perang dan berani agar ditakuti, padahal tak demikian; Allah menyingkap isi hati mereka. Kalimat \"yang demikian itu karena mereka kaum yang tak faham\" sebab kurang paham jiwanya: andai paham, mereka lebih takut kepada Allah daripada manusia, lalu memeriksa dakwah Rasul, tahu kebenarannya, dan selamat dari akibat kekufuran. Kata \"kaum\" menunjukkan kurang paham itu sudah menjadi ciri mereka bersama. \"Fiqh\" di sini ialah memahami makna yang tersembunyi: mereka mengikuti rasa takut yang tampak dan lalai dari rasa takut yang tak terlihat, yaitu takut kepada Allah."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 14 — Mereka tak berperang kecuali di benteng; kelihatan bersatu tetapi hatinya terpecah",
+"ref": "Al-Hasyr (page_id 9710–9712) · At-Tahrir wa at-Tanwir juz 28",
+"ayat": [
 "لَا يُقَاتِلُونَكُمْ جَمِيعًا إِلَّا فِي قُرًى مُحَصَّنَةٍ أَوْ مِنْ وَرَاءِ جُدُرٍ بَأْسُهُمْ بَيْنَهُمْ شَدِيدٌ تَحْسَبُهُمْ جَمِيعًا وَقُلُوبُهُمْ شَتَّى ذَلِكَ بِأَنَّهُمْ قَوْمٌ لَا يَعْقِلُونَ (14)"
 ],
 "blocks": [
 {
 "t": "p",
-"x": "**Ayat 11–12.** Kaum munafik berjanji kepada \"saudara\" mereka di antara ahli kitab: jika kalian diusir, kami ikut keluar; jika kalian diperangi, kami bantu. Ibnu Asyur menyebut nama-nama mereka (Abdullah bin Ubay, Abdullah bin Nabtal, Rifa'ah, dan lain-lain). Allah mempersaksikan bahwa mereka dusta, lalu membongkarnya: kalau diusir mereka tak ikut; kalau diperangi tak membantu; kalau pun membantu, mereka lari."
+"x": "**Berperang dari balik benteng.** Menurut Ibnu Asyur, kalimat ini melengkapi ayat 13: besarnya rasa gentar membuat mereka hanya berani bertahan. Kata ganti kembali ke ahli kitab. \"Jami'an\" bisa berarti seluruh mereka, atau berkumpul sebagai pasukan; maknanya: mereka tak menyerang kalian, dan bila kalian menyerang mereka tak keluar menghadapi, melainkan bertahan di kampung berbenteng atau di balik tembok. Beliau menyebut ini kiasan akan kekalahan mereka, karena kaum yang diperangi di tempat tinggalnya sendiri biasanya hina (disebutkan ucapan 'Ali ﵁ sebagai pendukung, tetapi teksnya tak lengkap di sumber; tidak saya salin). Ayat ini juga meneguhkan Rasul ﷺ dan mukmin dengan membuka isi hati musuh."
 },
 {
 "t": "p",
-"x": "**Ayat 13.** \"Sungguh kalian lebih ditakuti di dada mereka daripada Allah.\" Ibnu Asyur menyebut ini sebab kegagalan mereka: *la yafqahun*, mereka tidak paham."
+"x": "**Bacaan dan bahasa ⚠️.** \"Judur\" dalam bacaan jumhur jamak dari \"jidar\" (dinding); Ibnu Katsir dan Abu 'Amr membaca \"jidar\" tunggal yang bermakna jenis. \"Muhashshanah\" ialah dilindungi dengan tembok atau parit. \"Qura\" (bentuk jamak dari qaryah) tak sesuai kaidah umum; Al-Farra' menyebutnya syadz, artinya menyimpang dari kaidah. *(Qira'at dan komentar bahasa hanya dirujuk lewat beliau; belum saya cek.)*"
 },
 {
 "t": "p",
-"x": "**Ayat 14.** Mereka tak berani berperang terbuka, hanya dari balik benteng. Ibnu Asyur menerangkan \"permusuhan di antara mereka sangat keras, kamu kira mereka bersatu padahal hati mereka berpecah\". Baginya ini pelajaran persatuan kaum muslimin. Kata *shatta* berarti beraneka dan bercerai-berai."
+"x": "**Awal \"ba'suhum bainahum syadid\".** Beliau menjelaskan kalimat berikutnya sebagai penjelasan tambahan (istinaf bayani) atas pemberitaan bahwa mereka tak berperang kecuali bertahan."
+},
+{
+"t": "p",
+"x": "**\"Ba'suhum bainahum syadid\".** Menurut Ibnu Asyur, kalimat ini menjawab pertanyaan: kalau mereka sama-sama memusuhi muslimin, mengapa tak bersatu menjadi satu pasukan? Jawabannya: di antara mereka ada permusuhan dan saling membelakangi, maka mereka tak sepakat. Kekuatan mereka berbalik kepada diri mereka sendiri, sama seperti \"berkasih sayang di antara mereka\" di Al-Fath 29."
+},
+{
+"t": "p",
+"x": "**\"Tahsabuhum jami'an wa qulubuhum syatta\".** Kelihatannya bersatu, hatinya sebenarnya berbeda: pendapat tak selaras dan saling dendam sehingga tak saling membantu. Seruannya kepada siapa saja, bukan Nabi ﷺ, karena beliau tak menyangka demikian. Ayat ini menguatkan semangat muslimin untuk memerangi mereka dan menganggap enteng persatuan mereka. Beliau juga menarik pelajaran: umat tak punya kekuatan menghadapi musuh kecuali bila hatinya sepakat dalam pokok kemaslahatan bersama, meski berbeda dalam perkara cabang yang tak merusak pokok dan tak memecah jamaah. Kesamaan ucapan dan tujuan tak cukup bila hati tidak bersih dari dendam dan permusuhan. \"Qulub\" berarti akal dan pikiran; \"syatta\" bermakna berpisah, seperti rombongan yang tak bertemu di satu tempat."
+},
+{
+"t": "p",
+"x": "**\"La ya'qilun\" dan \"la yafqahun\".** Kata \"qaum\" menegaskan lemah akal itu sudah menjadi watak mereka. Dipilih \"la ya'qilun\" di sini dan \"la yafqahun\" di ayat 13 karena akibat perpecahan dan memalingkan kekuatan kepada sesama pemilik kepentingan itu hal yang dikenal orang berakal (beliau mengutip satu bait dari Bani Nabhan; syair tidak saya salin). Mengabaikannya menyamakan mereka dengan orang tak berakal: celaka bagi mereka, kemaslahatan bagi muslimin."
 }
 ],
-"notes": [
-"Nama-nama munafik yang disebut Ibnu Asyur saya salin sebagaimana disebut; perlu dicek ulang kalau akan dikutip."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Al-Hasyr 15–17 — Perumpamaan orang terdahulu dan perumpamaan setan",
-"ref": "Al-Hasyr 15–17 · juz 28, hlm. 109–110 (page_id 9715–9716)",
+"title": "Ayat 15 — Seperti orang-orang sebelum mereka, belum lama",
+"ref": "Al-Hasyr (page_id 9713–9714) · At-Tahrir wa at-Tanwir juz 28",
 "ayat": [
-"كَمَثَلِ الَّذِينَ مِنْ قَبْلِهِمْ قَرِيبًا ذَاقُوا وَبَالَ أَمْرِهِمْ وَلَهُمْ عَذَابٌ أَلِيمٌ (15)",
+"كَمَثَلِ الَّذِينَ مِنْ قَبْلِهِمْ قَرِيبًا ذَاقُوا وَبَالَ أَمْرِهِمْ وَلَهُمْ عَذَابٌ أَلِيمٌ (15)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Perumpamaan.** Menurut Ibnu Asyur, \"seperti keadaan orang-orang sebelum mereka dalam waktu dekat\" menyamakan keadaan ahli kitab (yang dijanjikan bantuan munafik) dengan Bani An-Nadhir. Keadaannya: berlagak siap perang padahal gentar, terpecah dari saudara seagama, dikhianati munafik, dan hanya bertahan di benteng; Bani An-Nadhir juga menolak pergi lalu terkepung hingga terpaksa pergi, dan munafik maupun ahli kitab lain tak menolong. Dikutip dari Mujahid bahwa \"orang sebelum mereka\" ialah musyrik pada Perang Badar ⚠️ *(hanya dirujuk lewat beliau; belum saya cek)*."
+},
+{
+"t": "p",
+"x": "**\"Waba l amrihim\".** \"Wabal\" asalnya padang rumput subur dan manis yang membuat ternak sakit atau mati setelah makan. Mereka diibaratkan unta yang menyerbu padang itu tanpa tahu akibatnya. \"Mencicipi\" menegaskan perumpamaan itu. \"Amr mereka\" ialah urusan yang mereka rencanakan dan hitung; mereka menjerumuskan diri ke pengusiran dan meninggalkan rumah dan harta. Ditambah azab pedih di akhirat atas kekufuran."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 16–17 — Perumpamaan setan dan manusia: akhirnya sama-sama di neraka",
+"ref": "Al-Hasyr (page_id 9714–9715) · At-Tahrir wa at-Tanwir juz 28",
+"ayat": [
 "كَمَثَلِ الشَّيْطَانِ إِذْ قَالَ لِلْإِنْسَانِ اكْفُرْ فَلَمَّا كَفَرَ قَالَ إِنِّي بَرِيءٌ مِنْكَ إِنِّي أَخَافُ اللَّهَ رَبَّ الْعَالَمِينَ (16)",
 "فَكَانَ عَاقِبَتَهُمَا أَنَّهُمَا فِي النَّارِ خَالِدَيْنِ فِيهَا وَذَلِكَ جَزَاءُ الظَّالِمِينَ (17)"
 ],
 "blocks": [
 {
 "t": "p",
-"x": "**Ayat 15.** \"Seperti orang-orang sebelum mereka yang belum lama.\" Menurut Ibnu Asyur ini Bani an-Nadhir sendiri, atau kaum musyrik di Badar menurut Mujahid. *Wabal* berasal dari padang rumput yang berakibat buruk: mereka merasakan akibat buruk perbuatan sendiri."
+"x": "**Perumpamaan lain.** Menurut Ibnu Asyur, ini perumpamaan lain untuk yang diumpamakan lain, bukan tambahan pada perumpamaan sebelumnya (bila tambahan, ia disambung dengan huruf sambung). Ia bersambung dengan \"bagi mereka azab pedih\": mereka menimpakan azab akhirat atas diri sendiri, seperti setan yang membisikkan manusia agar kafir lalu meninggalkan dan berlepas diri, sehingga tak ada yang mengambil manfaat dari yang lain dan keduanya sama-sama di neraka."
 },
 {
 "t": "p",
-"x": "**Ayat 16–17: perumpamaan setan.** Setan berkata kepada manusia, \"Kafirlah!\" Setelah manusia kafir, ia berkata, \"Aku berlepas diri darimu, aku takut kepada Allah.\" Ibnu Asyur meragukan riwayat tentang seorang rahib sebagai sebabnya. Ia lebih suka membacanya sebagai ucapan umum pada akhir zaman, seperti dalam Ibrahim 22 dan Qaf 27. Dalam hal ini ayat 17 menjadi bagian akhir perumpamaan: keduanya kekal di neraka, bukan hanya manusia itu."
+"x": "**Setan dan manusia di sini jenis, bukan kisah tertentu.** Beliau menyatakan \"asy-syaithan\" dan \"al-insan\" bermakna jenis (manusia kafir), bukan kejadian tertentu di dunia. Ucapan \"aku berlepas diri darimu\" ialah yang tersebut di Ibrahim 22 pada hari Kiamat. Beliau menyebut Ibnu 'Abbas dan lainnya dari salaf menuturkan kisah seorang rahib dengan riwayat berbeda-beda; Ibnu Jarir dan Al-Qurthubi menyebutnya dan Ibnu 'Athiyyah melemahkan sanadnya; menurut beliau maksudnya hanya sebagai contoh, seperti kecenderungan Ibnu Katsir ⚠️ *(kisah rahib hanya dirujuk lewat beliau; belum saya cek, tidak saya nilai, dan tak saya tuliskan)*."
 },
 {
 "t": "p",
-"x": "Ibnu Asyur menjelaskan akibatnya begitu juga bagi dua pihak yang dimisalkan dengannya (munafik dan Yahudi): rencana mereka sama-sama gagal. Ayat \"itulah balasan orang zalim\" berlaku umum."
+"x": "**Urutan kejadian.** Maknanya: setan berkata di dunia \"kafirlah\"; ketika manusia kafir dan tiba di hari Kiamat dalam kekufuran, setan berkata \"aku berlepas diri darimu\", berharap itu menyelamatkannya. Ada bagian yang dihilangkan (idjaz hadzf): sang manusia kafir, tetap kafir, datang pada hari Kiamat dan beralasan setan menyesatkannya; kebahagiaan bagian itu diambil dari ayat lain seperti Ibrahim 22 dan Qaf 27."
+},
+{
+"t": "p",
+"x": "**Akhir perumpamaan.** Menurut Ibnu Asyur, pertengkaran setan dan manusia ini terjadi pada hari pembalasan, setelah manusia mati dalam kekufuran. Kalimat \"akhir keduanya di neraka, kekal di dalamnya\" melengkapi perumpamaan: akhir kedua pihak yang diumpamakan pun sama-sama rugi dan gagal dalam tipu daya mereka kepada muslimin. \"Itulah balasan orang-orang zalim\" adalah penutup umum: akhir buruk berlaku bagi semua yang melampaui batas terhadap Allah dan kaum muslimin."
 }
 ],
-"notes": [
-"⚠️ Kisah rahib dan setan: Ibnu Asyur sendiri meragukannya; saya hanya menyampaikan keraguan itu."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Al-Hasyr 18–20 — Takwa, melihat apa yang dikirim untuk esok, dan jangan lupa kepada Allah",
-"ref": "Al-Hasyr 18–20 · juz 28, hlm. 110–115 (page_id 9716–9721)",
+"title": "Ayat 18 — Bertakwalah, dan hendaklah tiap jiwa memperhatikan bekal untuk esok",
+"ref": "Al-Hasyr (page_id 9716–9718) · At-Tahrir wa at-Tanwir juz 28",
 "ayat": [
-"يَاأَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَلْتَنْظُرْ نَفْسٌ مَا قَدَّمَتْ لِغَدٍ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ خَبِيرٌ بِمَا تَعْمَلُونَ (18)",
-"وَلَا تَكُونُوا كَالَّذِينَ نَسُوا اللَّهَ فَأَنْسَاهُمْ أَنْفُسَهُمْ أُولَئِكَ هُمُ الْفَاسِقُونَ (19)",
+"يَاأَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَلْتَنْظُرْ نَفْسٌ مَا قَدَّمَتْ لِغَدٍ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ خَبِيرٌ بِمَا تَعْمَلُونَ (18)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Peralihan dari nikmat ke takwa.** Menurut Ibnu Asyur, setelah menyebut nikmat Allah memudahkan penaklukan kampung Bani An-Nadhir tanpa perang, kegagalan harapan mereka pada munafik, dan akhir buruk kampung-kampung lain, surat beralih memerintahkan takwa sebagai syukur atas nikmat dan janji yang benar. Karena isi surat tadi manfaat dunia, ia disusul pengingat mempersiapkan akhirat."
+},
+{
+"t": "p",
+"x": "**\"Waltandhur nafsun ma qaddamat lighad\".** Menurut beliau, \"nafsun\" diulang sebagai kata umum agar mencakup tiap jiwa, dan bentuk tak tentu dalam kalimat perintah bermakna \"setiap\"; tidak memakai kata tertentu agar tak disangka satu jiwa yang dikenal. \"Ghad\" (besok) dipakai majaz untuk masa depan, mendekatkan yang jauh karena besok ialah hari terdekat; ditakar tak tentu sebagai pengagungan dan penakutan: hari yang hakikatnya tak diketahui. Beliau mengutip dua bait Qurad bin Ajda' dan Zuhair sebagai contoh pemakaian \"ghad\"; syair tidak saya salin. \"Taqdim\" meminjam makna amal yang dilakukan untuk meraih faedahnya kelak, seperti orang yang mendahului rombongan untuk menyiapkan tempat; lawannya \"akhkhara\". Huruf \"lam\" pada \"lighad\" berarti \"demi\" hari Kiamat."
+},
+{
+"t": "p",
+"x": "**Takwa yang diulang.** Perintah takwa diulang agar \"Allah Maha Mengetahui yang kalian kerjakan\" terkait dengan alasannya, dan sebagai penegasan. Beliau menawarkan satu kemungkinan: takwa pertama ialah rasa takut kepada Allah yang mendorong beramal, dan takwa kedua ialah terus-menerus memegangnya (seperti An-Nisa 136), dan \"Allah Maha Mengetahui\" berarti mengetahui kadar kesungguhan kalian. Nama Allah disebut lagi (bukan kata ganti) agar kalimat berdiri sendiri seperti peribahasa dan menumbuhkan rasa hormat."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 19 — Jangan seperti orang yang melupakan Allah lalu Allah membuat mereka lupa diri",
+"ref": "Al-Hasyr (page_id 9718–9719) · At-Tahrir wa at-Tanwir juz 28",
+"ayat": [
+"وَلَا تَكُونُوا كَالَّذِينَ نَسُوا اللَّهَ فَأَنْسَاهُمْ أَنْفُسَهُمْ أُولَئِكَ هُمُ الْفَاسِقُونَ (19)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Larangan lalai dari takwa.** Menurut Ibnu Asyur, setelah perintah takwa dan bekal akhirat, datang larangan ini: berpaling dari agama dan lalai dari takwa berujung kefasikan. Gambaran kaum yang berpaling dipakai agar larangan berupa gambaran nyata."
+},
+{
+"t": "p",
+"x": "**Siapa \"mereka\"?** Beliau memberi dua kemungkinan: munafik (musyrik yang tak mendapat petunjuk tauhid; nifak diungkap sebagai \"lupa Allah\" karena bodoh atas sifat-Nya; cf. At-Taubah 67) atau Yahudi (yang menyia-nyiakan agama mereka, menolak risalah 'Isa ﵇, dan kafir kepada Muhammad ﷺ). \"Lupa\" di sini bermakna meninggalkan dan berpaling dengan sengaja, yakni lupa dalil tauhid, sifat-sifat-Nya, kebenaran Rasul-Nya, dan memahami Kitab-Nya."
+},
+{
+"t": "p",
+"x": "**\"Fa ansahum anfusahum\".** Menurut beliau, Allah tak menciptakan dalam akal mereka kemampuan memahami petunjuk Islam sehingga mereka tak beramal untuk selamat dari azab akhirat dan tak memperoleh kebaikan dunia, karena Allah membiarkan mereka dalam kebimbangan pikiran. Akibatnya Yahudi jatuh ke tangan muslimin dan diusir, dan munafik tercela di antara Yahudi karena khianat dan dari muslimin karena hina dan terlaknat. Huruf \"fa\" menunjukkan sebab: Allah membuat mereka lupa diri sebagai akibat mereka lupa agama-Nya, yaitu hukuman setelah mereka berpaling dengan pilihan sendiri. Ini tafsir beliau; tidak saya nilai."
+},
+{
+"t": "p",
+"x": "**Penutup ayat 19.** Menurut Ibnu Asyur, nama Allah disebut terang dalam \"melupakan Allah\" untuk menegaskan betapa buruk lupa itu: ia terkait dengan nama Allah yang menciptakan dan membimbing mereka. \"Fasiq\" ialah keluar dari tempat yang semestinya, karena itu dipakai untuk pelaku dosa besar dan yang terbesar adalah syirik; contohnya kurma matang yang keluar dari kulitnya. Kalimat \"merekalah orang fasik\" membatasi secara berlebih: seolah kefasikan orang lain tak ada artinya dibanding mereka. Kalimat ini juga menjawab pertanyaan: apa akibat Allah membuat mereka lupa diri? Mereka sampai puncak kefasikan."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 20 — Penghuni neraka dan penghuni surga tidak sama",
+"ref": "Al-Hasyr (page_id 9720–9721) · At-Tahrir wa at-Tanwir juz 28",
+"ayat": [
 "لَا يَسْتَوِي أَصْحَابُ النَّارِ وَأَصْحَابُ الْجَنَّةِ أَصْحَابُ الْجَنَّةِ هُمُ الْفَائِزُونَ (20)"
 ],
 "blocks": [
 {
 "t": "p",
-"x": "**Ayat 18.** Surat berpindah dari kisah ke seruan. Ibnu Asyur: setelah nikmat kemenangan tanpa perang, orang beriman diperintah bertakwa sebagai syukur. Syukur adalah satu-satunya balasan hamba atas nikmat Tuhan. Lalu \"hendaklah setiap jiwa memperhatikan apa yang ia kirimkan untuk esok\". Kata *nafs* dibiarkan tak bertentu supaya berlaku bagi semua jiwa. *Ghad* (esok) dipakai untuk masa depan karena esok adalah waktu terdekat. Ia menyebut pepatah Arab dan syair Qurad bin Ajda' serta Zuhair, hanya dirujuk. Tanwin pada *ghad* berarti besar dan menakutkan. *Taqdim* adalah meminjam dari kebiasaan mengirim pelopor yang menyiapkan tempat bagi rombongan."
+"x": "**Penutup umum.** Menurut Ibnu Asyur, ayat ini penutup bagi seruan takwa dan memperhatikan bekal untuk esok: ia merangkum akhir dua keadaan, yaitu bertakwa dan menyiapkan akhirat, atau melupakan dan menyia-nyiakannya. Secara kiasan ia menyatakan mukmin penghuni surga dan yang melupakan Allah penghuni neraka, sehingga berisi janji bagi yang bertakwa dan ancaman bagi yang fasik. Beliau memberi contoh pemakaian serupa seperti ucapan tentang orang yang menyakiti manusia: seorang muslim ialah yang kaum muslimin selamat dari lisan dan tangannya ⚠️ *(hadits hanya dirujuk lewat beliau; belum saya cek)*."
 },
 {
 "t": "p",
-"x": "**Takwa diulang.** Ibnu Asyur menjelaskan dua kemungkinan: pengulangan untuk penegasan, atau takwa pertama berarti takut kepada Allah yang mendorong amal, dan takwa kedua berarti terus-menerus di atasnya. Penutup ayat, \"Allah Maha Mengetahui apa yang kalian kerjakan\", menjadi alasan perintah itu."
-},
-{
-"t": "p",
-"x": "**Ayat 19.** \"Jangan seperti orang yang melupakan Allah, lalu Allah membuat mereka lupa pada diri sendiri.\" Ibnu Asyur menyebut dua kemungkinan: munafik (mengacu At-Taubah 67) atau Yahudi yang menyia-nyiakan agama mereka. *Lupa* di sini berarti sengaja meninggalkan. \"Lupa diri\" menurut beliau: Allah tak menciptakan dalam diri mereka kepekaan memahami petunjuk. Itu balasan karena mereka lebih dulu berpaling."
-},
-{
-"t": "p",
-"x": "**Ayat 20.** Penghuni neraka dan surga tidak sama. Ini penutup bagi seruan takwa: ada pilihan dan ada akibat. Ibnu Asyur menyebut sebagian ulama ushul (mazhab Syafi'i) memakai kalimat serupa untuk melarang orang fasik menjadi wali nikah. Ia menolak pendapat itu, dan menyebut Hanafi serta As-Subki juga menolak. Penggunaan ayat ini untuk itu tidak ia anggap benar."
+"x": "**Makna \"tidak sama\".** Menurut beliau, penafian kesamaan di tempat seperti ini kiasan atas jauhnya beda dua pihak; siapa yang lebih utama dipahami dari konteks, seperti Ali 'Imran 113 dan Al-Hadid 10. Beliau menolak sebagian ulama ushul yang menjadikan \"tidak sama\" umum, misalnya memakai As-Sajdah 18 untuk menyatakan orang fasik tak boleh menjadi wali nikah; itu dalil sebagian Syafi'iyah, ditolak Hanafiyah, dan menurutnya tak diridai. *(Perdebatan fikih ini penuturan beliau; bukan fatwa dan tidak saya nilai.)* \"Merekalah orang yang menang\" membatasi secara berlebih karena kemenangan mereka abadi, sehingga kemenangan orang lain dalam urusan dunia seolah tak ada."
 }
 ],
-"notes": [
-"Syair Qurad bin Ajda' dan Zuhair hanya dirujuk.",
-"Perbedaan ulama tentang wali fasik disebut sangat ringkas sebagai penuturan Ibnu Asyur; bukan fatwa."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Al-Hasyr 21 — Seandainya Al-Qur'an turun di atas gunung",
-"ref": "Al-Hasyr 21 · juz 28, hlm. 115–117 (page_id 9721–9723)",
+"title": "Ayat 21 — Andai Al-Qur'an diturunkan kepada gunung",
+"ref": "Al-Hasyr (page_id 9721–9723) · At-Tahrir wa at-Tanwir juz 28",
 "ayat": [
 "لَوْ أَنْزَلْنَا هَذَا الْقُرْآنَ عَلَى جَبَلٍ لَرَأَيْتَهُ خَاشِعًا مُتَصَدِّعًا مِنْ خَشْيَةِ اللَّهِ وَتِلْكَ الْأَمْثَالُ نَضْرِبُهَا لِلنَّاسِ لَعَلَّهُمْ يَتَفَكَّرُونَ (21)"
 ],
 "blocks": [
 {
 "t": "p",
-"x": "**Gunung dan hati.** \"Andai Al-Qur'an ini Kami turunkan kepada gunung, kamu pasti melihatnya tunduk dan terbelah karena takut kepada Allah.\" Ibnu Asyur menjelaskan ayat ini sebagai perumpamaan, bukan kabar bahwa gunung benar-benar menerimanya. Maksudnya: kalau gunung yang keras itu punya akal dan diajak bicara dengan Al-Qur'an, ia akan hancur takut. Lalu bagaimana dengan manusia yang hatinya tak tergetar?"
+"x": "**Mengapa ayat ini muncul.** Menurut Ibnu Asyur, setelah memperingatkan muslimin jangan jatuh dalam jurang melupakan Allah seperti orang fasik, ayat ini beralih memuliakan Al-Qur'an dan petunjuknya yang jelas. Orang fasik binasa karena tak mau merenunginya; maka dibuat perumpamaan untuk menimbulkan keheranan atas kekerasan mereka dalam kesesatan. Peralihan ini juga isyarat surat hampir selesai, setelah panjang membahas penaklukan kampung Yahudi dan kerugian munafik. \"Al-Qur'an ini\" menunjuk kadar yang sudah turun dan mereka dengar; kata tunjuk dekat menyindir bahwa Al-Qur'an dekat dan tak sulit direnungkan, tetapi mereka sengaja berpaling."
 },
 {
 "t": "p",
-"x": "**Kata-katanya.** *Khusyu'* berarti merunduk, *tashaddu'* berarti terbelah. Ia menyebut bahwa pemilihan \"ini\" (*hadza*) untuk Al-Qur'an yang dekat, yaitu bagian yang sudah mereka dengar. Hal ini menyindir: Al-Qur'an dekat, tapi mereka berpaling."
+"x": "**Gunung sebagai perumpamaan.** Gunung dimaksud secara harfiah dan kalimatnya pengandaian (fardh); ia contoh paling keras dan paling sedikit terpengaruh. \"Menurunkan\" Al-Qur'an dipinjam untuk menyampaikan khitab, karena kemuliaan diibaratkan ketinggian tempat. Maknanya: andai gunung mampu memahami khitab, ia akan tunduk dan terbelah karena takut kepada Allah, karena makna-makna Al-Qur'an mempengaruhinya. Seandainya gunung berada di posisi orang yang melupakan Allah dan berpaling dari memahami Al-Qur'an, ia akan menerima nasihat, batu dan tanahnya pecah. \"Terbelah\" mengungkapkan puncak keterpengaruhan benda keras."
 },
 {
 "t": "p",
-"x": "**Penutup ayat.** \"Itulah perumpamaan-perumpamaan yang Kami buat untuk manusia, semoga mereka berpikir.\" Menurut beliau jika mereka tetap tidak berpikir, tercatat atas mereka sikap keras kepala."
+"x": "**\"Khusyu'\" dan \"tashaddu'\".** \"Khusyu'\" ialah merunduk dan rukuk: bagian atasnya turun ke tanah. \"Tashaddu'\" ialah terbelah. Seruan \"engkau akan melihatnya\" ditujukan kepada siapa saja yang mendengar; penglihatannya mata, tetapi ditiadakan karena jawab \"law\" (pengandaian) yang tak terjadi."
+},
+{
+"t": "p",
+"x": "**\"Wa tilkal amtsal\".** Beliau menjelaskan ini penutup: perumpamaan yang Allah buat dimaksudkan agar mereka berpikir; bila tidak berpikir, tercatat atas mereka keras kepala dan sombong. \"Tilka\" menunjuk seluruh perumpamaan yang telah lewat. \"Menyampaikan perumpamaan\" diucapkan dengan kata \"membuat\" (dharaba) yang bermakna meletakkan, seperti Al-Baqarah 26."
 }
 ],
-"notes": [
-"Penjelasan balaghah (isti'arah, fardh dan taqdir pada *law*) diringkas."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Al-Hasyr 22–24 — Nama-nama Allah yang indah, penutup surat",
-"ref": "Al-Hasyr 22–24 · juz 28, hlm. 117–128 (page_id 9723–9734)",
+"title": "Ayat 22 — Dialah Allah, tiada tuhan selain Dia",
+"ref": "Al-Hasyr (page_id 9723—) · At-Tahrir wa at-Tanwir juz 28",
 "ayat": [
-"هُوَ اللَّهُ الَّذِي لَا إِلَهَ إِلَّا هُوَ عَالِمُ الْغَيْبِ وَالشَّهَادَةِ هُوَ الرَّحْمَنُ الرَّحِيمُ (22)",
-"هُوَ اللَّهُ الَّذِي لَا إِلَهَ إِلَّا هُوَ الْمَلِكُ الْقُدُّوسُ السَّلَامُ الْمُؤْمِنُ الْمُهَيْمِنُ الْعَزِيزُ الْجَبَّارُ الْمُتَكَبِّرُ سُبْحَانَ اللَّهِ عَمَّا يُشْرِكُونَ (23)",
+"هُوَ اللَّهُ الَّذِي لَا إِلَهَ إِلَّا هُوَ عَالِمُ الْغَيْبِ وَالشَّهَادَةِ هُوَ الرَّحْمَنُ الرَّحِيمُ (22)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Pengantar nama dan sifat.** Menurut Ibnu Asyur, dalam surat ini nama Allah, kata gantinya, dan sifat-Nya disebut sekitar empat puluh kali: dua puluh empat kali dengan nama Allah dan enam belas kali dengan kata ganti jelas atau sifat-Nya ⚠️ *(hitungan beliau; perlu dicek bila hendak dijadikan rujukan)*. Isi surat menunjukkan kekuasaan Allah: pertolongan luar biasa atas Bani An-Nadhir, nasib munafik, pujian kepada mukmin, perintah bertakwa, dan peringatan tentang yang berpaling dari Kitab-Nya."
+},
+{
+"t": "p",
+"x": "**Mengapa sifat-sifat disebut di sini.** Menurut Ibnu Asyur, setelah ditegaskan Al-Qur'an yang mengajak kepada kebaikan dan memperkenalkan keagungan Allah yang menuntut rasa takut, disebutlah sejumlah sifat besar-Nya yang berkaitan dengan isi surat: agar mukmin makin mengenal keagungan-Nya (sehingga makin takut) dan sifat-sifat indah-Nya (sehingga makin cinta), serta menakuti para penentang dengan sifat kekuatan dan keperkasaan-Nya. Sifat-sifat ini juga bukti batalnya syirik berhala yang tak punya sifat seperti itu."
+},
+{
+"t": "p",
+"x": "**Susunan kalimat.** Kata ganti \"Dia\" kembali ke nama Allah di ayat 18; \"Allah\" khabar dan \"yang tiada tuhan selain Dia\" sifat. Menyebut nama Allah setelah kata ganti, kata beliau, mengingatkan bahwa nama itu menghimpun semua sifat kesempurnaan karena asalnya \"al-ilah\". Boleh juga \"Dia\" dibaca damir sya'n (kata ganti perkara) yang mengagungkan kalimat; maka penutup surat itu mengajari muslimin sifat-sifat ini dan membantah musyrik yang menyekutukan-Nya dengan makhluk tanpa sifat semacam itu, hingga ditutup dengan \"Mahasuci Allah dari apa yang mereka sekutukan\" (ayat 23)."
+},
+{
+"t": "p",
+"x": "**Urutan sifat.** Pertama keesaan (\"tiada tuhan selain Dia\"), karena itu dasar bagi sifat-sifat sesudahnya dan sebab ia sering disebut sesudah nama Allah, seperti Ayat Kursi dan awal Ali 'Imran. Kedua \"'alimul ghaib\": ilmu Allah ialah ilmu wajib dan menuntut semua sifat; disebut gaib karena itulah pembeda ilmu-Nya dari ilmu makhluk, dan \"syahadah\" disebut untuk menghindari sangkaan bahwa Dia hanya tahu hakikat umum seperti pendapat sebagian filsuf kuno. \"Al-ghaib\" dan \"asy-syahadah\" bermakna seluruhnya (istighraq). Penyebutan gaib mengisyaratkan sesatnya yang membatasi diri pada yang tampak dan kafir pada kebangkitan, balasan, dan pengutusan rasul; penyebutan syahadah penyempurna karena musyrik mengira Allah tak tahu yang mereka sembunyikan (cf. Fushshilat 22–23)."
+},
+{
+"t": "p",
+"x": "**\"Huwar rahmanur rahim\".** Kata ganti pemisah \"huwa\" membatasi rahmat sejati hanya pada-Nya, karena rahmat selain-Nya tak dihitung (cf. Al-A'raf 156). Beliau mengutip sabda Nabi ﷺ bahwa Allah menjadikan rahmat seratus bagian, menahan sembilan puluh sembilan, dan menurunkan satu ke bumi sehingga makhluk saling menyayangi sampai kuda mengangkat telapaknya dari anaknya karena takut menginjaknya ⚠️ *(hadits hanya dirujuk lewat beliau; belum saya cek)*. Alasan sifat rahmat menyusul sifat ilmu menurut beliau: ilmu menyeluruh berarti tak ada keadaan dan kebutuhan makhluk yang luput dari-Nya, maka Dia merahmati yang membutuhkan dan menangguhkan yang membangkang sampai hukuman akhirat; sifat ini sering mengikuti nama Allah seperti di Al-Fatihah."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 23 — Raja, Maha Suci, Sumber Keselamatan, dan seterusnya",
+"ref": "Al-Hasyr (page_id 9726–9728) · At-Tahrir wa at-Tanwir juz 28",
+"ayat": [
+"هُوَ اللَّهُ الَّذِي لَا إِلَهَ إِلَّا هُوَ الْمَلِكُ الْقُدُّوسُ السَّلَامُ الْمُؤْمِنُ الْمُهَيْمِنُ الْعَزِيزُ الْجَبَّارُ الْمُتَكَبِّرُ سُبْحَانَ اللَّهِ عَمَّا يُشْرِكُونَ (23)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Ulangan yang mengagungkan.** Menurut Ibnu Asyur, kalimat ini mengulang pembuka karena suasananya pengagungan dan menegaskan keesaan. Dari sini disebut deretan nama: Al-Malik, Al-Quddus, As-Salam, Al-Mu'min, Al-Muhaimin, Al-'Aziz, Al-Jabbar, dan Al-Mutakabbir. *(Penjelasan makna tiap nama di bawah ini penuturan beliau, bukan fatwa dan bukan daftar resmi nama-nama Allah.)*"
+},
+{
+"t": "p",
+"x": "**Al-Malik.** Penguasa atas manusia, dan secara mutlak hanya Allah; menyebut selain-Nya \"raja\" hanya terhadap kelompok tertentu. Sifat ini disebut sesudah dua sifat rahmat untuk menunjukkan rahmat-Nya anugerah dan Dia bebas bertindak, seperti di Al-Fatihah."
+},
+{
+"t": "p",
+"x": "**Al-Quddus.** Dibaca dengan dhammah pada qaf (lebih fasih), kadang fathah. Beliau menyebut pembahasan Ibnu Jinni, Sibawaih, dan Tsa'lab tentang pola kata ini dengan contoh kata-kata lain; saya ringkas: pola \"fu''ul\" untuk sifat jarang, dan para ahli bahasa menyebut \"quddus\" dan \"subbuh\" sebagai pengecualian ⚠️ *(keterangan bahasa dirujuk lewat beliau; belum saya cek)*. Maknanya: sifat ini membersihkan \"raja\" dari kekurangan raja-raja yang dikenal, seperti kesombongan dan mengikuti syahwat."
+},
+{
+"t": "p",
+"x": "**As-Salam.** Masdar bermakna perdamaian, dipakai sebagai sifat untuk melebihkan: Pemilik keselamatan, yaitu yang menyelamatkan makhluk dari kezaliman dan kesewenangan. Beliau mengutip hadits \"Allah ialah As-Salam dan dari-Nya keselamatan\" ⚠️ *(hadits hanya dirujuk lewat beliau; belum saya cek)*. Setelah \"Al-Quddus\" yang menandakan kesucian dzat-Nya, \"As-Salam\" menandakan keadilan dalam memperlakukan makhluk."
+},
+{
+"t": "p",
+"x": "**Al-Mu'min.** Pelaku yang membuat pihak lain aman. Allah menjadikan keamanan pada kebanyakan keadaan makhluk dengan menciptakan sistem yang jauh dari bahaya; musibah muncul karena faktor-faktor yang bertemu, bertentangan, atau perbuatan manusia. Menurut beliau, urutan ini menyempurnakan penjagaan dari sangkaan bahwa Allah seperti raja-raja yang penuh kekurangan: Al-Quddus untuk kesucian dzat, Al-Mu'min untuk kesucian tindakan yang tersembunyi dari pengkhianatan dan tipu daya, dan As-Salam untuk kesucian tindakan yang tampak dari kesewenangan."
+},
+{
+"t": "p",
+"x": "**Al-Muhaimin.** Pengawas (bahasa Quraisy) atau penjaga (bahasa Arab lain). Beliau memaparkan perbedaan ahli bahasa soal asal katanya (dari \"amina\" dengan hamzah berubah menjadi ha, atau dari akar \"haimana\"), merujuk kepada Al-Jauhari, Lisan Al-'Arab, Al-Qamus, dan Ar-Raghib; saya tidak merinci karena menyangkut perdebatan sharaf."
+},
+{
+"t": "p",
+"x": "**Al-Muhaimin menurut Al-Ghazali.** Menurut Ibnu Asyur, dalam *Al-Maqshad Al-Asna* Al-Ghazali menjelaskan Al-Muhaimin sebagai Yang menegakkan atas makhluk dalam amal, rezeki, dan ajal lewat pengetahuan, kekuasaan, dan penjagaan. Beliau menilai rincian itu perlu ditinjau, dan mungkin Al-Ghazali bermaksud mengambil pelajaran dari sifat, bukan menafsirkan maknanya ⚠️ *(nukilan dan penilaian beliau; belum saya cek di kitab Al-Ghazali)*. Menyusul \"Al-Mu'min\" dengan \"Al-Muhaimin\" menolak sangkaan bahwa Allah memberi rasa aman karena lemah atau takut; ia karena hikmah, sementara Dia Maha Mengawasi, dan rasa aman itu rahmat bagi mereka."
+},
+{
+"t": "p",
+"x": "**Al-'Aziz, Al-Jabbar, Al-Mutakabbir.** Al-'Aziz ialah yang tak terkalahkan. Al-Jabbar ialah yang memaksa makhluk tunduk pada yang Dia kehendaki: manusia tak bisa terbang dan hewan berkaki empat tak bisa berjalan hanya dengan dua kaki; ketika manusia disebut \"jabbar\" itu celaan (cf. Al-Qashash 19), karena ia memaksakan hawa nafsunya. Beliau juga menyebut pendapat bahwa \"jabbar\" berarti yang memperbaiki (dari \"jabara\" menyambung yang patah), dan pembahasan Al-Farra' tentang pola kata ⚠️ *(keterangan bahasa dirujuk lewat beliau; belum saya cek)*. Al-Mutakabbir berarti sangat besar kebesaran dan keagungan; pola \"tafa''ul\" dipakai bukan untuk memaksakan diri, melainkan untuk kekuatan."
+},
+{
+"t": "p",
+"x": "**Hikmah urutan.** Menurut beliau, sifat-sifat sebelumnya bernuansa ketenangan hamba karena Allah memperhatikan dan memperbaiki urusan mereka; maka disusul tiga sifat ini agar manusia tahu Allah Maha Menang dan tak ada yang melemahkan-Nya, bahwa makhluk ditundukkan kepada kehendak-Nya, dan bahwa segala sesuatu kecil di hadapan kebesaran-Nya. Sifat-sifat awal membangkitkan harap; ketiga sifat ini membangkitkan takut."
+},
+{
+"t": "p",
+"x": "**\"Subhanallahi 'amma yusyrikun\".** Penutup yang menyucikan Allah dari sekutu yang dijadikan musyrik; kata ganti kembali kepada musyrik yang terus-menerus ditegur Al-Qur'an."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 24 — Al-Khaliq, Al-Bari', Al-Mushawwir, dan nama-nama yang indah",
+"ref": "Al-Hasyr (page_id 9729–9731) · At-Tahrir wa at-Tanwir juz 28",
+"ayat": [
 "هُوَ اللَّهُ الْخَالِقُ الْبَارِئُ الْمُصَوِّرُ لَهُ الْأَسْمَاءُ الْحُسْنَى يُسَبِّحُ لَهُ مَا فِي السَّمَاوَاتِ وَالْأَرْضِ وَهُوَ الْعَزِيزُ الْحَكِيمُ (24)"
 ],
 "blocks": [
 {
 "t": "p",
-"x": "**Mengapa ditutup dengan nama-nama Allah?** Ibnu Asyur menghitung bahwa nama Allah, kata gantinya, dan sifat-sifat-Nya disebut sekitar empat puluh kali di surat ini (24 dengan lafaz \"Allah\" dan 16 dengan kata ganti atau sifat). Penutup ini menyatukan isi surat: pertolongan kepada mukmin, ancaman kepada musyrik dan munafik."
+"x": "**Pengulangan pembuka.** Menurut Ibnu Asyur, kata \"Dia\" di sini seperti di ayat sebelumnya: boleh damir sya'n dengan kalimat sebagai khabar. Kalimat \"Allah Al-Khaliq\" membatasi: Dialah Pencipta, bukan sekutu mereka, membatalkan keilahian yang tak mencipta (cf. An-Nahl 17 dan 20)."
 },
 {
 "t": "p",
-"x": "**Ayat 22.** \"Dialah Allah, tiada tuhan selain Dia.\" Ibnu Asyur menyebut ini sifat pertama, keesaan, yang menjadi dasar sifat-sifat lain. Lalu \"Maha Mengetahui yang gaib dan yang nyata\". Ia sengaja menyebut yang gaib untuk menolak mereka yang mengingkari kebangkitan dan balasan, dan menyebut yang nyata agar orang tak mengira Allah tak tahu yang tersembunyi. Setelah itu \"Ar-Rahman Ar-Rahim\" dan hubungannya dengan ilmu: karena Dia tahu semua keadaan hamba dan kebutuhan mereka, Dia menyayangi yang membutuhkan dan menunda hukuman bagi yang membangkang."
+"x": "**Al-Khaliq, Al-Bari', Al-Mushawwir (penuturan beliau; bukan daftar resmi).** \"Khalq\" asalnya mewujudkan sesuatu pada bentuk tertentu, dan kadang lebih khusus: mengadakan yang belum ada (Qaf 38), yang paling umum untuk nama Allah. *Al-Kasysyaf* menafsirkan Al-Khaliq sebagai yang menakdirkan apa yang Dia adakan karena ciptaan-Nya dengan ukuran hikmah. Ibnul 'Arabi (dalam *'Aridhah Al-Ahwadzi*) berkata Al-Khaliq umum, Al-Bari' lebih khusus, dan Al-Mushawwir paling khusus. Al-Ghazali (dalam *Al-Maqshad Al-Asna*) menyatakan nama-nama itu tak sama: sesuatu yang keluar dari ketiadaan memerlukan penakdiran, pengadaan menurut takdir, lalu pembentukan rupa; Allah Al-Khaliq sebagai Penakdir, Al-Bari' sebagai Pengada, dan Al-Mushawwir sebagai Penata rupa. Beliau menilai perbedaan Al-Ghazali itu hanya soal pandangan dan tak cocok dengan pemakaian nama-nama itu. Al-Bari' menurut *Al-Kasysyaf*: yang memisahkan sebagian ciptaan dari sebagian dengan bentuk berbeda; ia juga dipakai dalam hadits \"khalaqa wa dzara'a wa bara'a\" dan ucapan 'Ali ﵁ \"yang membelah biji dan 'membara' nafas\" ⚠️ *(kutipan hadits dan ucapan 'Ali hanya dirujuk lewat beliau; belum saya cek)*. Ibnul 'Arabi mengaitkan Al-Bari' dengan \"bara\" (tanah) khusus untuk manusia, sedangkan Ibnu 'Athiyyah menafsirkannya Al-Khaliq; beliau memilih tafsir *Al-Kasysyaf* sebagai terbaik. Al-Mushawwir ialah Pembentuk rupa bagi semua makhluk berwujud rupa yang terlihat."
 },
 {
 "t": "p",
-"x": "**Ayat 23.** *Al-Malik* (penguasa mutlak), *Al-Quddus* (suci dari kekurangan raja-raja, seperti sombong dan berlebihan syahwat), *As-Salam* (selamat, tidak berbuat zalim), *Al-Mu'min* (memberi rasa aman), *Al-Muhaimin* (pengawas yang menjaga). Ibnu Asyur menukil juga uraian Al-Ghazali dalam *Al-Maqshad al-Asna* tentang *Al-Muhaimin* dan menilai perincian itu perlu ditinjau. *Al-Aziz* (tak terkalahkan), *Al-Jabbar* (memaksa makhluk tunduk pada kehendak-Nya), dan *Al-Mutakabbir* (memiliki kebesaran). Ia menyebut urutan nama ini disusun: tiga nama pertama menenangkan, yaitu Quddus, Salam, Mu'min; lalu Muhaimin; setelah itu tiga nama yang menakutkan."
+"x": "**Mengapa berurutan.** Menurut beliau, dari gabungan ketiganya tergambar keajaiban penciptaan manusia: mulai dari pengadaan pokok (khalq), pembentukan tubuh (bar'), lalu pemberian rupa yang indah (tashwir); seperti Al-Infithar 7–8 dan Ali 'Imran 6. Tujuannya menggugah rasa syukur manusia, maka disusul \"bertasbih untuk-Nya apa yang di langit dan bumi\"."
 },
 {
 "t": "p",
-"x": "**Ayat 24.** *Al-Khaliq, Al-Bari', Al-Mushawwir.* Ibnu Asyur membahas perbedaan ketiganya dengan menukil Az-Zamakhsyari, Ar-Raghib, dan Al-Ghazali. Menurutnya yang terbaik adalah penjelasan Al-Kasysyaf: Khaliq (menciptakan dengan ukuran), Bari' (membedakan hasil ciptaan dengan bentuk yang berbeda), Mushawwir (memberi bentuk yang indah). Tiga nama ini mengingatkan manusia akan penciptaannya sehingga ia bersyukur."
+"x": "**Tiga kelompok sifat.** Beliau menyatakan sifat-sifat indah ini bila dikembalikan pada isi surat terbagi tiga bagian. Bagian pertama berkaitan dengan keadaan musyrik, sekutu Yahudi mereka yang bersekongkol memerangi Nabi ﷺ dan kaum muslimin, serta munafik yang menipu muslimin."
 },
 {
 "t": "p",
-"x": "**\"Milik-Nya nama-nama yang paling indah.\"** Ibnu Asyur: maksudnya sifat-sifat-Nya. Yang di langit dan bumi bertasbih kepada-Nya, baik dengan ucapan, maupun dengan keadaan. Ia mencatat bahwa ujung surat kembali ke awal surat: *radd al-'ajuz 'ala ash-shadr*."
+"x": "**Tiga bagian sifat (penuturan beliau).** Menurut Ibnu Asyur, sifat-sifat di ayat 22–24 bila dikaitkan dengan isi surat terbagi: (1) yang berkaitan dengan musyrik, sekutu Yahudi, dan munafik: \"tiada tuhan selain Dia\" (pokok kesiapan merenung sifat lain, karena syirik pangkal kesesatan), \"'alimul ghaib\" (karena syirik berakar pada ingkar gaib, kebangkitan, dan balasan), serta Al-Malik, Al-'Aziz, Al-Jabbar, Al-Mutakabbir (sesuai rasa gentar, hina, dan hukuman yang menimpa Bani An-Nadhir); (2) yang berkaitan dengan buah kemenangan bagi mukmin: As-Salam dan Al-Mu'min (muslimin tak menanggung payah, luka, atau perang dalam penaklukan itu), serta Ar-Rahman Ar-Rahim (bagian fai' untuk yang lemah); (3) yang dimiliki bersama dua pihak sehingga tiap pihak mengambil bagiannya: Al-Quddus, Al-Muhaimin, Al-Khaliq, Al-Bari', Al-Mushawwir."
 },
 {
 "t": "p",
-"x": "**Keutamaan ayat penutup.** Ibnu Asyur menukil hadits At-Tirmidzi dari Ma'qil bin Yasar tentang membaca tiga ayat terakhir pagi hari, juga riwayat Al-Khathib Al-Baghdadi (tentang meletakkan tangan di kepala) dan riwayat Ad-Dailami (rukyah sakit kepala). Semuanya hanya saya tandai, tidak saya nilai."
+"x": "**\"Lahul asma'ul husna\".** Penutup bagi sifat-sifat yang disebut: milik-Nya semua nama yang indah. Nama di sini bermakna sifat; dinamai begitu karena mencapai puncak maknanya, hingga seakan menjadi nama-nama diri bagi Dzat-Nya. Maksudnya Dia memiliki semua makna nama-nama itu (cf. Al-Baqarah 31 dan Al-A'raf 180)."
+},
+{
+"t": "p",
+"x": "**\"Yusabbihu lahu ma fis samawati wal ardh\".** Keadaan bagi Dzat yang memiliki nama indah: sifat-sifat-Nya membuat makhluk berakal di langit dan bumi mengagungkan-Nya dengan tasbih dan menyucikan dari kekurangan. Beliau menyebut bahkan orang yang memuji keteraturan alam dan kagum padanya sebenarnya bertasbih kepada Pelaku yang berkehendak, walau ia menamainya zaman atau tabiat; ini bila tasbih dimaknai ucapan, sedangkan bila mencakup kiasan maka segala ciptaan dengan keadaannya menunjuk kepada-Nya. Kalimat \"Dialah Al-'Aziz Al-Hakim\" menutupnya, dua sifat yang paling sesuai dengan tatanan penciptaan. Beliau juga menunjuk keserasian awal dan akhir surat: pembukaan surat memuat tasbih seperti penutupnya (ayat 1 dan ayat 24) ⚠️ *(pengamatan balaghah beliau)*."
+},
+{
+"t": "p",
+"x": "**Keutamaan tiga ayat penutup ⚠️.** Menurut Ibnu Asyur, At-Tirmidzi meriwayatkan dengan sanad yang ia sebut hasan dari Ma'qil bin Yasar bahwa Nabi ﷺ bersabda: siapa membaca tiga kali \"a'udzu billahis sami'il 'alim minasy syaithanir rajim\" lalu tiga ayat terakhir Al-Hasyr di pagi hari, Allah menugaskan tujuh puluh ribu malaikat mendoakannya hingga sore, dan bila ia wafat hari itu ia wafat syahid; dan demikian pula bila membacanya di sore hari. Beliau menyebutnya keutamaan akhirat. *(Hadits dan penilaian \"hasan\" itu penuturan beliau; belum saya cek di kitab At-Tirmidzi dan tidak saya nilai.)*"
+},
+{
+"t": "p",
+"x": "**Riwayat meletakkan tangan di kepala ⚠️.** Beliau juga menukil dari Al-Khathib Al-Baghdadi dalam *Tarikh*-nya sebuah rantai bacaan dari Khalaf (perawi Hamzah) sampai kepada Nabi ﷺ: setiap guru memerintahkan muridnya meletakkan tangan di kepala saat sampai ayat \"andai Kami turunkan Al-Qur'an ini kepada gunung\" sampai akhir surat, dan dalam riwayat itu disebutkan ayat-ayat itu \"penyembuh segala penyakit kecuali kematian\". Beliau menyebut Ad-Dailami meriwayatkan dari 'Ali dan Ibnu Mas'ud bahwa ayat-ayat itu ruqyah sakit kepala. Beliau menyebut rantai itu \"hadits yang terkenal, bersambung sampai Jibril\" *(penuturan beliau tentang bentuk sanadnya, bukan penilaian kesahihan)*. *(Seluruhnya hanya dirujuk lewat beliau; belum saya cek, dan saya tidak menilainya. Ini bukan nasihat medis; sakit perlu ditangani dokter.)*"
 }
 ],
-"notes": [
-"⚠️ Hadits Ma'qil bin Yasar (At-Tirmidzi), riwayat Al-Khathib, dan riwayat Ad-Dailami tentang keutamaan ayat 21–24: hanya saya tandai; tidak saya nilai. Ibnu Asyur menyebut sanad At-Tirmidzi itu baik, tapi saya tidak memeriksa sendiri.",
-"Pembahasan nahwu tentang kata ganti syan, perubahan *muhaimin*, dan perbedaan ulama bahasa tentang *quddus* diringkas.",
-"Penjelasan makna nama-nama Allah adalah penuturan Ibnu Asyur, bukan fatwa dan bukan pembahasan akidah rinci."
-]
+"notes": []
 },
 {
 "type": "verify",
@@ -333,11 +791,15 @@
 "blocks": [
 {
 "t": "p",
-"x": "Draf ini belum dibaca Ustadz. Hadits dan atsar hanya diberi tanda ⚠️ dan tidak dinilai. Uraian fikih dan akidah adalah penuturan Ibnu Asyur, bukan fatwa. Ijtihad beliau sendiri ditandai. Pembahasan nahwu, balaghah, dan qira'at diringkas. Syair hanya dirujuk, tidak disalin."
+"x": "Ini draf tafsir penuh dari teks Ibnu Asyur, belum dibaca dan disahkan Ustadz. Jangan menyebutnya \"terverifikasi\"."
 },
 {
 "t": "p",
-"x": "Teks ayat berasal dari Shamela (*shamela_quran*). Rujukan: At-Tahrir wa at-Tanwir, juz 28, Surat Al-Hasyr, Shamela book_id 9776, page_id 9668–9734. Bagian awal surat (ayat 1–14) saya tulis dari bacaan sebelumnya; periksa ulang angka halaman jika dikutip."
+"x": "Hadits, atsar, sebab turun, qira'at, dan riwayat sejarah hanya ditandai ⚠️ dan dirujuk lewat beliau; tidak saya nilai dan belum saya cek. Pembahasan fikih (fai', ghanimah, pembagian harta) adalah penuturan Ibnu Asyur, bukan fatwa; untuk kasus nyata tanyakan kepada ulama. Pembahasan perang, pengusiran, dan kaum munafik adalah konteks sejarah dan tafsir, bukan seruan kekerasan. Klaim kebahasaan, sejarah, dan sains ditandai \"perlu dicek\". Syair yang dikutip beliau tidak saya salin."
+},
+{
+"t": "p",
+"x": "Rentang halaman Shamela mengikuti urutan baca saya dan bisa meleset satu-dua halaman."
 }
 ]
 }
