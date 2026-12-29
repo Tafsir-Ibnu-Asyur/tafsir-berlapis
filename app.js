@@ -494,6 +494,13 @@ $('#btn-recache').addEventListener('click', async () => {
 
 async function initOffline() {
   if ('serviceWorker' in navigator) {
+    // versi baru: pemakai lama masih memegang cache lama pada kunjungan pertama setelah pembaruan
+    const hadController = !!navigator.serviceWorker.controller;
+    navigator.serviceWorker.addEventListener('controllerchange', () => {
+      if (!hadController) return;
+      if (/^#?\/?$/.test(location.hash)) location.reload();
+      else toast('Versi baru siap. Muat ulang halaman untuk memakainya.', 6000);
+    });
     try { await navigator.serviceWorker.register('sw.js'); } catch (e) { /* abaikan */ }
   }
   if (navigator.storage && navigator.storage.persist) { try { await navigator.storage.persist(); } catch (e) { /* abaikan */ } }
