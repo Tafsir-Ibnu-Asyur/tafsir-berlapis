@@ -19,7 +19,7 @@ function applySettings() {
   $$('[data-theme]', $('#sheet')).forEach((b) => b.classList.toggle('on', b.dataset.theme === settings.theme));
   $$('[data-notes]', $('#sheet')).forEach((b) => b.classList.toggle('on', +b.dataset.notes === settings.notes));
   const meta = $('meta[name=theme-color]');
-  if (meta) meta.content = { light: '#14532d', sepia: '#f4ecd8', dark: '#101512' }[settings.theme];
+  if (meta) meta.content = { light: '#0b2a33', sepia: '#3b2a18', dark: '#12323b' }[settings.theme];
   $$('details.note').forEach((d) => { d.open = !!settings.notes; });
   store.set('settings', settings);
 }
@@ -110,6 +110,7 @@ $('#btn-find').addEventListener('click', () => { location.hash = '#/cari/'; });
 async function route() {
   const parts = decodeURIComponent(location.hash.replace(/^#\/?/, '')).split('/');
   window.scrollTo(0, 0);
+  if (cleanup) { cleanup(); cleanup = null; }
   try {
     if (parts[0] === 's' && parts[1]) await viewSurah(parts[1], parts[2] != null ? +parts[2] : null, parts[3] || '');
     else if (parts[0] === 'cari') await viewSearch(parts.slice(1).join('/'));
@@ -134,55 +135,101 @@ const HAJI = [
   ["Al-Fath 27", "Mimpi Rasulullah \ufdfa dan masuk Masjidil Haram", '048', 17],
 ];
 
+// ---------- golongan surat ----------
+const GL = { M: 'Makkiyah', D: 'Madaniyah', K: 'Diperselisihkan' };
+const GB = { s: 'disepakati', j: 'menurut jumhur', '': '' };
+function gchip(s, long) {
+  if (!s.g) return '';
+  const b = GB[s.gb || ''];
+  const tip = s.g === 'K' ? 'Ibnu Asyur menyajikan perbedaan pendapat yang berimbang (lihat Pengantar surat)'
+    : 'Menurut keterangan Ibnu Asyur dalam pengantar surat' + (b ? ' (' + b + ')' : '');
+  return `<span class="gc g-${s.g}" title="${esc(tip)}">${GL[s.g]}${long && b ? ' · ' + b : ''}</span>`;
+}
+const arName = (s) => s.ar.replace(/^سُورَةُ\s*|^سورة\s*/, '');
+const hs = { tab: 'surat', g: '', juz: '', q: '' };
+
 // ---------- beranda ----------
 async function viewHome() {
   const idx = await getIndex();
   setBar('Tafsir Berlapis', false);
   const last = store.get('last', null);
-  const groups = [
-    ['Pembuka', idx.filter((s) => s.n === 1)],
-    ["Juz 'Amma · An-Naba' sampai An-Nas", idx.filter((s) => s.n >= 78)],
-    ['Surat sebelum Juz Amma · Ash-Shaff sampai An-Nazi\u2019at tidak termasuk', []],
-  ];
-  const before = idx.filter((s) => s.n > 1 && s.n < 78 && s.kind !== 'pilihan');
-  const pilihan = idx.filter((s) => s.kind === 'pilihan');
-  const item = (s) => `<a class="item" href="#/s/${s.id}" data-n="${s.n}" data-name="${esc(s.name.toLowerCase())}">
-    <span class="num">${s.kind === 'muqaddimat' ? 'م' : s.n}</span>
-    <span class="nm">${esc(s.name)}<small>${s.segs} segmen${s.kind === 'adaptif' ? ' · gaya naratif' : s.kind === 'pilihan' ? ' · ayat pilihan' : s.kind === 'muqaddimat' ? ' · bahasa ringan' : ''}</small></span>
-    <span class="ara" lang="ar">${s.ar.replace(/^سُورَةُ\s*|^سورة\s*/, '')}</span></a>`;
+  const surat = idx.filter((s) => s.n >= 1);
+  const peng = idx.filter((s) => s.kind === 'muqaddimat');
+  const totalSegs = idx.reduce((a, s) => a + s.segs, 0);
+  const card = (s) => `<a class="sc" href="#/s/${s.id}"><span class="no">${s.n}</span>${gchip(s)}
+    <span class="ar" lang="ar">${arName(s)}</span><span class="nm">${esc(s.name)}</span>
+    <span class="mt">Juz ${s.j} · ${s.segs} segmen${s.kind === 'adaptif' ? ' · naratif' : ''}</span></a>`;
+  const row = (s) => `<a class="rc" href="#/s/${s.id}"><span class="no">م</span>
+    <span class="nm">${esc(s.name)}<small>${s.segs} segmen · bahasa ringan</small></span><span class="ara" lang="ar">${s.ar}</span></a>`;
+  const hrow = ([t, sub, id, i]) => `<a class="rc" href="#/s/${id}/${i}"><span class="no">→</span>
+    <span class="nm">${esc(t)}<small>${esc(sub)}</small></span></a>`;
+  const juzOpts = Array.from({ length: 30 }, (_, k) => `<option value="${k + 1}">Juz ${k + 1}</option>`).join('');
   view.innerHTML = `
-    <h1>Tafsir Berlapis</h1>
-    <p class="lead">Ringkasan At-Tahrir wa at-Tanwir karya Ibnu Asyur dalam bahasa Indonesia. Al-Fatihah, Juz Amma, dan ayat-ayat haji &amp; umrah pilihan. Bisa dibaca tanpa internet.</p>
-    <div class="banner"><b>Draf.</b> Belum diperiksa Ustadz. Teksnya <b>ringkasan prosa</b>, bukan terjemahan penuh. Tanda ⚠️ menandai hadits, atsar, dan nukilan yang belum diverifikasi. <a href="#/tentang">Selengkapnya</a></div>
-    ${last ? `<a class="resume" href="#/s/${last.id}/${last.seg}">Lanjutkan membaca<small>${esc(last.name)}${last.title ? ' · ' + esc(last.title) : ''}</small></a>` : ''}
-    <form class="search" id="home-search"><input id="q" type="search" placeholder="Cari surat atau isi tafsir…" autocomplete="off" enterkeyhint="search"></form>
-    <div id="lists">
-      ${idx.some((s) => s.kind === 'muqaddimat') ? `<div class="group">Muqaddimat (pengantar kitab)</div><div class="list">${idx.filter((s) => s.kind === 'muqaddimat').map(item).join('')}</div>` : ''}
-      <div class="group">Pembuka</div><div class="list">${idx.filter((s) => s.n === 1).map(item).join('')}</div>
-      <div class="group">Pintasan ayat haji &amp; umrah</div><div class="list">${HAJI.map(([t, sub, id, i]) => `<a class="item" href="#/s/${id}/${i}" data-n="" data-name="${esc((t + ' ' + sub).toLowerCase())}"><span class="num">&#x2192;</span><span class="nm">${esc(t)}<small>${esc(sub)}</small></span><span class="ara"></span></a>`).join('')}</div>
-      <div class="group">Juz 'Amma</div><div class="list">${idx.filter((s) => s.n >= 78).map(item).join('')}</div>
-      <div class="group">Surat lain yang sudah tersedia</div><div class="list">${before.map(item).join('')}</div>
+    <div class="hero"><div class="wrap">
+      <div class="ar-t" lang="ar">التحرير والتنوير</div>
+      <h1>Tafsir Berlapis</h1>
+      <p class="sub">Tafsir Ibnu Asyur dalam bahasa Indonesia</p>
+      <div class="stats"><span>${surat.length} surat</span><span>${peng.length} pengantar kitab</span><span>${totalSegs.toLocaleString('id-ID')} segmen</span></div>
+      <form class="search" id="home-search"><input id="q" type="search" placeholder="Cari surat atau nomor…" autocomplete="off" enterkeyhint="search" value="${esc(hs.q)}"></form>
+      <button class="fullsearch" id="fullsearch" type="button" hidden></button>
+      ${last ? `<a class="resume" href="#/s/${last.id}/${last.seg}">Lanjutkan membaca<small>${esc(last.name)}${last.title ? ' · ' + esc(last.title) : ''}</small></a>` : ''}
+    </div></div>
+    <div class="wrap">
+      <div class="banner"><b>Draf.</b> Belum diperiksa Ustadz. Teksnya <b>ringkasan prosa</b>, bukan terjemahan penuh. Tanda ⚠️ menandai hadits, atsar, dan nukilan yang belum diverifikasi. <a href="#/tentang">Selengkapnya</a></div>
+      <div class="tools"><div class="chips" id="chips">
+        <button class="chip" data-tab="surat">Surat</button>
+        <button class="chip" data-tab="pengantar">Pengantar kitab</button>
+        <button class="chip" data-tab="haji">Ayat haji &amp; umrah</button>
+        <select class="chip" id="juz" aria-label="Juz"><option value="">Semua juz</option>${juzOpts}</select>
+        <button class="chip" data-g="M">Makkiyah</button>
+        <button class="chip" data-g="D">Madaniyah</button>
+        <button class="chip" data-g="K">Diperselisihkan</button>
+      </div></div>
+      <div class="count" id="count" aria-live="polite"></div>
+      <div id="lists"></div>
     </div>`;
-  void groups;
-  const q = $('#q');
-  q.addEventListener('input', () => {
-    const v = q.value.trim().toLowerCase();
-    $$('.item', view).forEach((a) => {
-      const hit = !v || a.dataset.n === v || a.dataset.name.includes(v);
-      a.style.display = hit ? '' : 'none';
-    });
+  const q = $('#q'), lists = $('#lists'), cnt = $('#count'), fs = $('#fullsearch');
+  const match = (v, name, ar, n) => !v || String(n) === v || name.toLowerCase().includes(v) || ar.includes(v);
+  function paint() {
+    const v = hs.q.trim().toLowerCase();
+    $$('[data-tab]', view).forEach((b) => b.classList.toggle('on', !v && b.dataset.tab === hs.tab));
+    $$('[data-g]', view).forEach((b) => b.classList.toggle('on', b.dataset.g === hs.g));
+    $('#juz').value = hs.juz; $('#juz').classList.toggle('on', !!hs.juz);
+    fs.hidden = !v;
+    if (v) fs.textContent = `Cari “${hs.q.trim()}” di isi tafsir  ⌕`;
+    const S = surat.filter((s) => (!hs.g || s.g === hs.g) && (!hs.juz || s.j === +hs.juz) && match(v, s.name, s.ar, s.n));
+    const P = peng.filter((s) => match(v, s.name, s.ar, ''));
+    const H = HAJI.filter(([t, sub]) => !v || (t + ' ' + sub).toLowerCase().includes(v));
+    const showS = v || hs.tab === 'surat', showP = v || hs.tab === 'pengantar', showH = v || hs.tab === 'haji';
+    let html = '', n = 0;
+    if (showS && S.length) { n += S.length; html += (v ? '<div class="group">Surat</div>' : '') + `<div class="sgrid">${S.map(card).join('')}</div>`; }
+    if (showP && P.length) { n += P.length; html += '<div class="group">Pengantar kitab</div>' + `<div class="rlist">${P.map(row).join('')}</div>`; }
+    if (showH && H.length) { n += H.length; html += '<div class="group">Pintasan ayat haji &amp; umrah</div>' + `<div class="rlist">${H.map(hrow).join('')}</div>`; }
+    lists.innerHTML = html || '<div class="empty">Tidak ada yang cocok. Coba ubah penyaring atau kata pencarian.</div>';
+    const filt = [hs.g && GL[hs.g], hs.juz && 'juz ' + hs.juz].filter(Boolean).join(', ');
+    cnt.textContent = `${n} ${showS && !showP && !showH ? 'surat' : 'entri'}${filt ? ' · ' + filt : ''}`;
+  }
+  view.addEventListener('click', (e) => {
+    const b = e.target.closest('.chip'); if (!b || b.tagName === 'SELECT') return;
+    if (b.dataset.tab) { hs.tab = b.dataset.tab; hs.q = ''; q.value = ''; }
+    if (b.dataset.g) hs.g = hs.g === b.dataset.g ? '' : b.dataset.g;
+    if (b.dataset.g && hs.tab !== 'surat' && !hs.q) hs.tab = 'surat';
+    paint();
   });
-  $('#home-search').addEventListener('submit', (e) => {
-    e.preventDefault();
-    const v = q.value.trim();
-    if (v) location.hash = '#/cari/' + encodeURIComponent(v);
-  });
+  $('#juz').addEventListener('change', (e) => { hs.juz = e.target.value; if (hs.juz) hs.tab = 'surat'; paint(); });
+  q.addEventListener('input', () => { hs.q = q.value; paint(); });
+  const go = () => { const v = q.value.trim(); if (v) location.hash = '#/cari/' + encodeURIComponent(v); };
+  $('#home-search').addEventListener('submit', (e) => { e.preventDefault(); go(); });
+  fs.addEventListener('click', go);
+  paint();
 }
 
 // ---------- pembaca ----------
+const CH = 30; // jumlah segmen yang digambar per tahap (Al-Baqarah punya 765)
 async function viewSurah(id, seg, q) {
   const [s, idx] = await Promise.all([getSurah(id), getIndex()]);
   setBar(s.name, true);
+  const meta = idx.find((x) => x.id === s.id) || {};
   const adaptif = s.kind === 'adaptif';
   const segs = s.sections.filter((x) => x.type === 'segment');
   const intro = s.sections.find((x) => x.type === 'intro');
@@ -190,10 +237,21 @@ async function viewSurah(id, seg, q) {
   const verify = s.sections.find((x) => x.type === 'verify');
   const pos = idx.findIndex((x) => x.id === s.id);
   const prev = idx[pos - 1], next = idx[pos + 1];
-  const nNotes = segs.reduce((a, g) => a + (g.notes ? g.notes.length : 0), 0) + (verify ? verify.blocks.length : 0);
+  const wide = window.matchMedia('(min-width:1000px)').matches;
+  const navHTML = (cls) => `<nav class="snav ${cls || ''}">` + segs.map((g, i) => `<a href="#/s/${s.id}/${i}" data-i="${i}">${esc(g.title)}</a>`).join('') + '</nav>';
 
-  let h = `<div class="surah-head"><div class="big" lang="ar">${s.ar}</div><h1>${esc(s.name)}</h1></div>
-    <div class="src">${esc(s.source.replace(/\s*\(Shamela[^)]*\)/, ''))}</div>
+  const chips = [];
+  if (meta.g) chips.push(gchip(meta, true));
+  if (meta.j) chips.push(`<span class="pl">Juz ${meta.j}</span>`);
+  chips.push(`<span class="pl">${segs.length} segmen</span>`);
+  if (s.kind === 'muqaddimat') { chips.length = 0; chips.push('<span class="pl">Pengantar kitab</span>', `<span class="pl">${segs.length} segmen</span>`); }
+  let h = `<div class="hero s"><div class="wrap">
+      <div class="ar-t" lang="ar">${s.ar}</div><h1>${esc(s.name)}</h1>
+      <div class="sh-chips">${chips.join('')}</div>
+      <div class="src">${esc(s.source.replace(/\s*\(Shamela[^)]*\)/, ''))}</div></div></div>
+    <div class="wrap layout">
+    ${wide && segs.length > 1 ? `<aside class="side"><h3>Daftar segmen (${segs.length})</h3>${navHTML()}</aside>` : ''}
+    <div class="col">
     <div class="banner">${s.kind === 'muqaddimat'
       ? '<b>Draf, ringkasan ringan.</b> Ini muqaddimat (pengantar) Ibnu Asyur dalam bahasa sederhana, bukan terjemahan penuh. Hadits dan atsar hanya ditandai ⚠️, tidak dinilai. Uraian akidah dan mazhab adalah penilaian Ibnu Asyur, bukan fatwa. Belum diperiksa Ustadz.'
       : s.kind === 'pilihan'
@@ -201,57 +259,107 @@ async function viewSurah(id, seg, q) {
       : adaptif
       ? '<b>Draf, gaya naratif.</b> Ini narasi adaptif dari 22 segmen, bukan terjemahan penuh. Tiga butir masih menunggu pengecekan ke teks Arab.'
       : '<b>Draf, ringkasan prosa.</b> Isinya merangkum Ibnu Asyur dan sebagian bagian hanya diparafrasekan. Hadits dan atsar hanya ditandai ⚠️, tidak dinilai.'}</div>`;
-  if (segs.length > 3) {
-    h += `<details class="toc"><summary>Daftar segmen (${segs.length})</summary>` +
-      segs.map((g, i) => `<a href="#/s/${s.id}/${i}">${esc(g.title)}</a>`).join('') + '</details>';
-  }
   if (purpose) h += `<details class="fold" open><summary>Tujuan surat</summary>${purpose.blocks.map(block).join('')}</details>`;
   if (intro) h += `<details class="fold"><summary>Pengantar surat</summary>${intro.blocks.map(block).join('')}</details>`;
-
-  segs.forEach((g, i) => {
-    if (g.part) h += `<div class="part">${esc(g.part)}</div>`;
-    h += `<section class="seg" id="seg-${i}" data-i="${i}"><h2 class="seg-h">${esc(g.title)}</h2>`;
-    if (g.ref) h += `<div class="seg-ref">${inline(g.ref)}</div>`;
-    g.ayat.forEach((a) => { h += `<div class="ayat" lang="ar" dir="rtl">${ayahHTML(a)}</div>`; });
-    h += g.blocks.map(block).join('');
-    if (g.notes && g.notes.length) {
-      h += `<details class="note"><summary>⚠️ Catatan verifikasi (${g.notes.length})</summary>${g.notes.map((n) => '<p>' + inline(n) + '</p>').join('')}</details>`;
-    }
-    h += '</section>';
-  });
+  h += '<div id="segs"></div><div class="more" id="more" hidden><button type="button">Muat segmen berikutnya</button></div>';
   if (verify && verify.blocks.length) {
     h += `<details class="fold note-all"><summary>⚠️ Catatan verifikasi surat (${verify.blocks.length})</summary><div class="note-body">${verify.blocks.map((b) => '<p style="font:.88rem/1.6 var(--ui)">' + inline(b.x) + '</p>').join('')}</div></details>`;
   }
   h += `<div class="pager">
     <a ${prev ? `href="#/s/${prev.id}"` : 'hidden'}>‹ ${prev ? esc(prev.name) : ''}</a>
-    <a ${next ? `href="#/s/${next.id}"` : 'hidden'}>${next ? esc(next.name) : ''} ›</a></div>`;
-  void nNotes;
+    <a ${next ? `href="#/s/${next.id}"` : 'hidden'}>${next ? esc(next.name) : ''} ›</a></div></div></div>`;
   view.innerHTML = h;
   $$('details.note', view).forEach((d) => { d.open = !!settings.notes; });
 
+  const segsEl = $('#segs'), moreEl = $('#more');
+  const fab = $('#fab'), prog = $('#prog');
+  let rendered = 0, ioPos = null, active = -1;
+  const segHTML = (g, i) => {
+    let t = (g.part ? `<div class="part">${esc(g.part)}</div>` : '') + `<section class="seg" id="seg-${i}" data-i="${i}"><h2 class="seg-h">${esc(g.title)}</h2><div class="seg-b">`;
+    if (g.ref) t += `<div class="seg-ref">${inline(g.ref)}</div>`;
+    g.ayat.forEach((a) => { t += `<div class="ayat" lang="ar" dir="rtl">${ayahHTML(a)}</div>`; });
+    t += g.blocks.map(block).join('');
+    if (g.notes && g.notes.length) {
+      t += `<details class="note"${settings.notes ? ' open' : ''}><summary>⚠️ Catatan verifikasi (${g.notes.length})</summary>${g.notes.map((n) => '<p>' + inline(n) + '</p>').join('')}</details>`;
+    }
+    return t + '</div></section>';
+  };
+  function renderUpTo(n) {
+    const end = Math.min(segs.length, Math.max(n, rendered));
+    if (end === rendered) return;
+    let t = '';
+    for (let i = rendered; i < end; i++) t += segHTML(segs[i], i);
+    const from = rendered;
+    rendered = end;
+    segsEl.insertAdjacentHTML('beforeend', t);
+    if (ioPos) for (let i = from; i < end; i++) { const el = $('#seg-' + i, segsEl); if (el) ioPos.observe(el); }
+    moreEl.hidden = rendered >= segs.length;
+    if (rendered >= segs.length && ioMore) ioMore.disconnect();
+  }
+  const setActive = (i) => {
+    if (i === active) return;
+    active = i;
+    $$('.snav a.on', view).forEach((a) => a.classList.remove('on'));
+    const a = $(`.side .snav a[data-i="${i}"]`, view);
+    if (a) { a.classList.add('on'); const sd = a.closest('.side'); if (sd) { const r = a.getBoundingClientRect(), R = sd.getBoundingClientRect(); if (r.top < R.top + 30 || r.bottom > R.bottom - 30) sd.scrollTop += r.top - R.top - R.height / 3; } }
+    if (prog) { prog.hidden = false; prog.style.width = ((i + 1) / segs.length * 100) + '%'; }
+    store.set('last', { id: s.id, name: s.name, seg: i, title: segs[i].title.replace(/^Segmen \d+ — /, '') });
+  };
+  if ('IntersectionObserver' in window) {
+    ioPos = new IntersectionObserver((ents) => {
+      ents.forEach((en) => { if (en.isIntersecting) setActive(+en.target.dataset.i); });
+    }, { rootMargin: '-35% 0px -60% 0px' });
+  }
+  let ioMore = null;
+  if ('IntersectionObserver' in window) {
+    ioMore = new IntersectionObserver((ents) => { if (ents.some((e) => e.isIntersecting)) renderUpTo(rendered + CH); }, { rootMargin: '0px 0px 1600px 0px' });
+    ioMore.observe(moreEl);
+  }
+  moreEl.querySelector('button').addEventListener('click', () => renderUpTo(rendered + CH));
+
+  const target = seg != null && !Number.isNaN(seg) ? Math.min(Math.max(seg, 0), segs.length - 1) : 0;
+  renderUpTo(Math.max(CH, target + 12));
+  moreEl.hidden = rendered >= segs.length;
+
+  function goSeg(i, smooth) {
+    if (i >= rendered) renderUpTo(i + 12);
+    const el = $('#seg-' + i, view);
+    if (!el) return;
+    el.scrollIntoView({ block: 'start', behavior: smooth ? 'smooth' : 'auto' });
+    el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 1800);
+  }
   const terms = q ? q.split(/\s+/).filter(Boolean) : [];
   if (seg != null && !Number.isNaN(seg)) {
-    const el = $('#seg-' + seg);
-    if (el) {
-      if (terms.length) highlight(el, terms);
-      requestAnimationFrame(() => {
-        el.scrollIntoView({ block: 'start' });
-        el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 1800);
-      });
-    }
+    const el = $('#seg-' + target, view);
+    if (el && terms.length) highlight(el, terms);
+    requestAnimationFrame(() => goSeg(target, false));
   }
-  // simpan posisi baca
-  if ('IntersectionObserver' in window) {
-    const io = new IntersectionObserver((ents) => {
-      ents.forEach((en) => {
-        if (!en.isIntersecting) return;
-        const i = +en.target.dataset.i;
-        store.set('last', { id: s.id, name: s.name, seg: i, title: segs[i].title.replace(/^Segmen \d+ — /, '') });
-      });
-    }, { rootMargin: '-35% 0px -60% 0px' });
-    $$('section.seg', view).forEach((el) => io.observe(el));
-  }
+
+  // daftar segmen: samping (layar lebar) atau lembar bawah (HP)
+  const segsheet = $('#segsheet'), sl = $('#segsheet-list');
+  const closeSheet = () => { segsheet.hidden = true; document.body.classList.remove('noscroll'); };
+  const onNav = (e) => {
+    const a = e.target.closest('a[data-i]'); if (!a) return;
+    e.preventDefault();
+    const i = +a.dataset.i;
+    closeSheet();
+    goSeg(i, false);
+    history.replaceState(null, '', '#/s/' + s.id + '/' + i);
+  };
+  view.addEventListener('click', (e) => { if (e.target.closest('.side')) onNav(e); });
+  sl.onclick = onNav;
+  fab.hidden = wide || segs.length < 2;
+  fab.onclick = () => {
+    sl.innerHTML = segs.map((g, i) => `<a href="#/s/${s.id}/${i}" data-i="${i}"${i === active ? ' class="on"' : ''}>${esc(g.title)}</a>`).join('');
+    $('#segsheet-title').textContent = `Daftar segmen (${segs.length})`;
+    segsheet.hidden = false; document.body.classList.add('noscroll');
+    const on = $('a.on', sl); if (on) on.scrollIntoView({ block: 'center' });
+  };
+  $('#segsheet-close').onclick = closeSheet;
+  segsheet.onclick = (e) => { if (e.target === segsheet) closeSheet(); };
+  cleanup = () => { fab.hidden = true; prog.hidden = true; prog.style.width = '0'; closeSheet(); if (ioPos) ioPos.disconnect(); if (ioMore) ioMore.disconnect(); };
 }
+let cleanup = null;
 
 // ---------- pencarian ----------
 let docs = null;
@@ -277,7 +385,7 @@ async function buildDocs(onProgress) {
 }
 async function viewSearch(q) {
   setBar('Cari', true);
-  view.innerHTML = `<form class="search" id="sf"><input id="sq" type="search" value="${esc(q)}" placeholder="Kata kunci, mis. iltifat, ahad, hasr…" autocomplete="off" enterkeyhint="search"></form><div id="res"></div>`;
+  view.innerHTML = `<div class="wrap page"><form class="search" id="sf"><input id="sq" type="search" value="${esc(q)}" placeholder="Kata kunci, mis. iltifat, ahad, hasr…" autocomplete="off" enterkeyhint="search"></form><div id="res"></div></div>`;
   const input = $('#sq');
   $('#sf').addEventListener('submit', (e) => { e.preventDefault(); location.replace('#/cari/' + encodeURIComponent(input.value.trim())); });
   if (!q.trim()) { input.focus(); $('#res').innerHTML = '<div class="empty">Ketik kata kunci lalu tekan cari. Pencarian jalan tanpa internet.</div>'; return; }
@@ -305,7 +413,7 @@ async function viewSearch(q) {
 // ---------- tentang ----------
 function viewAbout() {
   setBar('Tentang', true);
-  view.innerHTML = `<h1>Tentang aplikasi</h1>
+  view.innerHTML = `<div class="wrap page"><h1>Tentang aplikasi</h1>
   <p>Aplikasi ini memuat bacaan dari <i>At-Tahrir wa at-Tanwir</i> karya Ibnu Asyur (Dar Tunisiyyah), bersumber dari Maktabah Syamilah (book_id 9776), disusun ke dalam bahasa Indonesia.</p>
   <h2>Status: draf</h2>
   <p>Seluruh isi masih <b>draf kerja</b> dan belum diperiksa Ustadz. Jangan dipakai sebagai dalil atau dikutip sebagai terjemahan resmi sebelum dicek ke teks Arab.</p>
@@ -317,7 +425,11 @@ function viewAbout() {
   <h2>Offline</h2>
   <p>Semua teks tersimpan di perangkat setelah pembukaan pertama. Agar aman di perjalanan: pasang ke layar utama (Bagikan → Tambah ke Layar Utama di iPhone; menu ⋮ → Instal aplikasi di Android), buka sekali saat online, lalu coba dengan mode pesawat sebelum berangkat.</p>
   <h2>Pencarian</h2>
-  <p>Ikon ⌕ mencari di seluruh isi, termasuk catatan ⚠️. Ejaan dengan atau tanpa tanda ' dianggap sama.</p>`;
+  <p>Ikon ⌕ mencari di seluruh isi, termasuk catatan ⚠️. Ejaan dengan atau tanpa tanda ' dianggap sama.</p>
+  <h2>Golongan surat (Makkiyah / Madaniyah)</h2>
+  <p>Label pada kartu surat mengikuti keterangan Ibnu Asyur di pengantar tiap surat, sebagaimana diringkas di aplikasi ini; bukan daftar baku dari sumber lain. "Disepakati" dan "menurut jumhur" mengikuti kata-kata pengantar itu. Surat yang pengantarnya memaparkan perbedaan pendapat tanpa memenangkan satu sisi diberi label <b>Diperselisihkan</b>. Banyak surat punya ayat yang dikecualikan; rinciannya ada di bagian "Pengantar surat". Pengelompokan ini saya susun dengan membaca ringkasan tersebut dan belum diperiksa Ustadz.</p>
+  <h2>Juz</h2>
+  <p>Angka juz adalah juz tempat <b>ayat pertama</b> surat berada menurut pembagian 30 juz pada mushaf standar (Hafs). Ini bukan dari kitab Ibnu Asyur, yang jilidnya dibagi sendiri, dan belum dicek ke mushaf cetak. Surat yang panjang melintasi beberapa juz, tetapi hanya juz awalnya yang ditampilkan.</p></div>`;
 }
 
 // ---------- pengaturan ----------
