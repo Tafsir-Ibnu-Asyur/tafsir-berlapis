@@ -1,5 +1,6 @@
 {
 "n": 62,
+"id": "062",
 "name": "Al-Jumu'ah",
 "ar": "سُورَةُ الْجُمُعَةِ",
 "source": "Ibnu Asyur, At-Tahrir wa at-Tanwir, Dar Tunisiyyah (Shamela book_id 9776), juz 28, hlm. 204–230 (page_id 9810–9836)",
@@ -42,207 +43,285 @@
 },
 {
 "type": "segment",
-"title": "Nama surah, masa turun, urutan, dan tujuan",
-"ref": "Al-Jumu'ah · At-Tahrir wa at-Tanwir juz 28, hlm. 204–206 (page_id 9810–9812)",
+"title": "Pengantar surah — nama, tempat turun, dan tujuan Al-Jumu'ah",
+"ref": "Al-Jumu'ah (page_id 9810–9812) · At-Tahrir wa at-Tanwir",
+"ayat": [],
+"blocks": [
+{
+"t": "p",
+"x": "Menurut Ibnu Asyur, surah ini disebut \"Surah Al-Jumu'ah\" di kalangan Sahabat, dalam kitab-kitab Sunnah, dan dalam tafsir, dan beliau tak mengenal nama lain. Beliau menyebut riwayat dalam Shahih Al-Bukhari dari Abu Hurairah: \"Kami duduk di sisi Nabi, lalu turunlah kepada beliau Surah Al-Jumu'ah\" ⚠️ *(hadits hanya dirujuk lewat beliau; belum saya cek; saya tak menilai derajatnya)*."
+},
+{
+"t": "p",
+"x": "Sebab penamaannya ialah adanya kata \"Al-Jumu'ah\" (ayat 9) di dalamnya. Itu nama hari ketujuh dalam pekan menurut Islam. Beliau menukil Tsa'lab bahwa Quraisy berkumpul pada hari itu di sisi Qushayy di Dar An-Nadwah, lalu menilai itu tak berarti mereka menamai hari itu \"Al-Jumu'ah\"; beliau tak menemukan dalam ucapan Arab sebelum Islam bukti bahwa nama itu dipakai untuk hari tersebut ⚠️ *(nukilan Tsa'lab dan kisah Quraisy hanya dirujuk lewat beliau; belum saya cek)*."
+},
+{
+"t": "p",
+"x": "Nama \"Al-Jumu'ah\" juga dipakai untuk shalat yang disyariatkan pada hari itu, dengan membuang mudhaf karena sering dipakai. Beliau menyebut beberapa ucapan Sahabat sebagai contoh: sabda Nabi lewat Ibnu Umar \"bila salah seorang dari kalian datang ke Jumu'ah, hendaklah mandi\"; ucapan 'Aisyah tentang orang-orang yang datang ke Jumu'ah dari rumah mereka dan dari 'Awali; ucapan Anas \"kami tidur siang sesudah Jumu'ah\"; ucapan Ibnu Umar bahwa Rasulullah tak shalat sesudah Jumu'ah sampai beliau pulang dari masjid; dan ucapan Sahl bin Sa'd bahwa mereka tak tidur siang dan tak makan siang kecuali sesudah Jumu'ah. Karena itu \"Al-Jumu'ah\" pada nama surah mungkin berarti shalat Jumu'ah, sebab surah ini memuat hukum shalatnya, dan mungkin berarti harinya, sebab \"yaumil-jumu'ah\" disebut dalam ayat shalat itu ⚠️ *(hadits dan atsar hanya dirujuk lewat beliau; belum saya cek; saya tak menilai derajatnya; bukan fatwa)*."
+},
+{
+"t": "p",
+"x": "Surah ini Madaniyyah menurut kesepakatan. Beliau menilai tampaknya ia turun tahun keenam, tahun Khaibar, karena hadits Abu Hurairah tadi tampak menunjukkan ia turun sesudah Fathu Khaibar sebab Abu Hurairah masuk Islam pada hari Khaibar, dan tampaknya ia turun sekaligus, sehingga kisah datangnya kafilah dagang dari Syam menjadi sebab turun surah, yang akan beliau sebut nanti ⚠️ *(tahun turun dan keterangan Abu Hurairah penuturan beliau; sebab turun hanya dirujuk lewat beliau; belum saya cek)*."
+},
+{
+"t": "p",
+"x": "Kewajiban shalat Jumu'ah sudah ada sebelum surah ini turun. Beliau menyebut Nabi mewajibkannya dalam khutbah yang beliau sampaikan, dan menshalatkannya pada Jumu'ah pertama sesudah hijrah di rumah Bani Salim bin 'Auf. Beliau juga menyebut penduduk Madinah telah menshalatkannya sebelum Rasulullah tiba di Madinah, sebagaimana akan datang. Jadi kewajibannya sudah tetap lewat Sunnah berupa ucapan dan perbuatan, dan firman \"idza nudiya lis-shalati min yaumil-jumu'ati fas'au ila dzikrillah\" (ayat 9) datang untuk menguatkan kehadiran shalat Jumu'ah, meninggalkan jual beli, dan memperingatkan agar tak pergi saat shalat sebelum selesai ⚠️ *(sejarah kewajiban Jumu'ah dan penduduk Madinah penuturan beliau; hanya dirujuk lewat beliau; belum saya cek; bukan fatwa)*."
+},
+{
+"t": "p",
+"x": "Urutan turunnya yang keseratus enam menurut Jabir bin Zaid, sesudah Surah At-Tahrim dan sebelum Surah At-Taghabun. Ayatnya sebelas menurut kesepakatan para penghitung dari para qari' berbagai negeri ⚠️ *(urutan menurut Jabir bin Zaid dan kesepakatan penghitung penuturan beliau; saya relay saja)*."
+},
+{
+"t": "p",
+"x": "**Tujuan surah.** Tujuan pertama yang menjadi sebab turunnya: peringatan dari tak hadir pada shalat Jumu'ah dan perintah meninggalkan yang menyibukkan darinya pada waktu pelaksanaannya. Maka didahulukan pengagungan kebesaran Allah dan penghormatan kepada Rasul ﷺ, bahwa beliau rasul bagi bangsa Arab dan orang-orang yang akan menyusul mereka, dan bahwa kerasulannya bagi mereka karunia dari Allah. Itu pengantar mencela orang Yahudi, karena mereka dengki kepada kaum muslimin atas pemuliaan dengan agama ini. Termasuk yang mereka dengki dan bencikan: dijadikannya hari Jumu'at hari utama dalam pekan setelah sebelumnya hari Sabtu yang dikenal di negeri itu. Disebut pula pembatalan klaim mereka bahwa mereka kekasih Allah, dan teguran kepada sekelompok orang yang pergi meninggalkannya karena datangnya kafilah dagang dari Syam ⚠️ *(keterangan tentang orang Yahudi penuturan beliau; saya tak menilai keimanan atau akhlak siapa pun hari ini; konteks sejarah, bukan seruan kebencian)*."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 1 — \"Yusabbihu lillahi ma fis-samawati wa ma fil-ardh\": semua bertasbih",
+"ref": "Al-Jumu'ah (page_id 9812–9813) · At-Tahrir wa at-Tanwir",
 "ayat": [
 "يُسَبِّحُ لِلَّهِ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ الْمَلِكِ الْقُدُّوسِ الْعَزِيزِ الْحَكِيمِ (1)"
 ],
 "blocks": [
 {
 "t": "p",
-"x": "Ibnu Asyur: surah ini di kalangan sahabat, kitab-kitab sunnah, dan tafsir dinamai *Surah Al-Jumu'ah*, dan tidak dikenal nama lain. Dalam *Shahih Al-Bukhari* dari Abu Hurairah: \"Kami duduk bersama Nabi lalu turun kepada beliau Surah Al-Jumu'ah\" (⚠️ hadits ditandai, tidak dinilai). Alasan penamaan: lafaz *Al-Jumu'ah* ada di dalamnya, yaitu nama hari ketujuh dalam Islam. Tsa'lab berkata Quraisy berkumpul pada hari itu di Dar An-Nadwah bersama Qushay, tetapi itu tidak menunjukkan mereka menamai hari itu Jumu'ah; Ibnu Asyur sendiri tidak menemukan dalam ucapan Arab pra-Islam bukti nama itu."
+"x": "**Pembukaan sebagai barā'ah istihlāl.** Menurut Ibnu Asyur, pembukaan surah dengan kabar bahwa penghuni langit dan bumi bertasbih kepada Allah adalah barā'atul-istihlāl (pembukaan yang menunjuk isi surah), karena tujuan pertama surah ini mendorong menghadiri Jumu'ah, melarang kesibukan yang menghalanginya, dan menegur sekelompok muslim yang pergi dari shalat Jumu'ah karena tamak membeli dari kafilah yang datang ke Madinah saat mereka hadir ⚠️ *(kisah kafilah hanya dirujuk lewat beliau; belum saya cek)*."
 },
 {
 "t": "p",
-"x": "Kata *Al-Jumu'ah* juga dipakai untuk shalat yang disyariatkan pada hari itu dengan membuang mudhaf karena sering dipakai. Ibnu Asyur mengutip beberapa ucapan sahabat yang memakai kata itu (hadits Ibnu Umar tentang mandi, ucapan Aisyah, Anas, Sahl bin Sa'd) (⚠️ semua nukilan hanya ditandai), dan menyimpulkan nama surah mungkin bermakna shalatnya atau harinya."
+"x": "**Bentuk mudhari'.** Kata kerja \"yusabbihu\" dipilih dalam bentuk mudhari' untuk mengingatkan bahwa penghuni langit dan bumi memperbarui tasbih kepada Allah dan tak berhenti. Makna ayat ini telah lalu terpisah di awal Surah Al-Hadid dan Al-Hasyr. Bedanya, di surah ini tasbih disebut dengan kata kerja mudhari' dan di tempat lain dengan lampau karena ada kecocokan: tujuan surah ini mengagungkan shalat Jumu'ah dan menegur sekelompok orang yang terputus dari shalatnya dan keluar untuk dagang atau permainan. Maka cocok bila tasbih penghuni langit dan bumi dikisahkan dengan bentuk yang menunjukkan kesinambungan dan pembaruan, sebagai sindiran bagi mereka yang tak menyelesaikan shalat Jumu'ah ⚠️ *(analisis beliau; saya relay saja)*."
 },
 {
 "t": "p",
-"x": "**Madaniyyah** menurut kesepakatan. Ibnu Asyur memperkirakan turunnya tahun keenam (tahun Khaibar): dari hadits Abu Hurairah yang masuk Islam pada hari Khaibar, ia menyimpulkan surah turun sesudah penaklukan Khaibar; dan lahirnya hadits itu menunjukkan surah turun sekaligus, sehingga peristiwa datangnya kafilah dari Syam adalah sebab turunnya surah. Surah ke-106 dalam urutan nuzul menurut Jabir bin Zaid, sesudah At-Tahrim dan sebelum At-Taghabun. Sebelas ayat menurut kesepakatan para penghitung."
-},
-{
-"t": "p",
-"x": "**Kewajiban Jumat lebih dahulu dari surah ini.** Nabi ﷺ mewajibkannya dalam khutbah dan menunaikannya pada Jumat pertama setelah hijrah di rumah Bani Salim bin Auf, dan penduduk Madinah sudah menunaikannya sebelum beliau tiba. Maka kewajibannya sudah tetap lewat sunnah ucapan dan perbuatan; ayat 9 datang sebagai penguatan untuk hadir, meninggalkan jual beli, dan peringatan agar tidak bubar sebelum selesai."
-},
-{
-"t": "p",
-"x": "**Tujuan surah** (ringkas): peringatan dari absen shalat Jumat dan perintah meninggalkan yang menyibukkan; didahului pengagungan Allah, pengagungan Rasul ﷺ yang diutus kepada Arab dan yang menyusul mereka, dan bahwa risalah itu karunia Allah. Ini pengantar celaan atas Yahudi yang iri kepada kaum muslimin, antara lain karena Jumat dijadikan hari mulia sesudah Sabtu; pembatalan klaim mereka sebagai wali Allah; dan teguran kepada kaum yang pergi karena kafilah dagang dari Syam."
+"x": "**Empat sifat.** Makna sifat-sifat Allah yang disebut di sini telah dibahas di penutup Surah Al-Hasyr. Beliau menyebut kecocokan menghimpun sifat-sifat ini di sini: orang agung tak dilepas dari majelisnya oleh yang berada di sisinya kecuali bila majelisnya bubar atau ia memberi izin mereka pergi. \"Al-Quddus\" suci dari kekurangan dan orang ingin berada di hadirat-Nya. \"Al-'Aziz\" membuat orang yang mengelilingi-Nya merasa mulia, sehingga meninggalkan hadirat-Nya menyia-nyiakan kemuliaan. Demikian pula \"Al-Hakim\": siapa yang meninggalkan hadirat-Nya kehilangan sesuatu dari hikmah pada setiap saat, seperti hilangnya dari mereka yang bubar menuju kafilah itu apa yang Nabi ﷺ khutbahkan, karena mereka meninggalkan beliau berdiri dalam khutbah ⚠️ *(analisis beliau dan kisah yang beliau nukil; sifat Allah penuturan beliau; saya relay saja)*."
 }
 ],
-"notes": [
-"⚠️ Hadits Abu Hurairah, Ibnu Umar, Aisyah, Anas, Sahl bin Sa'd hanya ditandai.",
-"Dugaan tahun turun (tahun Khaibar) dan kesimpulan 'turun sekaligus' adalah penalaran Ibnu Asyur dari hadits Abu Hurairah."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Ayat 1 — Tasbih alam dan kenapa kata kerja mudhari'",
-"ref": "Al-Jumu'ah: 1 · hlm. 206–207 (page_id 9812–9813)",
-"ayat": [
-"يُسَبِّحُ لِلَّهِ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ الْمَلِكِ الْقُدُّوسِ الْعَزِيزِ الْحَكِيمِ (1)"
-],
-"blocks": [
-{
-"t": "p",
-"x": "Ibnu Asyur: pembukaan dengan kabar tasbih penghuni langit dan bumi adalah *bara'ah istihlal* (pembukaan yang menunjuk maksud), karena tujuan pertama surah mendorong menghadiri Jumat, melarang kesibukan yang menghalanginya, dan menegur sekelompok muslim yang pergi saat shalat Jumat demi membeli dari kafilah yang datang ke Madinah."
-},
-{
-"t": "p",
-"x": "Dipilih kata kerja **mudhari'** (*yusabbihu*) untuk menunjukkan bahwa mereka memperbarui tasbih dan tak pernah lemah, sedangkan di surah lain dipakai bentuk lampau (mis. Al-Hadid, Al-Hasyr). Alasannya: tujuan surah ini mengagungkan shalat Jumat dan mengecam orang yang meninggalkan shalat untuk dagang atau hiburan; maka cocok dikisahkan tasbih yang terus berkesinambungan sebagai sindiran bagi mereka yang tak menyelesaikan shalat."
-},
-{
-"t": "p",
-"x": "**Rangkaian sifat.** Makna sifat-sifat itu sudah lewat di akhir Al-Hasyr. Keserasian menghimpunnya di sini menurut Ibnu Asyur: yang agung tidak ditinggalkan majelisnya kecuali bila majelisnya bubar atau ia mengizinkan pergi. *Al-Quddus* (suci dari kekurangan) dirindukan hadirat-Nya; *Al-'Aziz* membuat orang di sekitar-Nya mulia, sehingga meninggalkannya adalah menyia-nyiakan kemuliaan; *Al-Hakim* membuat orang yang meninggalkan hadirat-Nya kehilangan sebagian hikmah pada tiap saat, seperti mereka yang bubar menuju kafilah kehilangan isi khutbah Nabi ﷺ karena meninggalkan beliau berdiri di atas mimbar. (Ini analisis keserasian milik Ibnu Asyur.)"
-}
-],
-"notes": [
-"Kesimpulan tentang rangkaian sifat adalah analisis Ibnu Asyur."
-]
-},
-{
-"type": "segment",
-"title": "Ayat 2 — Rasul dari kalangan ummiyyin: tilawah, tazkiyah, kitab, hikmah",
-"ref": "Al-Jumu'ah: 2 · hlm. 207–210 (page_id 9813–9816)",
+"title": "Ayat 2 — \"Huwal-ladzi ba'atsa fil-ummiyyina rasulan minhum\": rasul dari kalangan mereka sendiri",
+"ref": "Al-Jumu'ah (page_id 9813–9814) · At-Tahrir wa at-Tanwir",
 "ayat": [
 "هُوَ الَّذِي بَعَثَ فِي الْأُمِّيِّينَ رَسُولًا مِنْهُمْ يَتْلُو عَلَيْهِمْ آيَاتِهِ وَيُزَكِّيهِمْ وَيُعَلِّمُهُمُ الْكِتَابَ وَالْحِكْمَةَ وَإِنْ كَانُوا مِنْ قَبْلُ لَفِي ضَلَالٍ مُبِينٍ (2)"
 ],
 "blocks": [
 {
 "t": "p",
-"x": "Ibnu Asyur: kalimat penjelas (*isti'naf bayani*) atas pertanyaan mengapa sifat-sifat itu dipilih di antara sifat Allah; dijelaskan keterkaitannya dengan keadaan makhluk: **Al-Malik** terkait pengaturan urusan hamba; **Al-Quddus** terkait penyucian jiwa mereka; **Al-'Aziz** menuntut Allah mengangkat kaum ummi ke derajat ahli ilmu dan mengeluarkan mereka dari kehinaan sesat sehingga mendapat kemuliaan ilmu; **Al-Hakim** menuntut mengajari hikmah dan syariat. Dimulainya kalimat dengan kata ganti *huwa* menjadikannya jumlah ismiyyah yang menguatkan bahwa Nabi ﷺ pasti diutus dari Allah."
+"x": "**Kaitan dengan sifat-sifat tadi.** Kalimat ini isti'naf bayani yang timbul dari penyebutan sifat-sifat tadi atas nama Allah, karena pendengar bertanya mengapa sifat-sifat itu yang dikhususkan dari sekian sifat-Nya. Maka perlu dijelaskan sesuatu yang besar dari kaitan sifat-sifat itu dengan keadaan makhluk-Nya, yaitu Dia mengutus kepada mereka seorang rasul yang menyucikan jiwa mereka, membersihkan mereka, dan mengajari mereka. Sifat \"Al-Malik\" berkaitan dengan Dia mengatur urusan hamba-Nya dan memperbaiki keadaan mereka; \"Al-Quddus\" berkaitan dengan Dia menyucikan jiwa mereka; \"Al-'Aziz\" menuntut Dia menyusulkan kaum ummi dari hamba-Nya ke tingkat ahli ilmu dan mengeluarkan mereka dari hinanya kesesatan sehingga mereka meraih kemuliaan ilmu; \"Al-Hakim\" menuntut Dia mengajari mereka hikmah dan syariat. Kalimat dimulai dengan dhamir nama Allah agar menjadi kalimat nominal yang menguatkan hukum ini, bahwa Nabi ﷺ pasti diutus dari Allah ⚠️ *(analisis beliau; sifat Allah penuturan beliau; saya relay saja)*."
 },
 {
 "t": "p",
-"x": "**\"Fil-ummiyyin\" (di tengah kaum ummi).** *Fi* berarti keadaan di tengah, mengandung makna menetap: rasul yang tidak meninggalkan mereka, bukan sekadar lewat menyampaikan lalu pergi. Ibnu Asyur menunjuk dalil umumnya risalah Muhammad ﷺ dari Al-A'raf 158 dan Saba' 28 agar ayat ini tidak dibaca sebagai pembatas. *Ummiyyin* maksudnya orang Arab, karena sifat ummi dominan pada mereka saat itu. \"Minhum\" berarti bukan orang asing, tidak seperti Luth kepada Sodom, Yunus kepada Ninawa, atau Ilyas kepada Sidon; itu nikmat tambahan dan pemenuhan doa Ibrahim (Al-Baqarah 129), serta sindiran kepada mereka yang berpaling dari mendengar Al-Qur'an padahal rasul dan kitab itu dengan bahasa mereka."
+"x": "**\"Fil-ummiyyin\".** Huruf \"fi\" bermakna zharfiyyah, yakni di tengah jamaah dan salah satu anggotanya. Dari zharfiyyah dipahami makna menyertai: rasul yang tak meninggalkan mereka, bukan sekadar lewat seperti utusan yang membawa pesan kepada suatu kaum lalu pergi. Maknanya: Allah menegakkan Rasul-Nya bagi manusia di tengah bangsa Arab, mengajak mereka dan menyebarkan risalah kepada seluruh manusia dari negeri Arab. Dalil umumnya risalah Muhammad ﷺ diketahui dari tempat lain dalam Al-Qur'an, seperti \"qul ya ayyuhan-nasu inni rasulullahi ilaikum jami'a\" (Al-A'raf ayat 158) dan \"wa ma arsalnaka illa kaffatan lin-nasi basyiran wa nadzira\" (Saba' ayat 28) ⚠️ *(ayat sebagaimana beliau kutip; analisis beliau; saya relay saja)*."
 },
 {
 "t": "p",
-"x": "**Kata \"ummi\".** Ummi: yang tak membaca dan tak menulis, dinisbahkan kepada *ummah*, maksudnya bangsa Arab yang jarang menulis; kemudian dipakai untuk siapa saja yang tak menulis (Al-Baqarah 78). Dipilih di sini sebagai sindiran bagi Yahudi yang memakainya untuk merendahkan Arab dan Nabi: \"rasul bagi kaum ummi, bukan rasul bagi kami\". Ibnu Asyur menyebut ucapan Ibnu Shayyad kepada Nabi ﷺ \"aku bersaksi engkau rasul kaum ummi\" (⚠️ ditandai), dan ia menjelaskan Ibnu Shayyad menganut Yahudi karena keluarganya sekutu Yahudi; Ali Imran 75 pun menggambarkan sikap Yahudi \"tak ada dosa atas kami terhadap kaum ummi\". Allah menantang mereka: rasul diutus kepada kaum ummi dan rasul itu ummi, dan itu karunia Allah yang diberikan kepada siapa Dia kehendaki (Al-Qashash 5–6)."
+"x": "**\"Al-ummiyyin\" dan \"minhum\".** Yang dimaksud \"al-ummiyyin\" ialah bangsa Arab, karena sifat ummi dominan pada umat Arab saat itu. Sifat Rasul \"minhum\" berarti beliau bukan asing bagi mereka, tak seperti Allah mengutus Luth kepada penduduk Sadum, Yunus kepada penduduk Ninawa, dan Ilyas kepada penduduk Shaida dari bangsa Kan'an yang menyembah Ba'l. Maka \"min\" tab'idhiyyah, yakni rasul dari bangsa Arab. Ini karunia yang ditujukan kepada bangsa Arab agar mensyukuri nikmat Allah atas kelembutan-Nya, karena rasul suatu kaum berasal dari mereka adalah nikmat tambahan di atas nikmat petunjuk. Ini pengabulan doa Ibrahim \"Rabbana wab'ats fihim rasulan minhum\" (Al-Baqarah ayat 129), maka mengingatkan mereka pada nikmat ini menurunkan keangkuhan dan kekerasan kepala jiwa mereka. Di dalamnya ada sindiran kepada mereka karena berpaling dari mendengar Al-Qur'an, sebab rasul dari mereka dan kitab dalam bahasa mereka lebih membantu menerima bimbingan ⚠️ *(keterangan tentang rasul-rasul dan kaumnya penuturan beliau; belum saya cek; saya relay saja; ayat sebagaimana beliau kutip)*."
 },
 {
 "t": "p",
-"x": "**\"Minhum\" mencakup kesamaan dalam ke-ummi-an dan dalam kebangsaan** sebagai ringkasan Al-Qur'an yang indah. Sifat tilawah, tazkiyah, ta'lim kitab dan hikmah pada orang ummi mengandung *thibaq* (pertentangan secara maknawi, karena biasanya sifat-sifat itu berlawanan dengan ke-ummi-an) dan menjadi tantangan melalui mukjizat ke-ummi-an: ia ummi tetapi membawa semua manfaat yang dibawa para rasul yang menulis dan tidak kurang sedikit pun, sehingga ke-ummi-an itu menjadi murni mukjizat."
+"x": "**Siapa \"ummi\".** \"Al-ummiyyin\" sifat bagi yang dibuang, ditunjukkan oleh bentuk jamak makhluk berakal, yakni \"fin-nasil-ummiyyin\". Bentuk jamak laki-laki dalam ucapan pembuat syariat mencakup perempuan secara taghlib istilahi, yakni \"fil-ummiyyina wal-ummiyyat\", karena dalil-dalil syariat menyatakan ia umum bagi laki-laki dan perempuan kecuali dalam hukum yang diketahui. \"Al-ummiyyun\" ialah mereka yang tak membaca tulisan dan tak menulis, jamak \"ummi\" yang dinisbatkan pada \"al-ummah\", yang mereka maksud umat Arab karena mereka jarang menulis. Penyerupaan ini dominan dalam pemakaian Arab sampai dipakai untuk siapa pun yang tak menulis walau bukan dari mereka. Allah berfirman tentang Bani Israil \"wa minhum ummiyyuna la ya'lamunal-kitaba illa amaniyya\", dan itu telah dibahas di Surah Al-Baqarah (ayat 78). Kata ini dipilih di sini sebagai sindiran kepada orang Yahudi, karena mereka memaksudkannya untuk merendahkan bangsa Arab dan Nabi ﷺ karena kebodohan mereka, sehingga mereka berkata \"ia rasul bagi kaum ummi, bukan rasul kepada kami\" ⚠️ *(analisis kebahasaan dan keterangan tentang orang Yahudi penuturan beliau; saya tak menilai keimanan atau akhlak siapa pun hari ini; konteks sejarah)*."
 },
 {
 "t": "p",
-"x": "**Urutan.** Dimulai dengan *tilawah* karena awal dakwah adalah menyampaikan wahyu; kedua *tazkiyah* karena dakwah dimulai dengan mensucikan dari kotoran maknawi yaitu syirik dan keburukan amal dan tabiat; ketiga *ta'lim kitab* karena setelah sampai, maksud dan maknanya dijelaskan (rujukan: Al-Qiyamah 18–19, An-Nahl 44); *hikmah* adalah ujung semuanya karena orang yang merenungi Al-Qur'an, mengamalkan, dan memahami rahasianya mendapat hikmah (rujukan: Al-Baqarah 231, Ali Imran 164)."
+"x": "**Ibnu Shayyad dan sindiran kepada orang Yahudi.** Beliau menyebut Ibnu Shayyad berkata kepada Nabi ﷺ, ketika Nabi bertanya \"apakah engkau bersaksi bahwa aku utusan Allah?\", bahwa ia bersaksi beliau rasul bagi kaum ummi. Menurut beliau, Ibnu Shayyad menganut Yahudi karena keluarganya sekutu orang Yahudi. Orang Yahudi merendahkan kaum muslimin dengan sebutan ummi; Allah berfirman \"dzalika bi'annahum qalu laisa 'alaina fil-ummiyyina sabil\" (Ali 'Imran ayat 75). Maka Allah menantang orang Yahudi bahwa Dia mengutus rasul kepada kaum ummi dan rasul itu sendiri ummi, dan mengabarkan bahwa itu karunia Allah yang Dia berikan kepada siapa yang Dia kehendaki, sebagaimana di akhir ayat, dan bahwa karunia Allah tak khusus bagi orang Yahudi atau yang lain. Beliau mengingatkan firman-Nya kepada Musa \"wa nuridu an namunna 'alalladzinastud'ifu fil-ardh...\" (Al-Qashash ayat 5–6) ⚠️ *(kisah Ibnu Shayyad dan keterangan tentang orang Yahudi hanya dirujuk lewat beliau; belum saya cek; saya tak menilai keimanan atau akhlak siapa pun hari ini; ayat sebagaimana beliau kutip; konteks sejarah)*."
 },
 {
 "t": "p",
-"x": "**\"Wa in kanu min qablu lafi dhalalin mubin.\"** Hal bagi *ummiyyin*: nikmat itu bukan hanya menghilangkan kekurangan dan menghiasi dengan ilmu, tetapi menyelamatkan dari kesesatan nyata, yaitu syirik. *In* di sini adalah *mukhaffafah* yang tidak beramal dan digantikan fi'il *kana*; lam pada \"lafi\" adalah **lam fariqah** yang membedakannya dari *in* nafi."
+"x": "**\"Minhum\" dan tantangan keummian.** Sifat Rasul \"minhum\" mencakup kesamaan beliau dengan mereka dalam keummian dan kebangsaan, dan itu keringkasan Al-Qur'an yang indah. Dalam menyifati rasul yang ummi bahwa ia membacakan ayat-ayat Allah, yakni wahyu-Nya, menyucikan mereka, dan mengajari mereka Al-Kitab, yakni memberi mereka bacaannya sebagaimana para rasul mengajari umat Al-Kitab dengan tulisan, serta mengajari Al-Hikmah yang diajarkan rasul-rasul terdahulu kepada umat mereka, ada tantangan dengan mukjizat keummian pada Rasul ﷺ ini: dengan keummiannya, beliau membawa kepada umatnya semua faidah yang dibawa rasul-rasul yang tak ummi kepada umat mereka tanpa kurang sedikit pun. Maka keummian menjadi murni mukjizat, dari pemiliknya terwujud yang lebih utama daripada yang terwujud dari rasul-rasul yang menulis seperti Musa. Menyifati si ummi dengan tilawah, pengajaran Kitab dan Hikmah, serta penyucian jiwa merupakan jenis muhassin thibaq, karena yang lazim hal-hal itu berlawanan dengan keummian ⚠️ *(analisis beliau; saya relay saja)*."
+},
+{
+"t": "p",
+"x": "**Urutan empat tugas.** Dimulai dengan tilawah karena awal penyampaian dakwah ialah menyampaikan wahyu. Disusul penyucian karena dakwah dimulai dengan membersihkan dari kotoran maknawi yaitu syirik dan keburukan amal dan tabiat yang menempel padanya. Diiringi pengajaran Al-Kitab karena setelah Al-Kitab disampaikan, tujuan dan maknanya dijelaskan kepada mereka, seperti \"fa idza qara'nahu fattabi' qur'anah, tsumma inna 'alaina bayanah\" (Al-Qiyamah ayat 18–19) dan \"li tubayyina lin-nasi ma nuzzila ilaihim\" (An-Nahl ayat 44). Pengajaran Hikmah menjadi puncak itu semua, karena siapa yang merenungi Al-Qur'an, mengamalkannya, dan memahami rahasianya, meraih hikmah, seperti \"wadzkuru ni'matallahi 'alaikum wa ma anzala 'alaikum minal-kitabi wal-hikmati ya'izhukum bih\" (Al-Baqarah ayat 231). Seperti itu juga \"laqad mannallahu 'alal-mu'minina idz ba'atsa fihim rasulan min anfusihim...\" di Surah Ali 'Imran (ayat 164) ⚠️ *(analisis beliau; ayat sebagaimana beliau kutip; saya relay saja)*."
+},
+{
+"t": "p",
+"x": "**\"Wa in kanu min qablu lafi dhalalin mubin\".** Kalimat ini berkedudukan hal dari \"al-ummiyyin\", yakni nikmat diutusnya rasul ini kepada mereka tak terbatas pada mengangkat kekurangan dan menghiasi mereka dengan sempurnanya ilmu ayat Allah, kesucian jiwa, serta pengajaran Al-Kitab dan Al-Hikmah, tetapi lebih agung dari itu, karena menyelamatkan mereka dari kesesatan nyata yang dahulu mereka alami, yaitu kesesatan mempersekutukan Allah. Kesesatan itu nyata karena paling keji dan dalil-dalil pasti telah tegak atas kejiannya. Allah mengeluarkan mereka dari kesesatan nyata menuju sebaik-baik petunjuk, dan mereka itulah kaum muslimin yang menjadi bangsa Islam saat surah ini turun ⚠️ *(analisis beliau; saya relay saja; saya tak menilai keimanan siapa pun)*."
+},
+{
+"t": "p",
+"x": "**\"In\" mukhaffafah dan lam fariqah.** \"In\" di sini ringan dari \"inna\" yang tak berlaku pada isim dan khabarnya, dan kata kerja \"kana\" menggantikan tempatnya, sebagaimana umumnya pemakaian \"in\" mukhaffafah. Lam pada \"lafi dhalalin mubin\" disebut lam fariqah, yaitu yang membedakan \"in\" nafi dari \"in\" mukhaffafah. Itu lam yang asalnya menyertai khabar \"inna\": asalnya \"wa innahum lafi dhalalin mubin\". Menyebut lam bersama \"in\" mukhaffafah umumnya wajib agar tak tertukar dengan nafi, kecuali bila aman dari kekeliruan ⚠️ *(analisis nahwu beliau; saya relay saja)*."
 }
 ],
-"notes": [
-"⚠️ Ucapan Ibnu Shayyad hanya ditandai; saya tidak memeriksa riwayatnya.",
-"Analisis hubungan sifat Allah dengan tugas rasul dan urutan empat tugas adalah milik Ibnu Asyur."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Ayat 3 — \"Dan kaum lain dari mereka yang belum menyusul\"",
-"ref": "Al-Jumu'ah: 3 · hlm. 210–212 (page_id 9816–9818)",
+"title": "Ayat 3 — \"Wa akharina minhum lamma yalhaqu bihim\": orang-orang lain yang belum menyusul",
+"ref": "Al-Jumu'ah (page_id 9816–9818) · At-Tahrir wa at-Tanwir",
 "ayat": [
 "وَآخَرِينَ مِنْهُمْ لَمَّا يَلْحَقُوا بِهِمْ وَهُوَ الْعَزِيزُ الْحَكِيمُ (3)"
 ],
 "blocks": [
 {
 "t": "p",
-"x": "Ibnu Asyur memulai dengan tata bahasa: *wa akharin* tak boleh di-athaf-kan kepada *ummiyyin* karena kata *akharin* menunjukkan keadaan berbeda dari pembandingnya, padahal Nabi ﷺ tidak diutus di tengah non-Arab; juga tidak boleh di-athaf-kan kepada kata ganti *minhum*. Maka ada dua kemungkinan: di-athaf-kan pada kata ganti *'alayhim* di \"yatlu 'alayhim\" (membacakan kepada mereka dan kepada yang lain), atau menjadi *maf'ul ma'ahu* dengan waw ma'iyyah yang diperebutkan tiga kata kerja (membaca, menyucikan, mengajar). Kalimat \"dan sesungguhnya mereka dahulu ...\" adalah kalimat sisipan."
+"x": "**\"Akharin\" tak boleh dikaitkan pada \"al-ummiyyin\".** Menurut Ibnu Asyur, \"akharin\" tak boleh diathafkan pada \"al-ummiyyin\" (ayat 2) karena kata \"akharin\" menuntut pembeda dari yang dihadapinya, sehingga ia berlaku untuk selain kaum ummi, yakni selain bangsa Arab, padahal Rasul ﷺ tak berada di antara selain bangsa Arab. Maka tak diathafkan, agar tak terkait pada kata kerja \"ba'atsa\" dengan frasa jar, dan tak pula pada dhamir \"minhum\". Maka ia boleh diathafkan pada dhamir \"'alaihim\" dalam \"yatlu 'alaihim\" (ayat 2), taqdirnya \"wa yatlu 'ala akharin\"; bila beliau membacakan kepada mereka, diketahui bahwa beliau diutus kepada mereka, karena tilawah Rasul ﷺ tak lain tilawah penyampaian yang diwahyukan kepadanya. Atau \"akharin\" dijadikan maf'ul ma'ah dengan waw ma'iyyah, yang diperebutkan tiga kata kerja \"yatlu, yuzakki, yu'allimu\", taqdirnya \"membacakan kepada kaum ummi ayat-ayat kami, menyucikan mereka, dan mengajari mereka Al-Kitab dan Al-Hikmah bersama orang-orang lain\". Kalimat \"wa in kanu min qablu lafi dhalalin mubin\" (ayat 2) i'tiradh di antara yang diathafkan dan yang diathafi ⚠️ *(analisis nahwu beliau; saya relay saja)*."
 },
 {
 "t": "p",
-"x": "**Siapa \"akharin\"?** Karena dijadikan lawan *ummiyyin*, yang dimaksud selain Arab. Jika \"akharin\" dipahami berbeda dari segi waktu atau tempat, bisa juga \"Arab lain selain Mekah\". Ibnu Asyur mengutip hadits Al-Bukhari, Muslim, dan At-Tirmidzi dari Abu Hurairah: ketika turun ayat ini, seorang lelaki bertanya \"siapa mereka, wahai Rasulullah?\", beliau tak menjawab sampai ditanya tiga kali; beliau meletakkan tangan pada Salman Al-Farisi dan bersabda \"andai iman ada di Tsurayya, niscaya ada orang-orang dari mereka yang mencapainya\" (⚠️ hadits ditandai). Ibnu Asyur memahaminya sebagai penafsiran dengan contoh bagian (*juz'i*) untuk menunjukkan bahwa kata itu mencakup banyak bangsa, termasuk Persia; sedangkan mencakup kabilah Arab lain lebih utama karena mereka masuk dalam lafaz *ummiyyin*."
+"x": "**Siapa \"akharin\".** \"Akharin\" jamak \"akhar\", yaitu yang berbeda dalam suatu sifat menurut petunjuk konteks. Karena di sini dijadikan lawan \"al-ummiyyin\", maksudnya orang-orang selain kaum ummi, yakni selain bangsa Arab yang dimaksud dengan kaum ummi. Seandainya perbedaan itu dibawa pada perbedaan zaman atau tempat, yakni berbeda dari mereka yang kepada mereka Rasul diutus, dan \"minhum\" dimaknai mereka dari kaum ummi, sehingga maksudnya orang Arab lain selain yang Nabi ﷺ berada di antara mereka, yaitu bangsa Arab lain selain penduduk Makkah, yakni sisa kabilah Arab, maka itu diperkuat oleh yang diriwayatkan Al-Bukhari, Muslim, dan At-Tirmidzi dengan tambahan pada akhir mereka atas yang awal, dari Abu Hurairah: ia berkata kami duduk di sisi Nabi ﷺ lalu turun kepada beliau Surah Al-Jumu'ah, beliau membacanya, dan ketika sampai \"wa akharina minhum lamma yalhaqu bihim\", seorang laki-laki bertanya siapa mereka wahai Rasulullah, tetapi beliau tak menjawabnya hingga ia bertanya tiga kali, dan di antara kami ada Salman Al-Farisi; Rasulullah meletakkan tangannya pada Salman lalu bersabda: \"seandainya iman ada di Tsurayya, tentu orang-orang dari mereka ini mencapainya\" ⚠️ *(hadits Abu Hurairah dan penyebutan perawi hanya dirujuk lewat beliau; belum saya cek; saya tak menilai derajatnya)*."
 },
 {
 "t": "p",
-"x": "**\"Minhum\".** Ibnu Asyur menyajikan dua jalur: *min* sebagai tab'idh (sebagian dari orang-orang sesat sebelumnya), atau *min* ittishaliyyah seperti Al-An'am 159 (bergabung dan menjadi bagian dari mereka); yang kedua cocok dengan \"belum menyusul mereka\" karena menyusul artinya bersambung. Kalimat \"lamma yalhaqu\" menjadi hal; darinya muncul isyarat bahwa bangsa-bangsa yang masuk Islam kemudian menjadi seperti generasi pertama, dan isyarat bahwa mereka akan berbahasa Arab (*yata'arrabun*) demi memahami agama dan melafalkan Al-Qur'an. Ia berkata: \"Betapa banyak makna agung dalam ayat ini yang tidak disebut ahli tafsir.\" (Pandangan khas Ibnu Asyur.)"
+"x": "**Hadits Salman sebagai contoh.** Itu datang sebagai penafsiran firman \"wa akharin\". Yang tampak bagi beliau, itu penafsiran dengan bagian sebagai contoh, untuk memberi faidah bahwa \"akharin\" berlaku bagi banyak umat, di antaranya umat Persia. Adapun mencakup kabilah-kabilah Arab, itu lebih utama karena mereka sudah tercakup oleh lafaz \"al-ummiyyin\". Hadits itu juga isyarat kepada contoh dari yang dicakup \"wa akharina minhum\", karena beliau tak menyatakan dalam jawaban kepada penanya lafaz yang membatasi maksud \"akharin\" pada kaum Salman ⚠️ *(analisis beliau; saya relay saja)*."
 },
 {
 "t": "p",
-"x": "Ia menyebut ini kabar gaib tentang sampainya dakwah kepada bangsa non-Arab: Persia, Armenia, Kurdi, Barbar, Sudan, Romawi, Turki, Tatar, Mongol, Cina, India, dan lain-lain; juga dalil umumnya risalah. *Lamma* menafikan hingga saat bicara dan mengisyaratkan akan terjadi (seperti Al-Hujurat 14). Riwayat lain: Ikrimah, mereka adalah para tabi'in; Mujahid, seluruh manusia yang Muhammad ﷺ diutus kepada mereka; Ibnu Umar, penduduk Yaman (⚠️ atsar hanya ditandai). Penutup \"Dia Al-'Aziz Al-Hakim\" adalah *tadzyil* yang menunjukkan kekaguman atas takdir tersebarnya agama ini ke segala bangsa."
+"x": "**Makna \"minhum\".** Kita bisa menjadikan \"min\" tab'idhiyyah, yang paling cepat terbayang, dengan dhamir yang disambung \"min\" kembali kepada yang dikembalikan dhamir \"kanu\" dalam \"wa in kanu min qablu lafi dhalalin mubin\" (ayat 2). Maka maknanya: orang-orang lain dari yang tersesat, yang Rasul bacakan ayat-ayat Allah kepada mereka, sucikan, dan ajari Al-Kitab dan Al-Hikmah. Bisa pula \"min\" ittishaliyyah seperti pada \"lasta minhum fi syai'\" (Al-An'am ayat 159): orang-orang lain yang bersambung dengan mereka dan menjadi bagian mereka, dan \"minhum\" berkedudukan hal. Wajah ini cocok dengan \"lamma yalhaqu bihim\" karena \"luhuq\" bermakna persambungan ⚠️ *(analisis beliau; ayat sebagaimana beliau kutip; saya relay saja)*."
+},
+{
+"t": "p",
+"x": "**\"Lamma yalhaqu bihim\" dan kabar gaib.** Kalimat \"lamma yalhaqu bihim\" berkedudukan hal. Darinya timbul isyarat bahwa umat-umat yang masuk Islam sesudah kaum muslimin pertama menjadi seperti mereka, dan timbul pula isyarat bahwa mereka \"berarabisasi\" demi memahami agama dan mengucapkan Al-Qur'an. Beliau menyatakan banyak makna agung dalam ayat ini yang tak disinggung para mufasir. Ini kabar gembira gaib bahwa dakwah Nabi ﷺ akan sampai ke umat-umat selain Arab, yaitu Persia, Armenia, Kurdi, Barbar, Sudan, Romawi, Turki, Tatar, Mongol, Cina, India, dan lainnya, dan ini termasuk mukjizat Al-Qur'an jenis kabar tentang hal gaib. Ayat ini juga menunjukkan umumnya risalah Nabi ﷺ bagi semua umat ⚠️ *(daftar bangsa dan klaim kabar gaib penuturan beliau; saya relay saja; saya tak menilai keimanan siapa pun)*."
+},
+{
+"t": "p",
+"x": "**Nafi dengan \"lamma\".** Nafi dengan \"lamma\" menuntut bahwa yang dinafikan terus tak ada sampai waktu bicara, sehingga memberi kesan bahwa penetapannya ditunggu, seperti \"wa lamma yadkhulil-imanu fi qulubikum\" (Al-Hujurat ayat 14), yakni \"dan akan masuk\", seperti dalam Al-Kasysyaf. Maknanya: orang-orang lain itu saat ayat ini turun belum masuk Islam dan belum bergabung dengan kaum Arab yang telah Islam, dan mereka akan masuk di zaman lain ⚠️ *(analisis beliau dan nukilan Al-Kasysyaf hanya dirujuk lewat beliau; belum saya cek; saya relay saja)*."
+},
+{
+"t": "p",
+"x": "**Pendapat tentang siapa mereka.** Beliau menyatakan sabda Nabi \"seandainya iman ada di Tsurayya...\" isyarat kepada contoh dari yang dicakup \"wa akharina minhum\". Dari 'Ikrimah, mereka para tabi'in. Dari Mujahid, mereka seluruh manusia yang kepada mereka Muhammad ﷺ diutus. Ibnu Umar berkata mereka penduduk Yaman ⚠️ *(pendapat 'Ikrimah, Mujahid, dan Ibnu Umar hanya dirujuk lewat beliau; belum saya cek; diperselisihkan, saya relay saja)*."
+},
+{
+"t": "p",
+"x": "**\"Wa huwal-'Azizul-Hakim\".** Kalimat ini tadzyil yang menimbulkan keheranan atas ketetapan ilahi bagi tersebarnya agama ini di semua umat. \"Al-'Aziz\" tak dikalahkan kuasa-Nya oleh apa pun, dan \"Al-Hakim\" perbuatan-Nya datang dari takdir yang kokoh ⚠️ *(analisis beliau; sifat Allah penuturan beliau; saya relay saja)*."
 }
 ],
-"notes": [
-"⚠️ Hadits Salman/Tsurayya dan atsar Ikrimah, Mujahid, Ibnu Umar hanya ditandai.",
-"Pandangan 'min ittishaliyyah' dan isyarat belajar Arab adalah ijtihad Ibnu Asyur."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Ayat 4–5 — Karunia Allah, dan perumpamaan pembawa Taurat seperti keledai",
-"ref": "Al-Jumu'ah: 4–5 · hlm. 212–215 (page_id 9818–9821)",
+"title": "Ayat 4 — \"Dzalika fadhlullahi yu'tihi man yasya'\": itu karunia Allah",
+"ref": "Al-Jumu'ah (page_id 9818–9819) · At-Tahrir wa at-Tanwir",
 "ayat": [
-"ذَلِكَ فَضْلُ اللَّهِ يُؤْتِيهِ مَنْ يَشَاءُ وَاللَّهُ ذُو الْفَضْلِ الْعَظِيمِ (4)",
+"ذَلِكَ فَضْلُ اللَّهِ يُؤْتِيهِ مَنْ يَشَاءُ وَاللَّهُ ذُو الْفَضْلِ الْعَظِيمِ (4)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Yang ditunjuk \"dzalika\".** Menurut Ibnu Asyur, isyarat \"dzalika\" menunjuk kepada semua yang disebut: diutusnya Muhammad ﷺ dengan ayat-ayat, penyucian, pengajaran Al-Kitab dan Al-Hikmah, penyelamatan dari kesesatan, limpahan kesempurnaan itu kepada kaum ummi yang sebelumnya tak punya ilmu atau kitab, dan bergabungnya umat-umat lain dalam kabar ini. Maka lenyaplah kekhususan orang Yahudi atas kitab dan syariat. Beliau menilai ini sangat menohok mereka karena mereka menganggap mustahil rasul ummi datang membawa syariat kepada umat ummi, apalagi bergabungnya umat-umat besar yang lebih mapan dalam pengetahuan dan kekuasaan. Beliau mengutip firman \"qul innal-huda hudallahi an yu'ta ahadun mitsla ma utitum... qul innal-fadhla biyadillahi yu'tihi man yasya'\" (Ali 'Imran ayat 73–74). Kalimat ini pengantar dan pendahuluan bagi \"matsalul-ladzina hummilut-taurah\" (ayat 5) ⚠️ *(analisis beliau; ayat sebagaimana beliau kutip; saya relay saja; saya tak menilai keimanan atau akhlak siapa pun hari ini)*."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 5 — \"Matsalul-ladzina hummilut-taurata\": perumpamaan pemikul Taurat",
+"ref": "Al-Jumu'ah (page_id 9819–9821) · At-Tahrir wa at-Tanwir",
+"ayat": [
 "مَثَلُ الَّذِينَ حُمِّلُوا التَّوْرَاةَ ثُمَّ لَمْ يَحْمِلُوهَا كَمَثَلِ الْحِمَارِ يَحْمِلُ أَسْفَارًا بِئْسَ مَثَلُ الْقَوْمِ الَّذِينَ كَذَّبُوا بِآيَاتِ اللَّهِ وَاللَّهُ لَا يَهْدِي الْقَوْمَ الظَّالِمِينَ (5)"
 ],
 "blocks": [
 {
 "t": "p",
-"x": "**Ayat 4.** Ibnu Asyur: isyarat pada seluruh yang disebut: diutusnya Muhammad ﷺ dengan ayat-ayat, penyucian, pengajaran kitab dan hikmah, penyelamatan dari kesesatan, dicurahkannya kesempurnaan itu kepada kaum ummi yang tak punya ilmu dan kitab, dan menyusulnya bangsa-bangsa lain. Dengan itu hilanglah kekhususan Yahudi atas kitab dan syariat, dan itu pukulan keras bagi mereka. Kalimat ini mukadimah untuk ayat 5; ia mengutip Ali Imran 73–74."
+"x": "**Kaitan dengan ayat sebelumnya.** Menurut Ibnu Asyur, setelah jelas bahwa Allah memberi karunia-Nya kepada kaum ummi, disusul penjelasan bahwa Dia pernah memberi karunia-Nya kepada ahli kitab, tetapi mereka tak mengambil manfaat, karena mereka mencukupkan ilmu dengan memikul Taurat tanpa paham. Mereka mengira menyimpan lembaran-lembaran Taurat dan memindahkannya dari satu rumah ke rumah lain sudah cukup untuk berbangga dan merendahkan mereka yang tak memegang Taurat. Yang dimaksud ialah orang-orang Yahudi yang menentang dakwah Muhammad ﷺ dan membantu kaum musyrik, bukan seluruh orang Yahudi ⚠️ *(batasan yang beliau tafsirkan dari konteks; hanya dirujuk lewat beliau; saya tak menilai keimanan atau akhlak siapa pun hari ini; konteks sejarah, bukan seruan kebencian)*."
 },
 {
 "t": "p",
-"x": "**Ayat 5 — hubungan.** Setelah dijelaskan Allah memberi karunia kepada kaum ummi, diikuti bahwa Dia juga memberi ahli kitab karunia tetapi mereka tak memanfaatkannya: mereka puas dengan membawa Taurat tanpa memahami, mengira menyimpan gulungan dan memindahkannya dari rumah ke rumah cukup untuk berbangga dan menghina yang tak memiliki Taurat. Maka yang dimaksud ialah Yahudi yang menentang dakwah Nabi dan membantu musyrik. Ibnu Asyur menambahkan mereka memasukkan ke dalam ilmu mereka kesalahan, kesesatan, dan hawa nafsu, tidak berakhlak dengan petunjuk dalamnya, dan menyembunyikan janji mengikuti Nabi yang akan datang. Ia mengutip *Al-Kasysyaf* (dari sebagian orang): Yahudi bangga sebagai ahli kitab, Arab tak punya kitab, maka Allah menyerupakan mereka dengan keledai pembawa kitab-kitab."
+"x": "**Perumpamaan keledai.** Allah membuat perumpamaan bagi mereka dengan keadaan keledai yang memikul lembaran-lembaran tanpa bagian selain memikul, tanpa ilmu dan paham. Menurut beliau, pengetahuan orang Yahudi tentang isi Taurat telah mereka masuki sesuatu yang menjadikannya campuran kesalahan dan kesesatan, dan mengikuti hawa nafsu serta tak melampaui manfaat dunia mereka. Mereka tak berakhlak dengan petunjuk dan seruan menyucikan jiwa yang dikandungnya, dan menyembunyikan perjanjian dalam kitab mereka untuk mengikuti Nabi yang akan datang menyelamatkan mereka dari belenggu kesesatan. Ini wajah kaitan ayat dengan ayat sebelumnya, dan ayat ini seperti pelengkapnya. Beliau mengutip Al-Kasysyaf dari sebagian ulama: orang Yahudi berbangga bahwa mereka ahli kitab sedang bangsa Arab tak punya kitab, maka Allah membatalkan itu dengan menyerupakan mereka pada keledai yang memikul lembaran ⚠️ *(klaim tentang penyimpangan Taurat dan penyembunyian perjanjian penuturan beliau; hanya dirujuk lewat beliau; belum saya cek; diperselisihkan, saya relay saja; nukilan Al-Kasysyaf hanya dirujuk lewat beliau)*."
 },
 {
 "t": "p",
-"x": "**Bahasa.** *Hummilu* berarti diamanahi dan dibebani; mereka tidak menunaikan apa yang dibebankan (Al-Ahzab 72). Pemakaian *hamala* untuk makna ini adalah isti'arah: memperumpamakan penyerahan urusan dengan membebankan beban di punggung hewan, sehingga perumpamaan keledai adalah **tamtsil makna majazi dengan makna hakiki**, dan Ibnu Asyur menyebutnya salah satu kehalusan Al-Qur'an. *Tsumma* untuk *tarakhi ruthbi*: tidak menunaikan lebih mengherankan daripada menerima. Jumlah \"yahmilu asfaran\" bisa hal atau sifat, karena *al-himar* dengan *al* jinsiyyah adalah makrifat lafzhan, nakirah ma'nan."
+"x": "**\"Hummilu\" dan \"tsumma\".** \"Hummilu\" berarti perkaranya diserahkan kepada mereka dan mereka dibebani isinya, lalu mereka tak menunaikan beban itu. Dikatakan \"hammaltu fulanan amra kadza fahtamalahu\". Allah berfirman \"inna 'aradhnal-amanata 'alas-samawati wal-ardhi wal-jibali fa abaina an yahmilnaha...\" (Al-Ahzab ayat 72). Memakai kata \"al-haml\" dan turunannya untuk makna ini isti'arah, dengan menyerupakan penyerahan perkara pada memikul beban di punggung hewan, dan dengan itu perumpamaan keadaan mereka dengan keledai yang memikul lembaran adalah perumpamaan makna majazi dengan makna hakiki, termasuk kelembutan Al-Qur'an. \"Tsumma\" untuk jeda tingkat: tak menunaikan lebih mengherankan daripada menerima bebannya ⚠️ *(analisis beliau; ayat sebagaimana beliau kutip; saya relay saja)*."
 },
 {
 "t": "p",
-"x": "**\"Bi'sa matsalul qawm.\"** *Bi'sa* fi'il dzamm; *matsal* fa'il, dan yang dicela (*makhshush*) tak disebut karena sudah jelas. Dan mereka menambahkan pada kebodohan terhadap makna Taurat itu pendustaan terhadap ayat Allah, yaitu Al-Qur'an. \"Allah tidak memberi petunjuk kaum zalim\" adalah *tadzyil*: keadaan buruk mereka tak diharap lepas karena Allah menghalangi mereka dari kelembutan dan perhatian akibat kezaliman mereka, mendustakan Rasul tanpa menelaah dan menolak ayat tanpa merenung."
+"x": "**\"Yahmilu asfara\".** Kalimat \"yahmilu asfara\" berkedudukan hal dari \"al-himar\" atau sifat, karena ta'rif \"al-himar\" di sini ta'rif jenis, sehingga secara lafaz ma'rifah dan secara makna nakirah, maka sah dianggap hal maupun sifat. Perumpamaan ini bertujuan memperburuk keadaan mereka, dari penyerupaan yang dipikirkan dengan yang terindra dan dikenal. Karena itu ditutup dengan celaan keadaan mereka \"bi'sa matsalul-qaumil-ladzina kadzdzabu bi ayatillah\". \"Bi'sa\" kata kerja celaan: buruk keadaan orang yang mendustakan kitab Allah. Mereka menambah kebodohan terhadap makna Taurat dengan mendustakan ayat Allah, yaitu Al-Qur'an. \"Matsalul-qaum\" fa'il \"bi'sa\", dan fa'il itu menggantikan penyebutan yang dicela karena sudah diketahui bahwa yang dicela keadaan kaum yang mendustakan. Beliau menyebut mengulang kata \"matsal\" lebih dari tiga kali akan berat dalam ucapan, dan ini termasuk keindahan variasi Al-Qur'an ⚠️ *(analisis nahwu dan balaghah beliau; saya relay saja)*."
 },
 {
 "t": "p",
-"x": "Ibnu Asyur menukil *Al-Kasysyaf*: Allah membatalkan klaim Yahudi dalam tiga hal pada surah ini: klaim sebagai wali Allah (dibantah di ayat 6), klaim sebagai ahli kitab (diserupakan keledai), dan klaim keistimewaan Sabtu (Allah mensyariatkan Jumat bagi muslim). (Nukilan *Al-Kasysyaf* hanya penuturan.)"
+"x": "**\"Wallahu la yahdil-qaumazh-zhalimin\".** Kalimat ini tadzyil yang mengabarkan bahwa buruknya keadaan mereka tak diharapkan terlepas darinya, karena Allah menghalangi mereka dari kelembutan dan perhatian untuk menyelamatkan mereka disebabkan kezaliman mereka: melampaui batas kepada Rasul ﷺ dengan mendustakan tanpa menimbang, dan kepada ayat-ayat Allah dengan mengingkari tanpa merenungi. Beliau mengutip Al-Kasysyaf dari sebagian ulama bahwa Allah membatalkan ucapan orang Yahudi dalam tiga hal dari surah ini: mereka berbangga sebagai wali dan kekasih Allah lalu didustakan dengan \"fatamannawul-mauta in kuntum shadiqin\" (ayat 6); mereka ahli kitab sedang Arab tak punya kitab lalu diserupakan dengan keledai pemikul lembaran; dan Sabtu yang tak dimiliki kaum muslimin lalu Allah mensyariatkan Jumu'ah bagi mereka ⚠️ *(analisis beliau dan nukilan Al-Kasysyaf hanya dirujuk lewat beliau; belum saya cek; kehendak Allah memberi atau menahan hidayah penuturan beliau; saya tak menilai keimanan siapa pun)*."
 }
 ],
-"notes": [
-"Pengertian ayat 5 oleh Ibnu Asyur ditujukan kepada Yahudi yang menentang dakwah di masa turun ayat; saya tidak memperluasnya kepada kelompok lain.",
-"Kutipan Al-Kasysyaf hanya nukilan."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Ayat 6–8 — Tantangan: berharaplah mati bila kalian wali Allah",
-"ref": "Al-Jumu'ah: 6–8 · hlm. 215–219 (page_id 9821–9825)",
+"title": "Ayat 6 — \"Qul ya ayyuhalladzina hadu in za'amtum annakum auliya'u lillahi\": tantangan mengharap mati",
+"ref": "Al-Jumu'ah (page_id 9821–9822) · At-Tahrir wa at-Tanwir",
 "ayat": [
-"قُلْ يَا أَيُّهَا الَّذِينَ هَادُوا إِنْ زَعَمْتُمْ أَنَّكُمْ أَوْلِيَاءُ لِلَّهِ مِنْ دُونِ النَّاسِ فَتَمَنَّوُا الْمَوْتَ إِنْ كُنْتُمْ صَادِقِينَ (6)",
-"وَلَا يَتَمَنَّوْنَهُ أَبَدًا بِمَا قَدَّمَتْ أَيْدِيهِمْ وَاللَّهُ عَلِيمٌ بِالظَّالِمِينَ (7)",
+"قُلْ يَا أَيُّهَا الَّذِينَ هَادُوا إِنْ زَعَمْتُمْ أَنَّكُمْ أَوْلِيَاءُ لِلَّهِ مِنْ دُونِ النَّاسِ فَتَمَنَّوُا الْمَوْتَ إِنْ كُنْتُمْ صَادِقِينَ (6)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Pembatalan kebanggaan yang diklaim.** Menurut Ibnu Asyur, setelah perumpamaan kebodohan mereka terhadap Taurat disusul penyebutan klaim yang merupakan buah kebodohan itu, untuk membatalkan kebanggaan yang diklaim, bahwa mereka wali Allah sedang manusia lain tak seperti mereka. Itu dasar yang mereka jadikan hujjah bahwa urusan mereka lebih utama daripada urusan yang lain. Termasuk mereka bangga bahwa Allah menjadikan Sabtu hari paling utama dalam sepekan dan kaum ummi tak punya yang semisalnya; ketika Allah menjadikan Jumu'ah bagi kaum muslimin, mereka marah. Dalam Al-Kasysyaf ada penyebutan senada ⚠️ *(kisah kebanggaan Sabtu dan kemarahan mereka hanya dirujuk lewat beliau dan Al-Kasysyaf; belum saya cek; saya tak menilai keimanan atau akhlak siapa pun hari ini; konteks sejarah)*."
+},
+{
+"t": "p",
+"x": "**\"Qul\" dan \"alladzina hadu\".** Dimulai dengan kata kerja \"qul\" demi perhatian. \"Alladzina hadu\" ialah mereka yang menjadi Yahudi, dan telah dibahas sebab penamaan Yahudi \"yahud\" pada \"innalladzina amanu walladzina hadu\" di Surah Al-Baqarah (ayat 62). Boleh \"hadu\" bermakna \"taabu\" (bertobat) karena ucapan Musa ﷺ setelah mereka disambar guncangan \"inna hudna ilaik\", sebagaimana lalu di Surah Al-A'raf (ayat 156). Sifat Bani Israil yang paling masyhur dalam Al-Qur'an ialah \"hud\", jamak \"ha'id\" seperti \"qu'ud\" jamak \"qa'id\"; asalnya \"huwud\" lalu makna itu dilupakan dan menjadi nama dominan bagi Bani Israil. Mereka diseru dengan nama itu di sini karena tempatnya bukan tempat memuji mereka, atau itu sindiran ⚠️ *(analisis kebahasaan beliau; ayat sebagaimana beliau kutip; saya relay saja)*."
+},
+{
+"t": "p",
+"x": "**\"In\" syarthiyyah.** Dipakai \"in\" syarat yang asalnya tak memastikan terwujudnya syarat, padahal syarat di sini pasti terwujud karena mereka masyhur dengan klaim ini dan Al-Qur'an telah menghikayatkannya dalam Surah Al-Ma'idah: \"wa qalatil-yahudu wan-nashara nahnu abna'ullahi wa ahibba'uh\" (ayat 18). Isyaratnya: klaim mereka, karena batil menurut dalil-dalil, seperti hal yang dimisalkan terwujudnya, seperti yang dianggap jauh, dan seakan tak terjadi, menurut cara \"afanadhribu 'ankumudz-dzikra shafhan an kuntum qaumam musrifin\" (Az-Zukhruf ayat 5). Itu memberi faidah teguran dengan cara kinayah ⚠️ *(analisis beliau; ayat sebagaimana beliau kutip; saya relay saja)*."
+},
+{
+"t": "p",
+"x": "**\"Fatamannawul-maut\".** Maknanya: bila kalian jujur dalam klaim kalian, berharaplah kematian. Ini memaksa mereka sampai tetaplah keraguan mereka terhadap yang mereka klaim. Perintah \"fatamannau\" dipakai untuk melemahkan, kinayah dari mendustakan, seperti \"qul fa'tu bit-taurati fatluha in kuntum shadiqin\" (Ali 'Imran ayat 93). Hubungan antara syarat dan jawabnya: kematian ialah kembalinya manusia dengan ruhnya menuju kehidupan abadi yang tampak padanya tanda-tanda rida Allah atau murka-Nya kepada hamba agar Dia membalasnya sesuai perbuatannya. Hasil dari syarat ini ialah mereka seperti seluruh manusia dalam dua kehidupan, dunia dan akhirat, serta bekas-bekasnya dan perbedaan keadaan penghuninya, maka diketahui mereka bukan lebih utama dari manusia. Itu yang ditunjukkan \"qul falima yu'adzdzibukum bidzunubikum bal antum basyarun mimman khalaq\" (Al-Ma'idah ayat 18) ⚠️ *(analisis beliau; ayat sebagaimana beliau kutip; gambaran akhirat penuturan tafsir; saya relay saja)*."
+},
+{
+"t": "p",
+"x": "**Dengan larangan mengharap mati.** Dengan penjelasan ini hilang benturan yang mungkin tampak bagi pembaca antara ayat ini dan larangan berharap mati dalam khabar-khabar sahih, dan antara ayat ini dan yang diriwayatkan bahwa Nabi ﷺ bersabda \"siapa yang suka bertemu Allah, Allah suka bertemu dengannya, dan siapa yang benci bertemu Allah, Allah benci bertemu dengannya\", lalu 'Aisyah berkata \"kami benci kematian\", maka beliau menjawab bukan itu maksudnya. Juga yang diriwayatkan bahwa malaikat maut diutus kepada Musa, lalu ketika datang Musa menamparnya, ia kembali kepada Rabbnya dan berkata Engkau mengutusku kepada hamba yang tak menginginkan kematian, sampai ucapan Musa \"sekarang\". Keadaan kaum mukmin ialah berada di antara harap dan takut kepada Allah dan tak mengira keberuntungan terjamin bagi mereka seperti dikira orang Yahudi. Apa yang dikandung ayat ini hikayat keadaan orang Yahudi yang ada saat itu, yang umumnya dikuasai angan dan tertipu setelah ulama mereka punah, sehingga ia hikayat dari kumpulan kaum, sedangkan khabar-khabar yang beliau bawa menggambarkan keadaan tertentu dan orang-orang tertentu ⚠️ *(hadits 'Aisyah dan hadits malaikat maut serta Musa hanya dirujuk lewat beliau; belum saya cek; saya tak menilai derajatnya; penilaian beliau tentang keadaan orang Yahudi saat itu hanya dirujuk lewat beliau; saya tak menilai keimanan atau akhlak siapa pun hari ini; konteks sejarah, bukan seruan kebencian)*."
+},
+{
+"t": "p",
+"x": "**Menyelaraskan dengan larangan itu.** Lanjutan keterangan beliau: karena itu tak ada pertentangan di tengah perbedaan keadaan dan zaman. Seandainya seseorang yakin akan disegerakan ke kenikmatan, ia akan berharap mati, kecuali bila hidupnya demi menegakkan agama seperti hidup para nabi. Menurut yang pertama, dibawa keadaan 'Umair bin Al-Humam dan keadaan Ja'far bin Abi Thalib pada hari Mu'tah ketika menerobos barisan musyrik, serta ucapan 'Abdullah bin Rawahah yang telah lalu di Surah Al-Baqarah, karena syahid terjamin balasan terbaik dan ampunan sempurna; bait-bait itu tak saya salin. Menurut yang kedua, dibawa sabda Nabi ﷺ kepada 'Aisyah dalam penafsiran \"man ahabba liqa'allahi ahabballahu liqa'ah\": bahwa mukmin bila kematian menghampirinya diberi kabar gembira rida Allah, maka tak ada yang lebih ia cintai daripada yang ada di hadapannya, sehingga ia mencintai pertemuan dengan Allah; demikian pula ucapan Musa ﵇ kepada malaikat maut \"fal-an\" ⚠️ *(kisah 'Umair, Ja'far, dan Ibnu Rawahah, penafsiran hadits, dan hadits Musa hanya dirujuk lewat beliau; belum saya cek; syair tak saya salin; saya tak menilai derajatnya; bukan fatwa tentang berharap mati)*."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 7 — \"Wa la yatamannawnahu abadan bima qaddamat aidihim\": mereka tak akan berharap mati",
+"ref": "Al-Jumu'ah (page_id 9823–9824) · At-Tahrir wa at-Tanwir",
+"ayat": [
+"وَلَا يَتَمَنَّوْنَهُ أَبَدًا بِمَا قَدَّمَتْ أَيْدِيهِمْ وَاللَّهُ عَلِيمٌ بِالظَّالِمِينَ (7)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Kalimat sela dan tujuannya.** Menurut Ibnu Asyur, ini i'tiradh di antara dua kalimat ucapan, bermaksud menantang mereka untuk menegakkan hujjah atas mereka bahwa mereka bukan wali Allah. Maksudnya bukan memberi uzur bagi mereka karena tak berharap mati, melainkan menambah terungkapnya batilnya ucapan mereka \"nahnu abna'ullahi wa ahibba'uh\" (Al-Ma'idah ayat 18) dan menetapkan bahwa mereka ragu akan itu, sebagaimana ditunjukkan istidlal Al-Qur'an atas mereka bahwa mereka yakin Allah mengazab mereka karena dosa mereka dalam \"fa lima yu'adzdzibukum bidzunubikum\", yang telah lalu di Surah Al-Ma'idah ⚠️ *(analisis beliau; ayat sebagaimana beliau kutip; saya relay saja; saya tak menilai keimanan atau akhlak siapa pun hari ini)*."
+},
+{
+"t": "p",
+"x": "**\"Bima qaddamat aidihim\".** Huruf \"ba'\" sababiyyah terkait pada kata kerja \"yatamannawnahu\" yang dinafikan, maka \"ma qaddamat aidihim\" sebab tak adanya harapan mati mereka: ia menimbulkan rasa takut dalam jiwa mereka dari yang telah dikerjakan tangan mereka, menjadi sebab mereka berpaling dari berharap mati karena hujjah telah mendahului mereka. \"Ma\" maushul dan 'a'id shilah dibuang, dan membuangnya umum dalam yang semisal. \"Al-aidi\" majaz untuk mencari amal karena tangan umumnya menyertai usaha. Yang dimaksud \"ma qaddamat aidihim\" ialah keburukan dan maksiat mereka menurut petunjuk konteks. Ayat serupa telah dibahas di Surah Al-Baqarah, dan yang beliau sebut di sini lebih sempurna daripada yang di sana, maka keduanya dihimpun. \"At-taqdim\" asalnya menjadikan sesuatu di depan, yakni mendahului yang lain di tempat yang akan dimasuki yang lain; di sini dipinjam untuk amal yang telah lalu, dengan menyerupakannya dengan sesuatu yang didahului seseorang ke suatu tempat sebelum ia sampai ⚠️ *(analisis beliau; saya relay saja; bukan seruan kebencian)*."
+},
+{
+"t": "p",
+"x": "**\"Wallahu 'alimun bizh-zhalimin\".** Maksudnya Allah mengetahui keadaan mereka dan keadaan orang-orang semisal mereka dari kalangan zalim, sehingga lafaz \"azh-zhalimin\" mencakup orang Yahudi, karena mereka termasuk orang zalim, dan makna kezaliman mereka telah disebut pada ayat sebelumnya. Al-Qur'an menyifati orang Yahudi sebagai zalim dalam banyak ayat, dan telah dibahas pada \"wa man azhlamu mimman katama syahadatan 'indahu minallah\" (Al-Baqarah ayat 140). Maksudnya, keengganan mereka berharap mati karena di jiwa mereka ada takut akan hukuman atas yang mereka kerjakan di dunia. Maka ilmu Allah tentang keadaan mereka dijadikan kinayah dari tak lolosnya mereka dari balasan, dan di dalamnya ada ancaman bagi mereka ⚠️ *(analisis beliau; ayat sebagaimana beliau kutip; ancaman penuturan tafsir; saya relay saja; saya tak menilai keimanan atau akhlak siapa pun)*."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 8 — \"Qul innal-mautal-ladzi tafirrun minhu fa innahu mulaqikum\": kematian yang kalian hindari pasti menemui kalian",
+"ref": "Al-Jumu'ah (page_id 9824–9825) · At-Tahrir wa at-Tanwir",
+"ayat": [
 "قُلْ إِنَّ الْمَوْتَ الَّذِي تَفِرُّونَ مِنْهُ فَإِنَّهُ مُلَاقِيكُمْ ثُمَّ تُرَدُّونَ إِلَى عَالِمِ الْغَيْبِ وَالشَّهَادَةِ فَيُنَبِّئُكُمْ بِمَا كُنْتُمْ تَعْمَلُونَ (8)"
 ],
 "blocks": [
 {
 "t": "p",
-"x": "**Ayat 6.** Ibnu Asyur: setelah perumpamaan kebodohan mereka tentang Taurat, disebut klaim yang lahir dari kebodohan itu untuk membatalkan kebanggaan palsu, yaitu bahwa mereka wali Allah dan manusia lain tidak; dan ini salah satu dasar mereka memandang urusan mereka lebih utama, termasuk kebanggaan dengan Sabtu. Mereka marah ketika Allah menjadikan Jumat bagi muslim (nukilan *Al-Kasysyaf*). Perintah *qul* untuk perhatian. *Alladzina hadu* ialah yang menjadi Yahudi; Ibnu Asyur juga menyebut kemungkinan *hadu* berarti bertobat (seperti ucapan Musa \"inna hudna ilayk\", Al-A'raf 156), dan di sini dipakai sebagai gelar dengan nada ejekan, bukan pujian."
+"x": "**Ancaman yang diterangkan.** Menurut Ibnu Asyur, ayat ini penjelasan terang tentang yang dituntut tadzyil berupa ancaman dan tak lolosnya dari balasan atas amal mereka walau jauh jarak terjadinya, karena lamanya waktu tak mempengaruhi ilmu Allah dengan lupa, sebab Dia \"'alimul-ghaibi wasy-syahadah\". Kedudukan kalimat ini badal isytimal dari \"fatamannawul-mauta in kuntum shadiqin\" (ayat 6), dan pengulangan kata kerja \"qul\" termasuk mengulang 'amil pada yang diganti, seperti \"takunu lana 'idan li awwalina wa akhirina\" di Surah Al-Ma'idah (ayat 114) ⚠️ *(analisis beliau; ayat sebagaimana beliau kutip; gambaran akhirat penuturan tafsir; saya relay saja)*."
 },
 {
 "t": "p",
-"x": "Dipakai *in* syarthiyyah yang asalnya tak memastikan terjadinya syarat, padahal syaratnya pasti terjadi karena klaim itu masyhur dan dikisahkan Al-Qur'an (Al-Ma'idah 18); itu untuk menunjukkan bahwa klaim batil itu diperlakukan seolah sekadar pengandaian, dan menimbulkan celaan secara kinayah. Perintah \"fatamannau al-mawt\" adalah ta'jiz (membuat tak mampu), kinayah dari pendustaan. Keterkaitan syarat dan jawab: kematian adalah kembalinya manusia dengan ruhnya ke kehidupan abadi yang tampak padanya ridha atau murka Allah; maka mereka akan sama dengan manusia lain di dua kehidupan, sehingga tak lebih utama dari siapa pun (rujuk Al-Ma'idah 18)."
+"x": "**\"Alladzi tafirrun minhu\" dan fa'.** Kematian disifati dengan \"alladzi tafirrun minhu\" untuk mengingatkan bahwa kegelisahan mereka dari kematian keliru, seperti ucapan 'Alqamah; baitnya tak saya salin. \"Al-firar\" dipakai untuk sangat berhati-hati secara isti'arah. Khabar \"inna\" disertai fa' pada \"fa innahu mulaqikum\" karena isim \"inna\" disifati dengan isim maushul, dan maushul sering diperlakukan seperti syarat, maka isim \"inna\" yang disifati dengan maushul diperlakukan seperti sifatnya. Pengulangan \"inna\" yang pertama untuk menambah penegasan, seperti ucapan Jarir; baitnya tak saya salin, dan telah dibahas pada \"innalladzina amanu wa 'amilush-shalihati inna la nudhi'u ajra man ahsana 'amala\" di Surah Al-Kahfi (ayat 30) dan juga di Surah Al-Hajj ⚠️ *(analisis nahwu beliau; penisbatan syair kepada 'Alqamah dan Jarir hanya dirujuk lewat beliau; syair tak saya salin; saya relay saja)*."
 },
 {
 "t": "p",
-"x": "**Menjawab kemusykilan.** Ibnu Asyur menyebut ayat ini bisa tampak bertentangan dengan larangan mengharap mati dan sabda \"siapa mencintai pertemuan dengan Allah, Allah mencintai pertemuan dengannya\" (jawaban Nabi ﷺ kepada Aisyah) dan kisah malaikat maut dan Musa (\"fal-ana\") (⚠️ semua hadits ditandai). Jawabannya: ayat ini menceritakan keadaan kaum tertentu yang dikuasai khayalan dan kesombongan sepeninggal ulama mereka; sedangkan hadits-hadits itu menggambarkan keadaan dan orang tertentu. Orang beriman berada di antara harap dan takut dan tidak menyangka keselamatan terjamin. Bila seseorang yakin segera memperoleh nikmat, ia akan mengharap mati kecuali bila hidupnya demi menegakkan agama seperti para nabi. Dengan itu Ibnu Asyur memahami keadaan Umair bin Al-Humam, Ja'far bin Abi Thalib di Mu'tah, dan Abdullah bin Rawahah (⚠️ syair dan peristiwanya hanya ditandai), karena syahid terjamin balasannya. Adapun sabda Nabi kepada Aisyah dipahami bahwa saat ajal mukmin diberi kabar ridha Allah."
-},
-{
-"t": "p",
-"x": "**Ayat 7.** Kalimat sisipan di antara dua *qul*: tantangan untuk menegakkan hujjah bahwa mereka bukan wali Allah; bukan alasan bagi mereka, melainkan pengungkapan batilnya klaim \"kami anak Allah dan kekasih-Nya\" dan bahwa mereka ragu. Huruf *ba* pada \"bima qaddamat aydihim\" bermakna sebab: apa yang mereka siapkan sebelumnya (dosa dan maksiat, berdasarkan konteks) menanamkan rasa takut sehingga mereka tak mengharap mati. *Al-aydi* majaz bagi usaha; *taqdim* diperumpamakan dengan sesuatu yang didahulukan seseorang ke suatu tempat. \"Allah Maha Mengetahui orang zalim\" mengandung ancaman: tak ada yang lolos dari balasan."
-},
-{
-"t": "p",
-"x": "**Ayat 8.** Penjelasan terus terang atas ancaman: tak ada yang lepas dari balasan walau lama waktunya, karena Allah mengetahui yang gaib dan nyata. Ia kedudukan *badal isytimal* dari \"fatamannau al-mawt\"; pengulangan *qul* seperti Al-Ma'idah 114. Sifat \"yang kalian lari darinya\" menandakan kecemasan mereka dari mati adalah kekeliruan; *firar* di sini isti'arah bagi sangat waspada. Khabar *inna* disertai fa' karena isimnya disifati dengan isim mawshul yang diperlakukan seperti syarat; pengulangan *inna* untuk penekanan, seperti syair Jarir. Memberitakan apa yang mereka kerjakan adalah kinayah dari hisab dan merupakan sindiran ancaman."
+"x": "**\"Fa yunabbi'ukum\".** \"Al-inba'\" dengan apa yang mereka kerjakan kinayah dari perhitungan atasnya, dan itu sindiran yang berisi ancaman ⚠️ *(analisis beliau; gambaran akhirat penuturan tafsir; saya relay saja)*."
 }
 ],
-"notes": [
-"⚠️ Hadits larangan mengharap mati, 'siapa mencintai pertemuan dengan Allah', kisah Musa dan malaikat maut, dan peristiwa Umair, Ja'far, Ibnu Rawahah hanya ditandai; saya tidak menilai atau memeriksanya.",
-"Cara Ibnu Asyur memadukan ayat dengan hadits adalah ijtihadnya.",
-"Perkataan ini tentang Yahudi pada masa turun ayat; tidak untuk digeneralisasi."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Ayat 9–10 (bagian 1) — Hukum seruan Jumat: sejarah, hari Jumat, dan hakikat shalat Jumat",
-"ref": "Al-Jumu'ah: 9–10 · hlm. 219–223 (page_id 9825–9829)",
+"title": "Ayat 9–10 — \"Ya ayyuhalladzina amanu idza nudiya lish-shalati min yaumil-jumu'ah\": seruan shalat Jumu'at",
+"ref": "Al-Jumu'ah (page_id 9825–9827) · At-Tahrir wa at-Tanwir",
 "ayat": [
 "يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا نُودِيَ لِلصَّلَاةِ مِنْ يَوْمِ الْجُمُعَةِ فَاسْعَوْا إِلَى ذِكْرِ اللَّهِ وَذَرُوا الْبَيْعَ ذَلِكُمْ خَيْرٌ لَكُمْ إِنْ كُنْتُمْ تَعْلَمُونَ (9)",
 "فَإِذَا قُضِيَتِ الصَّلَاةُ فَانْتَشِرُوا فِي الْأَرْضِ وَابْتَغُوا مِنْ فَضْلِ اللَّهِ وَاذْكُرُوا اللَّهَ كَثِيرًا لَعَلَّكُمْ تُفْلِحُونَ (10)"
@@ -250,103 +329,121 @@
 "blocks": [
 {
 "t": "p",
-"x": "Ibnu Asyur: ayat-ayat ini maksud sebenarnya surah; sebelumnya mukadimah. Ia menautkannya dengan nukilan *Al-Kasysyaf* bahwa Yahudi membanggakan Sabtu lalu Allah mensyariatkan Jumat. *Lam* pada \"lish-shalah\" ialah lam ta'lil: seseorang menyeru demi shalat dari hari Jumat, sehingga seruan itu adalah adzan. *Al-Jumu'ah* dengan dhammah dua kali adalah bahasa jumhur Arab Hijaz; Bani Uqail membaca dengan sukun mim. *Ash-shalah* ma'rifat 'ahd: shalat khusus Jumat."
+"x": "**Inti surah.** Menurut Ibnu Asyur, ayat-ayat ini maksud surah, dan yang sebelumnya pendahuluan dan pengantar baginya. Telah disebut yang dihikayatkan Al-Kasysyaf bahwa orang Yahudi berbangga atas kaum muslimin dengan Sabtu, maka Allah mensyariatkan Jumu'ah bagi kaum muslimin; itulah wajah hubungan ayat ini dengan empat ayat sebelumnya, yang menjadi pengantar dan pendahuluan baginya. Lam pada \"lish-shalah\" lam ta'lil, yakni penyeru menyeru demi shalat dari hari Jumu'ah, sehingga diketahui bahwa seruan di sini adalah adzan shalat ⚠️ *(analisis beliau; nukilan Al-Kasysyaf hanya dirujuk lewat beliau; belum saya cek; saya relay saja; bukan fatwa)*."
 },
 {
 "t": "p",
-"x": "Ibnu Asyur menyatakan shalat Jumat ditetapkan secara syariat dengan tawatur, lalu diperkuat ayat ini, sehingga dalil wajibnya di Al-Qur'an, sunnah mutawatir, dan ijma' umat. Disyariatkan sejak hari-hari awal hijrah. Ia menukil dari Ibnu Sirin bahwa Anshar berjumpa sebelum Nabi tiba dan sepakat membuat hari sendiri (Yahudi punya Sabtu, Nasrani Ahad), dinamai hari *'Arubah*, lalu As'ad bin Zurarah memimpin mereka dua rakaat; dan dari Az-Zuhri via Al-Baihaqi bahwa Mush'ab bin Umair yang pertama menjadi imam Jumat di Madinah (⚠️ riwayat ditandai). Ibnu Asyur menyimpulkan Nabi ﷺ mengetahuinya, dan syariat Jumat jawaban atas keinginan kaum muslim seperti keinginan beliau akan kiblat (Al-Baqarah 144)."
+"x": "**Bacaan \"Al-Jumu'ah\" dan shalatnya.** \"Al-Jumu'ah\" dengan dhammah pada jim dan mim adalah bahasa jumhur Arab dan bahasa penduduk Hijaz, sedangkan Bani 'Uqail membaca mim dengan sukun. Ta'rif pada \"ash-shalah\" ta'rif 'ahd, yaitu shalat yang dikenal khusus bagi hari Jumu'ah. Beliau menyatakan itu telah tetap secara syariat dengan tawatur, lalu dikuatkan oleh ayat ini, sehingga dalil kewajibannya ada dalam Al-Kitab, Sunnah mutawatirah, dan ijma' umat ⚠️ *(penilaian tentang dalil kewajiban penuturan beliau; saya relay saja; bukan fatwa)*."
 },
 {
 "t": "p",
-"x": "**Jumat pertama Nabi ﷺ.** Menurut ahli sirah, pada hari kelima hijrah: beliau tiba di Madinah hari Senin 12 Rabiul Awal, tinggal di Quba', lalu keluar hari Jumat; waktu Jumat tiba di lembah Bani Salim bin Auf, dan beliau menjumatkan mereka di masjid itu serta berkhutbah, khutbah pertama beliau di Madinah yang panjang dan teksnya disebut Al-Qurthubi (⚠️ riwayat sirah ditandai). Jumat berikutnya di masjid beliau. Jumat pertama di masjid selain Madinah ialah di Juwatsa, Bahrain; dan penduduknya teguh pada Islam ketika bangsa Arab murtad."
+"x": "**Sejarah awal Jumu'ah.** Shalat Jumu'ah disyariatkan sejak hari-hari awal hijrah. Beliau menukil dari Ibnu Sirin bahwa kaum Anshar menyelenggarakan Jumu'ah sebelum Nabi ﷺ tiba di Madinah. Mereka berkata orang Yahudi punya hari berkumpul dan orang Nasrani punya hari serupa, maka ayo berkumpul agar kita punya hari untuk berdzikir dan shalat; mereka berkata orang Yahudi punya Sabtu dan Nasrani Ahad, maka jadikan hari 'Arubah. Mereka berkumpul pada As'ad bin Zurarah yang mengimami mereka dua rakaat dan mengingatkan mereka. Al-Baihaqi meriwayatkan dari Az-Zuhri bahwa Mush'ab bin 'Umair orang pertama yang menyelenggarakan Jumu'ah di Madinah sebelum Rasulullah ﷺ tiba. Beliau menilai mestilah Nabi mengetahuinya, dan barangkali sampai kepada mereka dari Nabi hadits keutamaan hari Jumu'ah dan bahwa itu hari kaum muslimin. Maka disyariatkannya shalat Jumu'ah adalah pengabulan Allah atas keinginan kaum muslimin, seperti pengabulan-Nya atas keinginan Nabi ﷺ menghadap Ka'bah dalam \"qad nara taqallaba wajhika fis-sama'\" (Al-Baqarah ayat 144) ⚠️ *(riwayat Ibnu Sirin dan Al-Baihaqi, nama-nama tokoh, dan kisah itu hanya dirujuk lewat beliau; belum saya cek; saya tak menilai derajatnya; ayat sebagaimana beliau kutip)*."
 },
 {
 "t": "p",
-"x": "**Nama hari.** Hari ketujuh dalam Islam, dahulu bernama *'Arubah* (menurut As-Suhaili artinya istirahat; Ibnu Asyur menyebut itu diriwayatkan dari Tsa'lab). Ia menyebut nama-nama hari Arab kuno (awwal, ahwan, jubar, dubar, mu'nis, 'arubah, syiyar) lalu nama baru; nama Sabtu bermakna memotong (berhenti kerja). Dinukil dari As-Suhaili bahwa yang pertama menyebut 'Arubah sebagai Jumat ialah Ka'b bin Luay, sedangkan pendapat lain: baru dinamai sejak Islam. (Semua nukilan sejarah penamaan hanya penuturan.)"
+"x": "**Jumu'ah pertama yang Nabi laksanakan.** Menurut ahli sirah, itu pada hari kelima hijrah, karena Rasulullah tiba di Madinah pada hari Senin dua belas malam berlalu dari Rabi'ul Awwal, tinggal di Quba', lalu keluar pada hari Jumu'at menuju Madinah, dan waktu Jumu'ah menjumpai beliau di lembah milik Bani Salim bin 'Auf yang di sana ada masjid mereka. Beliau mengimami mereka di masjid itu dan menyampaikan khutbah pertama beliau di Madinah, yang panjang, dan Al-Qurthubi menyebut teksnya dalam tafsirnya. Ucapan mereka \"waktu Jumu'ah menjumpai beliau\" menunjukkan shalat Jumu'ah sudah disyariatkan saat itu dan Nabi berniat melaksanakannya di Madinah tetapi waktunya sempit, lalu beliau menunaikannya di masjid Bani Salim. Pekan berikutnya beliau shalat Jumu'ah di masjid beliau di Madinah, dan Jumu'ah Masjid Nabawi adalah yang kedua menurut khabar-khabar sahih ⚠️ *(sejarah dan hitungan hari hanya dirujuk lewat beliau dan ahli sirah; belum saya cek; saya tak menilai derajatnya)*."
 },
 {
 "t": "p",
-"x": "Ia mengutip Al-Qaffal: Allah menjadikan hari itu hari syukur dan pengagungan nikmat, sehingga perlu berkumpul, khutbah, dan shalat di tengah siang di satu masjid. Dalam sabda \"kita yang terakhir (di dunia) yang pertama di hari kiamat ... Yahudi besok, Nasrani lusa\" (⚠️ hadits ditandai), Ibnu Asyur menyebut isyarat pada penggantian Sabtu dengan Ahad oleh Nasrani setelah Al-Masih atas perintah Konstantin tahun 321 M (penuturan Ibnu Asyur; tidak saya periksa)."
+"x": "**Jumu'ah di luar Madinah.** Jumu'ah pertama yang diselenggarakan di salah satu masjid negeri-negeri Islam sesudah Madinah ada di masjid Jawatsa di negeri Bahrain, yang kota Al-Khath, desa milik 'Abdul Qais. Ketika bangsa Arab murtad sepeninggal Nabi ﷺ, penduduk Jawatsa tetap di atas Islam ⚠️ *(keterangan sejarah hanya dirujuk lewat beliau; belum saya cek; diperselisihkan, saya relay saja)*."
+},
+{
+"t": "p",
+"x": "**Hari Jumu'at dan nama hari.** Telah tetap bahwa hari Jumu'at hari ketujuh dalam pekan menurut Islam, dan itulah yang di Jahiliyyah disebut 'Arubah. Sebagian imam berkata lam tak masuk padanya. As-Suhaili berkata makna 'Arubah ialah istirahat menurut yang sampai kepadanya dari sebagian ulama, dan beliau menyebut itu diriwayatkan dari Tsa'lab. Hari itu sebelum Sabtu. Sabtu hari raya pekanan menurut orang Yahudi dan hari terakhir pekan; istirahat dari pekerjaan diwajibkan atas mereka pada hari itu dengan nash Taurat, sehingga mereka memulai hitungan hari dari Ahad yang mengikuti Sabtu. Orang Arab mengikuti mereka karena sebab yang tak diketahui, maka orang Arab dahulu menyebut Ahad \"awwal\". Beliau menyebut nama-nama hari pekan menurut orang Arab kuno: awwal, ahwan, jubar, dubar, mu'nis, 'arubah, dan syiyar; lalu mereka membuat nama-nama baru: Al-Ahad, Al-Itsnain, Ats-Tsulatsa', Al-Arba'a', Al-Khamis, 'Arubah atau Al-Jumu'ah menurut sebagian orang, dan As-Sabt. Asal \"as-sabt\" ialah memotong; dinamai demikian oleh Bani Israil karena mereka memotong pekerjaan di dalamnya, dan nama itu menyebar di kalangan Arab. Empat hari sesudahnya diberi nama dari kata bilangan menurut urutannya, dan beliau menyebut Taurat tak menyebut nama-nama hari ⚠️ *(keterangan nama hari, hitungan Arab kuno, dan penjelasan tentang Taurat hanya dirujuk lewat beliau; belum saya cek; diperselisihkan, saya relay saja; saya tak menilai keimanan siapa pun)*."
+},
+{
+"t": "p",
+"x": "**Lanjutan nama hari.** Beliau menukil As-Suhaili bahwa Taurat menamai hari itu \"sabt\", dan menurut satu pendapat orang pertama yang menamai hari 'Arubah dengan \"Al-Jumu'ah\" ialah Ka'b bin Lu'ay kakek Qushayy, dan Quraisy berkumpul di sisi Ka'b pada hari itu; menurut pendapat sebagian lain, hari 'Arubah baru dinamai Al-Jumu'ah sejak Islam datang ⚠️ *(keterangan As-Suhaili dan kisah Ka'b bin Lu'ay hanya dirujuk lewat beliau; belum saya cek; diperselisihkan, saya relay saja)*."
+},
+{
+"t": "p",
+"x": "**Hikmah hari Jumu'at.** Allah menjadikan hari Jumu'at bagi kaum muslimin sebagai hari raya pekanan, lalu mensyariatkan berkumpulnya penduduk negeri di masjid dan mendengar khutbah agar mereka diajari yang penting bagi tegaknya urusan agama dan perbaikan mereka. Beliau menukil Al-Qaffal: karena Allah menjadikan manusia paling mulia di alam bawah, Dia tak menyembunyikan besarnya karunia dan tingginya kedudukan pemberian-Nya kepada mereka, maka Dia memerintahkan mereka bersyukur atas kemuliaan ini pada satu hari dari tujuh hari agar berkumpulnya mereka di hari itu mengingatkan besarnya nikmat Allah atas mereka. Setiap pemeluk agama yang dikenal punya hari yang diagungkan dalam sepekan: Sabtu bagi Yahudi, Ahad bagi Nasrani, dan Jumu'at bagi kaum muslimin. Beliau menyebut sabda Nabi ﷺ \"kita yang terakhir, yang terdahulu pada hari kiamat; hanya saja mereka diberi Kitab sebelum kita, lalu inilah hari yang mereka perselisihkan, maka Allah menunjuki kita kepadanya, sehingga manusia mengikuti kita di dalamnya: Yahudi esok dan Nasrani lusa\" ⚠️ *(ucapan Al-Qaffal dan hadits hanya dirujuk lewat beliau; belum saya cek; saya tak menilai derajatnya; saya tak menilai keimanan siapa pun)*."
+},
+{
+"t": "p",
+"x": "**Mengapa berjamaah, berkhutbah, dan di tengah hari.** Ketika hari Jumu'at dijadikan hari syukur dan pengagungan nikmat, diperlukan perkumpulan yang membuatnya dikenal, maka dikumpulkan jamaah; diperlukan khutbah untuk mengingatkan nikmat dan mendorong agar langgeng. Karena inti pengagungan ada pada shalat, shalat hari ini dijadikan di tengah hari agar perkumpulan sempurna, dan shalat ini tak boleh kecuali di satu masjid agar paling mendorong berkumpul. Itu ucapan Al-Qaffal. Beliau menjelaskan sabda \"dan Nasrani lusa\" sebagai isyarat pada yang dikerjakan orang Nasrani sesudah Al-Masih dan para hawariyyin, yaitu mengganti Sabtu dengan Ahad karena mereka mengira Isa bangkit dari kuburnya pada hari Ahad, atas perintah Konstantin penguasa Romawi pada tahun 321 M, dan itu menjadi agama bagi mereka atas perintah pendeta mereka ⚠️ *(tahun dan kisah Konstantin hanya dirujuk lewat beliau; belum saya cek; diperselisihkan, saya relay saja; saya tak menilai keimanan siapa pun)*."
+},
+{
+"t": "p",
+"x": "**Jumu'ah dan Zhuhur (bukan fatwa).** Shalat Jumu'ah ialah shalat Zhuhur hari Jumu'at dan bukan shalat tambahan di atas lima shalat; dari Zhuhur digugurkan dua rakaat karena dua khutbah. Diriwayatkan dari Umar bin Al-Khaththab bahwa Jumu'ah diqashar karena khutbah, dan sumbernya menurut catatan kaki pentahqiq Al-Jashshash dalam Ahkam Al-Qur'an. Beliau menduga itu keringanan bagi manusia karena diwajibkan dua khutbah bersama shalat, sehingga tiap khutbah semacam satu rakaat, dan itulah sebab duduk di antara dua khutbah sebagai isyarat keduanya mengganti dua rakaat, maka duduk itu ringan. Namun dua khutbah tak diberi hukum dua rakaat, sehingga tak merugikan bila satu atau keduanya terlewat, dan makmum masbuq tak wajib menggantinya, dan tak ada sujud karena kekurangannya menurut jumhur fuqaha negeri. Diriwayatkan dari 'Atha', Mujahid, dan Thawus bahwa yang terlewat khutbah shalat empat rakaat Zhuhur; dan dari 'Atha' bahwa yang mendapat satu rakaat Jumu'ah menambahkan tiga rakaat, maksudnya bila terlewat khutbah dan satu rakaat ⚠️ *(riwayat Umar, 'Atha', Mujahid, Thawus dan penukilan jumhur hanya dirujuk lewat beliau; belum saya cek; diperselisihkan; saya relay saja; ini bukan fatwa)*."
+},
+{
+"t": "p",
+"x": "**Bacaan keras dan tak ditambah Zhuhur (bukan fatwa).** Bacaan dalam shalat ini dikeraskan padahal shalat siang umumnya pelan, demi memperdengarkan surah-surah Al-Qur'an kepada manusia seperti diperdengarkan khutbah, sehingga ia shalat bimbingan bagi penduduk negeri sekali dalam sepekan. Ijma' menyatakan Jumu'ah menggantikan Zhuhur pada hari Jumu'at, sehingga yang melaksanakannya tak shalat Zhuhur bersamanya; adapun yang tak melaksanakannya karena uzur atau lainnya wajib shalat Zhuhur. Beliau menyebut melihat di Masjid Jami' Umawi di Damaskus seorang imam berdiri memimpin jamaah shalat Zhuhur setelah selesai Jumu'ah, dan beliau menilai itu bid'ah ⚠️ *(penilaian bid'ah dan kesaksian itu pandangan beliau; bukan fatwa; saya relay saja)*."
+},
+{
+"t": "p",
+"x": "**Perbedaan imam tentang fardu asal (bukan fatwa).** Para imam hanya berbeda pada fardu asal di waktu Zhuhur hari Jumu'at. Malik, Asy-Syafi'i dalam akhir dua ucapannya, Ahmad, dan Zufar dari sahabat Abu Hanifah berkata fardu waktu zawal pada hari Jumu'at ialah shalat Jumu'ah, dan Zhuhur hari itu hanya pengganti bagi yang tak melaksanakan Jumu'ah karena uzur dan sejenisnya. Abu Hanifah, Asy-Syafi'i dalam awal dua ucapannya (yang ditarik), serta Abu Yusuf dan Muhammad dalam satu riwayat berkata fardu asal ialah Zhuhur dan Jumu'ah penggantinya, dan itu yang dibenarkan fuqaha Hanafiyyah. Muhammad dalam riwayat lain berkata fardunya salah satu dari dua shalat tanpa penentuan, dan penentuan diserahkan kepada mukallaf, sehingga menyerupai wajib mukhayyar, dengan catatan orang yang meninggalkan Jumu'ah tanpa uzur berdosa. Beliau menyebut faidah perbedaan tampak pada orang merdeka yang mukim dan shalat Zhuhur di awal waktu: menurut Abu Hanifah dan murid-muridnya ia mendapat Zhuhur secara mutlak, dan Zhuhurnya batal begitu ia berjalan menurut Abu Hanifah, sedangkan menurut kedua muridnya batal hanya bila ia mendapat Jumu'ah; menurut Malik dan Asy-Syafi'i tak boleh shalat Zhuhur pada hari Jumu'at, mendapat Jumu'ah atau tidak, keluar atau tidak ⚠️ *(seluruh nisbat pendapat para imam hanya dirujuk lewat beliau; belum saya cek; diperselisihkan; ini bukan fatwa dan bukan penentuan mazhab; saya relay saja)*."
+},
+{
+"t": "p",
+"x": "**Adzan hari Jumu'at (bukan fatwa).** Seruan untuk shalat ialah adzan yang dikenal, yaitu adzan Zhuhur. Beliau menyebut riwayat dalam Ash-Shahih dari As-Sa'ib bin Yazid: seruan hari Jumu'at dahulu dilakukan ketika imam duduk di atas mimbar pada masa Nabi ﷺ, Abu Bakar, dan Umar; ketika masa Utsman dan manusia banyak di Madinah, ia menambah adzan di Az-Zaura' (tempat di pasar Madinah). Dalam sebagian riwayat disebut adzan kedua, maksudnya adzan yang mengulang adzan pokok, sehingga kedua dalam pensyariatan, bukan diadzankan sesudah selesai adzan ketika imam duduk di mimbar, yaitu di pintu masjid karena saat itu belum ada menara. Dalam sebagian riwayat disebut seruan ketiga, maksudnya ketiga bila ditambah adzan pertama; bukan berarti manusia mengumandangkan dua adzan di masjid. Utsman menambahkannya agar yang di pinggiran Madinah mendengar seruan, dan kadang disebut adzan pertama. Yang tampak dari penelitian riwayat, adzan kedua dikumandangkan seusai adzan pertama karena maksudnya hadirnya manusia untuk shalat dalam satu waktu. Beliau menukil Ibnu Al-'Arabi dalam Al-'Aridhah: ketika manusia banyak di masa Utsman, ia menambah seruan di Az-Zaura' agar manusia merasakan waktu lalu menuju Jumu'ah; kemudian Utsman keluar dan ketika duduk di mimbar dikumandangkan adzan kedua yang dahulu pertama pada masa Rasulullah, lalu ia berkhutbah, lalu dikumandangkan yang ketiga, maksudnya iqamah ⚠️ *(riwayat As-Sa'ib bin Yazid, nukilan Ibnu Al-'Arabi, dan penjelasan beliau hanya dirujuk lewat beliau; belum saya cek; saya tak menilai derajatnya; ini bukan fatwa; saya relay saja)*."
+},
+{
+"t": "p",
+"x": "**Anggapan tiga adzan, dan Bani Umayyah (bukan fatwa).** Dalam Al-Ahkam, Ibnu Al-'Arabi, sebagaimana beliau nukil, menyatakan hadits menyebutnya ketiga karena menambah pada iqamah, sehingga ia ketiga bagi iqamah, dan iqamah dinamai adzan secara musyakalah atau karena ia pemberitahuan masuk shalat, seperti sabda Nabi \"antara setiap dua adzan ada shalat bagi yang mau\", maksudnya antara adzan dan iqamah; lalu orang mengira itu adzan pokok sehingga menjadikan adzan tiga, itu kekeliruan, lalu menghimpunnya dalam satu waktu, kekeliruan di atas kekeliruan. Beliau menyatakan banyak penduduk negeri mengira adzan Jumu'ah tiga kali sehingga di masjid-masjid Tunis mereka mengumandangkan tiga adzan, dan beliau menilai itu bid'ah. Beliau menukil dari Ibnu Al-'Arabi bahwa di Maghrib tiga muadzin mengumandangkannya karena ketidaktahuan para mufti. Dalam Ar-Risalah, kata beliau, tertulis bahwa adzan kedua ini diadakan Bani Umayyah; beliau menilai penyebutannya \"kedua\" itulah yang tepat, tetapi menisbatkannya kepada Bani Umayyah karena tak tetap bahwa yang menambahkannya Utsman, padahal diriwayatkan Al-Bukhari dan ahli Sunan dari As-Sa'ib bin Yazid, dan tak diriwayatkan Muslim dan Malik dalam Al-Muwaththa'. Sebab penisbatan itu menurut beliau: ketika 'Ali bin Abi Thalib di Kufah, ia hanya mengumandangkan satu adzan untuk Jumu'ah seperti di masa Nabi, dan adzan yang dibuat Utsman di Madinah ditiadakan, sehingga barangkali yang mengembalikan adzan kedua sebagian khalifah Bani Umayyah. Malik dalam Al-Majmu'ah berkata bahwa Hisyam bin 'Abdul Malik mengadakan adzan kedua di hadapannya di masjid ⚠️ *(seluruh penukilan dan penilaian bid'ah hanya dirujuk lewat beliau; belum saya cek; diperselisihkan, saya relay saja; saya tak menilai derajat riwayat; bukan fatwa)*."
+},
+{
+"t": "p",
+"x": "**\"Fas'au ila dzikrillah\".** Seruan yang dikaitkan dengan perintah berjalan dalam ayat ini adalah seruan pertama; seruan kedua hanya penyampaian adzan bagi yang jauh, sehingga wajib bagi yang mendengarnya berjalan menuju Jumu'ah karena diketahui telah diseru untuk Jumu'ah. \"As-sa'y\" asalnya bergegas dalam berjalan, dan di sini dipakai untuk berjalan dengan semangat dan menjaga dari terlambat secara majaz. \"Dzikrullah\" ditafsirkan sebagai shalat dan ditafsirkan sebagai khutbah; itu tafsir Sa'id bin Al-Musayyab dan Sa'id bin Jubair. Abu Bakar Ibnu Al-'Arabi berkata yang sahih ialah keduanya, awalnya khutbah ⚠️ *(tafsir Sa'id bin Al-Musayyab, Sa'id bin Jubair, dan Ibnu Al-'Arabi hanya dirujuk lewat beliau; belum saya cek; diperselisihkan, saya relay saja; bukan fatwa)*."
+},
+{
+"t": "p",
+"x": "**Mengapa \"dzikrullah\", bukan \"shalat\" (bukan fatwa).** Kelanjutan ucapan beliau: dipilihnya \"dzikrullah\" di sini, tak dikatakan \"ila ash-shalah\" seperti dikatakan \"fa idza qudhiyatish-shalah\" (ayat 10), agar terwujud maksud dua hal, khutbah dan shalat. Di dalamnya ada dalil atas wajibnya khutbah dalam shalat Jumu'ah dan menjadi syaratnya secara umum. Perincian hukum tak hadir pada khutbah tak sama dengan tak hadir pada shalat, kecuali dalam pokok haramnya tak hadir pada khutbah tanpa uzur. Dalam hadits Al-Muwaththa': \"bila imam keluar, para malaikat hadir mendengarkan dzikir\", dan pasti imam bila keluar memulai dengan khutbah, sehingga khutbah termasuk dzikir, dan itu tafsir bagi lafaz dzikir dalam ayat ini ⚠️ *(hadits Al-Muwaththa' hanya dirujuk lewat beliau; belum saya cek; saya tak menilai derajatnya; ini bukan fatwa; diperselisihkan, saya relay saja)*."
+},
+{
+"t": "p",
+"x": "**\"Wa dzarul-bai'\" dan hukum akad (bukan fatwa).** Mereka dilarang berjual beli karena itulah yang menyibukkan mereka, dan karena sebab turun ayat ialah sebagian dari mereka meninggalkan Jumu'ah karena menyongsong kafilah dagang yang datang, sebagaimana akan datang pada ayat 11. Seperti jual beli ialah semua yang menyibukkan dari berjalan menuju Jumu'ah. Setelah jual beli dan yang dikiaskan dengannya dilarang, ulama berbeda tentang membatalkan akad yang terjadi pada waktu Jumu'ah, dan itu berdiri di atas perbedaan apakah larangan menuntut rusaknya yang dilarang. Mazhab Malik: larangan menuntut rusak kecuali ada dalil. Malik dalam Al-Mudawwanah: jual beli yang terjadi di waktu shalat Jumu'ah antara orang yang wajib Jumu'ah dibatalkan. Asy-Syafi'i berkata tak dibatalkan dan menyamakannya dengan shalat di tanah rampasan, dan itu juga ucapan Abu Hanifah. Adapun nikah yang diakadkan di waktu Jumu'ah, dalam Al-'Utbiyyah dari Ibnu Al-Qasim tak dibatalkan, barangkali karena ia membatasi pada yang larangannya datang dalam Al-Qur'an dan tak memandang kias mewajibkan pembatalan yang dikiaskan. Imam-imam Malikiyyah juga berkata tak dibatalkan syirkah, hibah, dan sedekah yang terjadi di waktu Jumu'ah, dengan alasan jarang terjadinya dibanding jual beli ⚠️ *(seluruh nisbat pendapat hanya dirujuk lewat beliau; belum saya cek; diperselisihkan; ini bukan fatwa dan bukan penentuan mazhab; saya relay saja)*."
+},
+{
+"t": "p",
+"x": "**Siapa yang wajib (bukan fatwa).** Seruan ayat kepada semua orang beriman menunjukkan Jumu'ah wajib 'ain. Segolongan menyimpang dan berkata fardu kifayah; Ibnu Al-Faras berkata itu dinisbatkan kepada sebagian Syafi'iyyah. Seruan Al-Qur'an \"alladzina amanu\" bersifat umum, dikhususkan oleh Sunnah dengan tak wajibnya Jumu'ah atas perempuan, hamba sahaya, musafir bila singgah di suatu desa, dan orang yang tak mampu berjalan menuju Jumu'ah. Huruf \"min\" pada \"min yaumil-jumu'ah\" tab'idhiyyah, karena hari Jumu'at waktu yang berisi amal-amal, di antaranya shalat yang dikenal di dalamnya, maka yang terjadi dalam waktu diperlakukan seperti bagian-bagian sesuatu. Boleh juga \"min\" zharfiyyah seperti pada \"aruni madza khalaqu minal-ardh\" (Fathir ayat 40), yakni di dalamnya ⚠️ *(penentuan yang wajib dan nukilan Ibnu Al-Faras hanya dirujuk lewat beliau; belum saya cek; diperselisihkan; ini bukan fatwa; ayat sebagaimana beliau kutip)*."
+},
+{
+"t": "p",
+"x": "**\"Dzalikum khairun lakum\".** Isyarat \"dzalikum\" menunjuk yang disebut, yakni perintah berjalan menuju shalat dan perintah meninggalkan jual beli saat itu: itu lebih baik bagi kalian daripada jual beli yang kalian peroleh. Kata \"khair\" isim tafdhil, asalnya \"akhyar\" dengan hamzah dibuang karena sering dipakai. Yang dilebihkan ialah shalat, yakni pahalanya, dan yang dilebihi ialah manfaat jual beli bagi penjual dan pembeli ⚠️ *(analisis beliau; saya relay saja)*."
+},
+{
+"t": "p",
+"x": "**Ayat 10: setelah shalat.** Disusul \"fa idza qudhiyatish-shalatu fantasyiru fil-ardhi wabtaghu min fadhlillah\" sebagai peringatan bahwa mereka punya keluasan siang untuk jual beli dan semacamnya dari mencari sebab penghidupan, maka jangan mengambilnya dari waktu shalat dan dzikir. Perintah \"fantasyiru\" dan \"wabtaghu\" untuk ibahah (kebolehan). Yang dimaksud \"fadhlillah\" ialah mencari harta dan rezeki. Adapun \"wadzkurullaha katsira\" ialah penjagaan dari tenggelam dalam urusan dunia sampai melupakan dzikir kepada Allah atau menyibukkan dari shalat, karena keberuntungan ada pada menuju rida Allah ⚠️ *(analisis beliau; bukan fatwa; saya relay saja)*."
 }
 ],
-"notes": [
-"⚠️ Riwayat Ibnu Sirin, Az-Zuhri (Al-Baihaqi), sirah Jumat pertama, dan hadits 'kita yang terakhir' hanya ditandai.",
-"Informasi sejarah (nama hari, Konstantin 321 M) adalah penuturan Ibnu Asyur."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Ayat 9–10 (bagian 2) — Fiqh yang disebut Ibnu Asyur: Jumat, Zhuhur, dua adzan, khutbah, jual beli",
-"ref": "Al-Jumu'ah: 9–10 · hlm. 223–227 (page_id 9829–9833)",
-"ayat": [
-"يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا نُودِيَ لِلصَّلَاةِ مِنْ يَوْمِ الْجُمُعَةِ فَاسْعَوْا إِلَى ذِكْرِ اللَّهِ وَذَرُوا الْبَيْعَ ذَلِكُمْ خَيْرٌ لَكُمْ إِنْ كُنْتُمْ تَعْلَمُونَ (9)",
-"فَإِذَا قُضِيَتِ الصَّلَاةُ فَانْتَشِرُوا فِي الْأَرْضِ وَابْتَغُوا مِنْ فَضْلِ اللَّهِ وَاذْكُرُوا اللَّهَ كَثِيرًا لَعَلَّكُمْ تُفْلِحُونَ (10)"
-],
-"blocks": [
-{
-"t": "p",
-"x": "**Peringatan:** isi di sini adalah penuturan fiqh Ibnu Asyur dan nukilannya atas ulama; bukan fatwa. Untuk praktik, ikuti ustadz dan mazhab Anda."
-},
-{
-"t": "p",
-"x": "**Jumat dan Zhuhur.** Ibnu Asyur: shalat Jumat adalah pengganti Zhuhur hari Jumat, bukan shalat tambahan di luar lima waktu; dua rakaat digugurkan karena dua khutbah. Ia menukil dari Umar bahwa Jumat diringkas karena khutbah (⚠️ riwayat dari Al-Jashshash ditandai), dan menduga ini keringanan, tiap khutbah semacam satu rakaat, sehingga duduk di antara dua khutbah ringan. Namun khutbah tidak diberi hukum rakaat: luputnya satu atau keduanya tak merusak, dan makmum yang terlambat tak mengganti. Ia menukil riwayat Atha', Mujahid, Thawus yang berbeda: yang luput khutbah shalat empat (⚠️ ditandai). Bacaan dijaharkan agar jamaah mendengar surah-surah dari Al-Qur'an."
-},
-{
-"t": "p",
-"x": "**Khilaf fardhu asal.** Ibnu Asyur menukil: Malik, Asy-Syafi'i (pendapat akhir), Ahmad, dan Zufar: yang fardhu pada waktu zawal hari Jumat adalah shalat Jumat, dan Zhuhur hanya pengganti bagi yang tak shalat Jumat karena uzur. Abu Hanifah, Asy-Syafi'i (pendapat awal yang ditinggalkan), Abu Yusuf, dan Muhammad (satu riwayat): yang asal Zhuhur dan Jumat penggantinya; dishahihkan ulama Hanafiyyah. Muhammad dalam riwayat lain: salah satu dari dua tanpa penentuan. Ia menyebut buahnya pada orang merdeka mukim yang shalat Zhuhur di awal waktu (penjelasan perbedaan pendapat dari Hanafiyyah, dan Malik dan Syafi'i: tak boleh Zhuhur sebelum Jumat). Ibnu Asyur mengatakan melihat di Masjid Umawi Damaskus seorang imam shalat Zhuhur berjamaah setelah Jumat dan menyebutnya bid'ah."
-},
-{
-"t": "p",
-"x": "**Adzan.** Nida' pada ayat adalah adzan yang dikenal. Ibnu Asyur menyebut hadits As-Sa'ib bin Yazid: di masa Nabi, Abu Bakar, dan Umar, adzan dikumandangkan ketika imam duduk di mimbar; Utsman menambah adzan di Az-Zaura' ketika manusia banyak (⚠️ hadits Al-Bukhari ditandai). Maksud 'adzan kedua' ialah pengulangan adzan asli; menurut Ibnu Asyur tidak dimaksudkan bahwa orang mengumandangkan dua atau tiga adzan di masjid, dan penyebutan 'ketiga' adalah karena menyertakan iqamah. Ia menukil Ibnul Arabi (*Al-'Aridhah*) bahwa menganggap adzan jadi tiga adalah kekeliruan, dan menyebut praktik tiga adzan di masjid-masjid Tunis sebagai bid'ah. Ia juga menukil bahwa Ali di Kufah hanya satu adzan, dan Malik dalam *Al-Majmu'ah* bahwa Hisyam bin Abdul Malik menambah adzan kedua di hadapannya. Seruan yang mengikat perintah sa'i ialah yang pertama; yang kedua hanya penyampai bagi yang jauh."
-},
-{
-"t": "p",
-"x": "**Sa'i dan dzikir.** *Sa'i* asalnya bergegas berjalan; di sini dipakai majaz: berjalan dengan semangat dan menghindari terlambat. *Dzikrullah*: ditafsirkan shalat atau khutbah (Sa'id bin Al-Musayyab, Sa'id bin Jubair); Ibnul Arabi: yang shahih ialah keduanya, dimulai dengan khutbah. Ibnu Asyur: dipilihnya kata dzikir menyiratkan wajibnya khutbah dan keabsahannya secara garis besar; hukum luput khutbah tak sama dengan luput shalat kecuali pada haramnya absen tanpa uzur. Ia mengutip hadits *Al-Muwattha'* bahwa malaikat hadir mendengar dzikir ketika imam keluar (⚠️ ditandai)."
-},
-{
-"t": "p",
-"x": "**Jual beli.** Dilarang karena itulah yang menyibukkan dan karena sebab turun ayat; semua yang menyibukkan dari sa'i disamakan dengan jual beli. Soal pembatalan akad pada waktu Jumat: bergantung pada apakah larangan menuntut rusaknya akad; Malik dalam *Al-Mudawwanah*: jual beli di waktu Jumat di antara yang wajib Jumat dibatalkan; Asy-Syafi'i dan Abu Hanifah: tidak dibatalkan (disamakan dengan shalat di tanah ghasab). Nikah yang terjadi pada waktu itu tidak dibatalkan (Ibnul Qasim); begitu pula serikat, hibah, sedekah menurut ulama Malikiyyah karena jarangnya. Ibnu Asyur menyebut khitab ayat mencakup semua mukmin, maka Jumat fardhu 'ain; yang berpendapat fardhu kifayah dinilai menyimpang, dan sunnah mengkhususkan wanita, budak, musafir, dan yang tak mampu sa'i."
-},
-{
-"t": "p",
-"x": "**Ayat 10.** Perintah bertebaran dan mencari karunia setelah shalat adalah *ibahah* (kebolehan), dan maksud *fadhlullah* ialah rezeki; disebutkan agar tahu masih ada waktu luas untuk berniaga tanpa mengambil waktu shalat. \"Dan ingatlah Allah banyak-banyak\" adalah *ihtiras*: waspada agar tak tenggelam dalam urusan dunia hingga lupa dzikir atau lalai shalat, karena keberuntungan ada pada kembali kepada ridha Allah."
-}
-],
-"notes": [
-"⚠️ Hadits As-Sa'ib bin Yazid (adzan Utsman), atsar Umar, Atha', Mujahid, Thawus, dan hadits Al-Muwattha' hanya ditandai.",
-"Semua hukum dan khilaf mazhab adalah nukilan/penuturan Ibnu Asyur; bukan fatwa. Pernyataan 'bid'ah' tentang praktik Damaskus dan Tunis adalah penilaian Ibnu Asyur sendiri.",
-"Ijtihad Ibnu Asyur: dugaan khutbah semacam rakaat, pendapat bahwa adzan kedua hanya pengulang."
-]
-},
-{
-"type": "segment",
-"title": "Ayat 11 — Bubar menuju dagang atau hiburan, dan meninggalkan Nabi berdiri",
-"ref": "Al-Jumu'ah: 11 · hlm. 227–230 (page_id 9833–9836)",
+"title": "Ayat 11 — \"Wa idza ra'au tijaratan aw lahwanin-faddhu ilaiha wa tarakuka qa'ima\": mereka meninggalkanmu berdiri",
+"ref": "Al-Jumu'ah (page_id 9833–9836) · At-Tahrir wa at-Tanwir",
 "ayat": [
 "وَإِذَا رَأَوْا تِجَارَةً أَوْ لَهْوًا انْفَضُّوا إِلَيْهَا وَتَرَكُوكَ قَائِمًا قُلْ مَا عِنْدَ اللَّهِ خَيْرٌ مِنَ اللَّهْوِ وَمِنَ التِّجَارَةِ وَاللَّهُ خَيْرُ الرَّازِقِينَ (11)"
 ],
 "blocks": [
 {
 "t": "p",
-"x": "**Susunan dan iltifat.** Ibnu Asyur: ayat 11 di-athaf-kan kepada ayat 9: celaan atas meninggalkan yang diperintahkan setelah disebut perintah. Dipakai *iltifat* kepada Nabi ﷺ (\"dan mereka meninggalkanmu\") menandakan mereka layak dijauhkan dari khitab sehingga kehilangan kemuliaan kehadiran, dan mereka dikabarkan seperti orang ketiga: mengandung celaan. Menurut kaidah, bentuk wajarnya \"bila kalian melihat dagang atau hiburan jangan bubar kepadanya\"; pergeseran itu juga menunjukkan celaan tidak mencakup semua mukmin, sebab sejumlah orang tetap bersama Nabi ﷺ."
+"x": "**Teguran dengan iltifat.** Menurut Ibnu Asyur, ayat ini diathafkan pada \"idza nudiya lish-shalati min yaumil-jumu'ati fas'au ila dzikrillah\" (ayat 9): teguran diathafkan pada meninggalkan yang diperintahkan setelah disebut perintah, dan pada yang diathafkan ditempuh cara iltifat dengan menyeru Nabi ﷺ sebagai isyarat bahwa mereka pantas dipalingkan dari khithab sehingga terhalang dari mulianya hadir, dan mereka dikabarkan dengan keadaan orang yang tak hadir, yang di dalamnya ada sindiran teguran. Menurut yang tampak mestinya dikatakan \"wa idza ra'aitum tijaratan aw lahwan fala tanfaddhu ilaiha\". Termasuk tuntutan menyimpang dari yang tampak di sini ialah teguran ini tak mencakup semua orang beriman, karena sekelompok dari mereka tetap bersama Nabi ﷺ saat khutbah dan tak keluar untuk dagang atau permainan ⚠️ *(analisis beliau; saya relay saja; saya tak menilai keimanan siapa pun)*."
 },
 {
 "t": "p",
-"x": "**Riwayat sebab turun.** Ibnu Asyur mengutip *Ash-Shahih* dari Jabir: saat shalat bersama Nabi ﷺ yang berkhutbah Jumat, datang kafilah dari Syam membawa makanan, orang-orang berbalik kepadanya hingga hanya tersisa dua belas orang, \"aku salah satunya\"; dalam riwayat lain termasuk Abu Bakar dan Umar; lalu turun ayat ini. Riwayat lain menyebut empat belas orang (Abu Bakar, Umar, Utsman, Ali, Thalhah, Az-Zubair, Sa'd, Abdurrahman, Abu Ubaidah, Sa'id bin Zaid, Bilal, Ibnu Mas'ud, Ammar, Jabir), dan Ad-Daruquthni menyebut empat puluh dari Jabir (⚠️ semua jumlah dan nama hanya ditandai karena beda riwayat). Mujahid dan Muqatil: Dihyah bin Khalifah Al-Kalbi datang dengan dagangan lalu disambut dengan rebana; riwayat lain: Madinah sedang paceklik dan harga mahal, Dihyah membawa minyak dari Syam; riwayat Jabir: pengantin diarak dengan seruling dan gendang (⚠️ ditandai). Ibnu Asyur: dikatakan kejadian berulang tiga kali, sehingga kadang karena kafilah, kadang karena hiburan. Dikatakan kafilah turun di tempat bernama Ahjar Az-Zait sehingga perawi mengira dagang minyak."
+"x": "**Sebab turun dan riwayat-riwayatnya.** Beliau menyebut dalam Ash-Shahih dari Jabir bin 'Abdillah: ketika kami shalat bersama Nabi ﷺ yang sedang berkhutbah pada hari Jumu'at, datang kafilah dari Syam membawa makanan, maka orang-orang berbalik kepadanya hingga tak tersisa bersama Nabi ﷺ kecuali dua belas laki-laki, aku di antara mereka; dalam satu riwayat ada Abu Bakar dan Umar, lalu Allah menurunkan ayat ini. Dalam riwayat lain disebut yang tersisa Abu Bakar, Umar, Utsman, 'Ali, Thalhah, Az-Zubair, Sa'd bin Abi Waqqash, 'Abdurrahman bin 'Auf, Abu 'Ubaidah bin Al-Jarrah, Sa'id bin Zaid, Bilal, 'Abdullah bin Mas'ud, 'Ammar bin Yasir, dan Jabir bin 'Abdillah, jadi empat belas. Ad-Daraquthni menyebut dalam hadits Jabir bahwa tak ada bersama Rasulullah ﷺ kecuali empat puluh laki-laki. Dari Mujahid dan Muqatil: Nabi sedang berkhutbah lalu Dihyah bin Khalifah Al-Kalbi datang membawa dagangan dan keluarganya menyambutnya dengan rebana sehingga orang-orang keluar. Dalam riwayat lain penduduk Madinah ditimpa lapar dan mahalnya harga lalu Dihyah datang membawa minyak dari Syam, dan dalam riwayat lain makanan dan lainnya, sehingga orang keluar dari masjid karena takut didahului. Jabir berkata: bila gadis dinikahkan, mereka diarak dengan seruling dan gendang, lalu orang-orang berhamburan kepadanya. Dikatakan itu terulang tiga kali, dan pasti keluarnya mereka kadang karena kafilah dan kadang karena permainan. Diriwayatkan pula bahwa kafilah singgah di tempat bernama Ahjaruz-Zait, lalu perawi mengira itu dagangan minyak ⚠️ *(seluruh riwayat, nama-nama, jumlah, dan penilaian Ad-Daraquthni hanya dirujuk lewat beliau; belum saya cek; saya tak menilai derajatnya; diperselisihkan, saya relay saja; saya tak menilai keimanan siapa pun; konteks sejarah)*."
 },
 {
 "t": "p",
-"x": "**Bahasa.** Kata ganti pada \"ilayha\" kembali kepada dagang karena itu yang lebih penting dan kejadiannya sebab turun; hiburan diringkas (seperti syair Qais bin Al-Khathim). *Aw* mungkin pembagian keadaan: sebagian pergi membeli untuk keluarga, sebagian pemuda yang tak berminat membeli, hanya ingin menonton hiburan. *Idza* sebagai zharf lampau tanpa syarat: kejadian sudah lewat, dan bukan berarti mereka akan kembali setelah turun teguran. *Infidhadh*: bubar. \"Mereka meninggalkanmu berdiri\" ialah penggambaran buruk perbuatan mereka, *hal*: meninggalkan beliau di mimbar saat khutbah; ayat menunjukkan wajibnya menghadiri khutbah, sebab tak berkata 'meninggalkan shalat'."
+"x": "**\"Ilaiha\" dan \"aw lahwan\".** Dhamir \"ilaiha\" kembali kepada dagangan, karena lebih penting bagi mereka daripada permainan dan karena kejadian yang ayat turun karenanya ialah datangnya kafilah Dihyah dari Syam, dan dengannya cukup tanpa dhamir permainan seperti dalam ucapan Qais bin Al-Khathim atau 'Amr bin Al-Harits bin Imri'il-Qais; baitnya tak saya salin. Pembagian yang diberikan \"aw\" pada \"aw lahwan\" barangkali pembagian keadaan yang berhamburan: sebagian dari yang berkeluarga keluar membeli bekal untuk keluarga mereka, dan sebagian pemuda tak berhasrat pada bekal tetapi suka menghadiri permainan. \"Idza\" zharf masa lampau, lepas dari makna syarat, karena berhamburan itu sudah berlalu; maksudnya bukan mereka akan mengulanginya setelah turun teguran ini dan perintah serta dorongan sebelumnya, seperti \"wa idza ja'ahum amrun minal-amni awil-khaufi adza'u bih\" (An-Nisa' ayat 83) dan \"idza ma ataka li tahmilahum...\" (At-Taubah ayat 92) ⚠️ *(analisis beliau; syair tak saya salin; ayat sebagaimana beliau kutip; saya relay saja)*."
 },
 {
 "t": "p",
-"x": "**Pelajaran.** Nabi diperintah memberi peringatan bahwa pahala di sisi Allah atas menghadiri Jumat lebih baik daripada keuntungan dagang dan kenikmatan hiburan, dan Allah menyediakan rezeki bagi yang mengutamakan ketaatan atas sarana mencari nafkah, balasan di dunia sebelum akhirat; \"betapa banyak rezeki yang tak bermanfaat bagi yang rakus meski banyak, dan rezeki sedikit yang bermanfaat\" (Ibnu Asyur), dengan rujukan An-Nahl 97 dan Nuh 10–12. Penutup \"Allah sebaik-baik pemberi rezeki\" adalah *tadzyil*: Dia memberi rezeki bersih dari kekeruhan dan dosa, dan memberi kebaikan dunia dan akhirat, dan manusia dalam hal itu bertingkat-tingkat yang hanya Allah ketahui."
+"x": "**\"Infidhadh\" dan \"wa tarakuka qa'ima\".** \"Al-infidhadh\" muthawa'ah dari \"fadhdhahu\" bila memisahkannya, dan umumnya dipakai di luar makna muthawa'ah, yakni mutlak seperti bercerai-berai; Allah berfirman \"hum alladzina yaqulun la tunfiqu 'ala man 'inda rasulillahi hatta yanfaddhu\" (Al-Munafiqun ayat 7). \"Aw lahwa\" untuk pembagian, dan pentanitsan dhamir pada \"ilaiha\" memenangkan lafaz \"tijarah\" karena dagang pendorong terkuat bagi mereka. Kalimat \"wa tarakuka qa'ima\" menggambarkan buruknya perbuatan mereka karena menyia-nyiakan mendengar nasihat Nabi ﷺ: mereka meninggalkanmu berdiri di atas mimbar saat khutbah Jumu'ah, dan yang tampak ia kalimat hal, sehingga mereka menyia-nyiakan ilmu besar dengan berhamburan kepada dagang dan permainan. Ayat ini menunjukkan wajibnya menghadiri khutbah dalam shalat Jumu'ah karena tak dikatakan \"wa tarakush-shalah\" ⚠️ *(analisis beliau; istidlal hukum penuturan beliau; bukan fatwa; saya relay saja)*."
+},
+{
+"t": "p",
+"x": "**\"Qul ma 'indallahi khairun minallahwi wa minat-tijarah\".** Allah memerintahkan Nabi-Nya menasihati mereka bahwa pahala di sisi Allah atas menghadiri Jumu'ah lebih baik daripada keuntungan dagang dan kenikmatan permainan. Demikian pula rezeki yang disiapkan Allah bagi yang mengutamakan ketaatan di atas yang menyibukkan darinya dari sarana mencari rezeki, sebagai balasan atas pilihan mereka, balasan di dunia sebelum balasan akhirat. Betapa banyak rezeki yang tak bermanfaat bagi yang rakus padanya walau banyak, dan betapa banyak rezeki sedikit yang bermanfaat bagi pemiliknya dan membawa kebaikan. Allah berfirman \"man 'amila shalihan min dzakarin au untsa wa huwa mu'minun falanuhyiyannahu hayatan thayyibah...\" (An-Nahl ayat 97), dan tentang seruan kaum Nuh \"faqultu istaghfiru rabbakum innahu kana ghaffara, yursilis-sama'a 'alaikum midrara...\" (Nuh ayat 10–12) ⚠️ *(analisis beliau; ayat sebagaimana beliau kutip; janji rezeki penuturan tafsir; saya relay saja)*."
+},
+{
+"t": "p",
+"x": "**\"Wallahu khairur-raziqin\".** Penutupnya tadzyil, karena Allah memberi rezeki kepada yang Dia ridai dalam keadaan selamat dari kekeruhan dan dosa, dan karena Dia memberi kebaikan dunia dan kebaikan akhirat, dan selain Allah tak kuasa atas itu. Manusia dalam hal ini bertingkat-tingkat yang tak diketahui kecuali Allah, dan Dia Maha Mengetahui yang tersembunyi ⚠️ *(analisis beliau; sifat Allah penuturan beliau; saya relay saja)*."
 }
 ],
-"notes": [
-"⚠️ Riwayat Jabir (jumlah dua belas / empat belas / empat puluh), Dihyah, rebana, dan seruling hanya ditandai; saya tidak menilai atau memastikannya.",
-"Penafsiran 'aw' sebagai pembagian dua golongan pemuda dan pencari nafkah adalah dugaan Ibnu Asyur ('la'alla')."
-]
+"notes": []
 },
 {
 "type": "verify",
@@ -356,22 +453,13 @@
 "blocks": [
 {
 "t": "p",
-"x": "⚠️ Offset = page_id − 9606. Saya membaca page_id 9810–9836 (seluruh surah) sampai akhir. Nahwu/balaghah diringkas; sebagian syair dan nama hari Arab tidak dimuat."
+"x": "⚠️ Pembacaan Al-Jumu'ah (halaman 9810–9836) ini draf; hadits Bukhari/Abu Hurairah, riwayat Ibnu Sirin, Az-Zuhri/Al-Baihaqi, riwayat Jabir dan Mujahid/Muqatil tentang kafilah Dihyah, kisah Jumu'ah pertama dan Juwatsa', nama hari Arab, nukilan Al-Qaffal, Ibnu Al-'Arabi, Al-Kasysyaf, As-Suhaili, pendapat para imam tentang hukum Jumu'ah/adzan/akad, serta kisah 'Umair, Ja'far, Ibnu Rawahah hanya dirujuk lewat Ibnu Asyur; belum saya cek dan saya tak menilai derajatnya. Bagian fiqh bukan fatwa; bagian tentang Yahudi dan Nasrani konteks sejarah, bukan seruan kebencian, dan saya tak menilai keimanan atau akhlak siapa pun hari ini."
 },
 {
 "t": "p",
-"x": "⚠️ Riwayat/atsar yang hanya ditandai (tidak dinilai): hadits Abu Hurairah (turun surah, Salman/Tsurayya), Ibnu Umar, Aisyah, Anas, Sahl; Ibnu Sirin, Az-Zuhri; sirah Jumat pertama; 'kita yang terakhir'; hadits larangan mengharap mati dan 'mencintai pertemuan Allah'; kisah Musa-malaikat maut; Umair/Ja'far/Ibnu Rawahah; hadits As-Sa'ib bin Yazid; riwayat Jabir (12/14/40 orang), Dihyah, Mujahid, Muqatil; atsar Ikrimah, Mujahid, Ibnu Umar; Umar, Atha', Mujahid, Thawus; hadits Al-Muwattha'."
-},
-{
-"t": "p",
-"x": "⚠️ Fiqh (Jumat vs Zhuhur, adzan, khutbah, jual beli, nikah) adalah penuturan Ibnu Asyur atas ulama; bukan fatwa. Pernyataan 'bid'ah' tentang praktik adzan di Tunis/Damaskus adalah penilaian Ibnu Asyur."
-},
-{
-"t": "p",
-"x": "⚠️ Ijtihad Ibnu Asyur sendiri: min ittishaliyyah pada ayat 3 dan isyarat belajar Arab; cara memadukan ayat 6 dengan hadits tentang mengharap mati; dugaan khutbah semacam rakaat; 'aw' pada ayat 11 sebagai pembagian dua golongan. Klaim sejarah (Konstantin 321 M, nama hari Arab, tahun turun surah) adalah penuturannya."
+"x": "Keganjilan sumber untuk Ustadz: syair 'Umair bin Al-Humam, Ja'far, Ibnu Rawahah, 'Alqamah, Jarir, dan Qais bin Al-Khathim (hlm. 9822–9835) tak saya salin; halaman 9822 terpotong di tengah kalimat dan lanjut di 9823, begitu pula 9827→9828; lanjutan nama hari dan catatan kaki Juwatsa' hanya relay."
 }
 ]
 }
-],
-"id": "062"
+]
 }

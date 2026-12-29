@@ -1,5 +1,6 @@
 {
 "n": 63,
+"id": "063",
 "name": "Al-Munafiqun",
 "ar": "سُورَةُ الْمُنَافِقُونَ",
 "source": "Ibnu Asyur, At-Tahrir wa at-Tanwir, Dar Tunisiyyah (Shamela book_id 9776), juz 28, hlm. 231–257 (page_id 9837–9863)",
@@ -42,283 +43,373 @@
 },
 {
 "type": "segment",
-"title": "Nama, masa turun, sebab turun (kisah Zaid bin Arqam)",
-"ref": "Al-Munafiqun · At-Tahrir wa at-Tanwir juz 28, hlm. 231–233 (page_id 9837–9839)",
+"title": "Pengantar surah — nama, tempat turun, sebab turun, dan tujuan Al-Munafiqun",
+"ref": "Al-Munafiqun (page_id 9837–9839) · At-Tahrir wa at-Tanwir",
+"ayat": [],
+"blocks": [
+{
+"t": "p",
+"x": "**Nama surah.** Menurut Ibnu Asyur, surah ini dalam kitab-kitab Sunnah dan tafsir dinamai \"Surah Al-Munafiqin\" karena menyebut keadaan dan sifat orang-orang munafik. Nama itu muncul dalam hadits Zaid bin Arqam riwayat At-Tirmidzi: \"ketika pagi, Rasulullah ﷺ membaca Surah Al-Munafiqin\". Ath-Thabarani dalam Al-Awsath meriwayatkan dari Abu Hurairah bahwa Nabi ﷺ membaca Surah Al-Jumu'ah pada shalat Jumu'at untuk mendorong kaum mukminin, dan pada rakaat kedua Surah Al-Munafiqun untuk menegur orang munafik. Dalam Shahih Al-Bukhari dan sebagian kitab tafsir surah ini dinamai \"Surah Al-Munafiqun\" dengan menghikayatkan lafaz pembukanya, dan begitu pula tertulis di banyak mushaf Maghrib dan Masyriq ⚠️ *(hadits Zaid bin Arqam, riwayat Ath-Thabarani, dan penamaan di Al-Bukhari hanya dirujuk lewat beliau; belum saya cek; saya tak menilai derajatnya)*."
+},
+{
+"t": "p",
+"x": "**Tempat turun dan hitungan.** Surah ini Madaniyyah tanpa perselisihan. Para penghitung sepakat ayatnya sebelas. Menurut Jabir bin Zaid urutan turunnya ke-102, turun sesudah Surah Al-Hajj dan sebelum Surah Al-Mujadalah ⚠️ *(urutan turun hanya dirujuk lewat beliau; belum saya cek)*."
+},
+{
+"t": "p",
+"x": "**Kapan turunnya.** Beliau menyatakan yang sahih surah ini turun pada perang Bani Al-Mushthaliq. Dalam Jami' At-Tirmidzi dari Muhammad bin Ka'b Al-Qurazhi disebut turun pada perang Tabuk, dan dari Sufyan disebut peristiwanya pada perang Bani Al-Mushthaliq; perang Bani Al-Mushthaliq pada tahun kelima, perang Tabuk pada tahun kesembilan. Ahli maghazi, Ibnu Al-'Arabi dalam Al-'Aridhah, dan Ibnu Katsir menguatkan perang Bani Al-Mushthaliq, dan itu yang paling tampak menurut beliau, karena ucapan 'Abdullah bin Ubay bin Salul \"layukhrijannal-a'azzu minhal-adzall\" sesuai dengan waktu ketika kedudukan orang munafik belum lemah, sedangkan perang Tabuk terjadi di akhir tahun-tahun kenabian ketika urusan mereka sudah lemah ⚠️ *(penentuan peristiwa, tahun, dan nukilan para ulama hanya dirujuk lewat beliau; belum saya cek; diperselisihkan, saya relay saja)*."
+},
+{
+"t": "p",
+"x": "**Sebab turun.** Beliau menyebut riwayat dari Zaid bin Arqam: dalam suatu perang seorang Muhajirin memukul bagian belakang seorang laki-laki Juhainah, sekutu Anshar; Juhainah berseru \"wahai Anshar\" dan Muhajirin berseru \"wahai Muhajirin\". Rasulullah ﷺ mendengar dan bersabda tentang seruan jahiliyyah itu, \"tinggalkanlah, itu busuk\". 'Abdullah bin Ubay mendengar dan berkata ia bersumpah, bila mereka kembali ke Madinah yang lebih mulia akan mengusir yang hina darinya, dan berkata \"jangan berinfak kepada orang di sisi Rasulullah sampai mereka bubar\". Zaid mengabarkan itu kepada pamannya, lalu disampaikan kepada Nabi ﷺ, yang memanggil Zaid. Nabi mengirim kepada 'Abdullah bin Ubay dan kawan-kawannya, mereka bersumpah tak mengucapkannya, sehingga Nabi tampak mendustakan Zaid dan membenarkan mereka; Zaid ditimpa kesedihan besar. Paginya Rasulullah ﷺ membaca Surah Al-Munafiqin dan bersabda kepada Zaid, \"sungguh Allah telah membenarkanmu\". Dalam satu riwayat At-Tirmidzi si Muhajirin seorang badui dan si Anshar dari kawan 'Abdullah bin Ubay, yang dipukul dengan kayu di kepala sampai terluka; ahli sirah menyebut Muhajirin dari Ghifar bernama Jahjah, pekerja Umar bin Al-Khaththab, dan Anshar Juhani bernama Sinan, sekutu Ibnu Ubay. Beliau menilai mungkin peristiwanya satu dan perawi dari Zaid goyah dalam menggambarkannya, dan mungkin ada dua peristiwa dalam satu perang. Catatan kaki beliau menjelaskan \"kasa'a\" memukul bagian belakang, dan itu karena perselisihan di telaga ketika unta si Anshar minum darinya. Beliau menyebut pula riwayat Al-Wahidi bahwa Nabi memanggil Ibnu Ubay, dan ia bersumpah tak mengatakannya dan Zaid pendusta; menurut beliau yang tampak ucapan pertama diucapkan Ibnu Ubay dalam kemarahan untuk menggerakkan kaumnya lalu takut kemunafikannya terbuka, maka ia mengingkari, sedangkan ucapan kedua diselipkan Zaid dalam haditsnya dan diucapkan Ibnu Ubay dalam pose penasihat seperti akan datang. Menurut yang paling sahih surah ini turun sebelum Surah Al-Ahzab, dan bila turun di Tabuk maka bersama atau sedikit sebelum Surah Bara'ah, yang beliau nilai jauh ⚠️ *(seluruh riwayat, nama tokoh, dan perincian hanya dirujuk lewat beliau; belum saya cek; saya tak menilai derajatnya; diperselisihkan, saya relay saja; konteks sejarah, saya tak menilai keimanan atau akhlak siapa pun hari ini)*."
+},
+{
+"t": "p",
+"x": "**Tujuan surah.** Surah ini membongkar keadaan orang munafik dengan menghitung banyak isi hati mereka dan saling melahirkannya: dusta, melanggar janji kepada Allah, goyah dalam akidah, jiwa rendah di balik tubuh yang memikat, keteguhan berpaling dari mencari kebenaran dan petunjuk, serta menghalangi manusia darinya. Setiap bagian ayat surah yang dibuka dengan \"idza\" dikhususkan untuk salah satu tujuan itu. Dalam surah ini ada isyarat pendustaan 'Abdullah bin Ubay bin Salul atas sumpahnya untuk berlepas dari ucapannya. Penutupnya nasihat bagi kaum mukminin dan dorongan berinfak serta menabung untuk akhirat sebelum datang ajal ⚠️ *(analisis beliau; gambaran orang munafik penuturan tafsir; saya tak menilai keimanan siapa pun hari ini; saya relay saja)*."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 1 — \"Idza ja'akal-munafiquna qalu nasyhadu innaka larasulullah\"",
+"ref": "Al-Munafiqun (page_id 9839–9841) · At-Tahrir wa at-Tanwir",
 "ayat": [
 "إِذَا جَاءَكَ الْمُنَافِقُونَ قَالُوا نَشْهَدُ إِنَّكَ لَرَسُولُ اللَّهِ وَاللَّهُ يَعْلَمُ إِنَّكَ لَرَسُولُهُ وَاللَّهُ يَشْهَدُ إِنَّ الْمُنَافِقِينَ لَكَاذِبُونَ (1)"
 ],
 "blocks": [
 {
 "t": "p",
-"x": "Ibnu Asyur: di kitab sunnah dan tafsir surah ini dinamai *Surah Al-Munafiqin* karena menyebut keadaan dan sifat mereka; nama ini muncul dalam hadits Zaid bin Arqam di At-Tirmidzi: \"Ketika pagi, Rasulullah ﷺ membaca Surah Al-Munafiqin\". Ath-Thabarani dalam *Al-Awsath* dari Abu Hurairah: beliau membaca Surah Al-Jumu'ah pada rakaat pertama shalat Jumat untuk mendorong orang beriman, dan Al-Munafiqun pada rakaat kedua untuk menegur kaum munafik (⚠️ semua riwayat ditandai, tidak dinilai). Di *Shahih Al-Bukhari*, sebagian tafsir, dan banyak mushaf Timur-Barat dinamai *Al-Munafiqun* sebagai penyebutan lafaz pembuka."
+"x": "**Sasaran ayat.** Menurut Ibnu Asyur, karena surah turun setelah pertikaian Muhajirin dan Anshar dan ucapan 'Abdullah bin Ubay tentang Muhajirin, maksud ayat ini ialah sindiran terhadap dusta dan kemunafikan Ibnu Ubay. Maka kalimat disusun dalam bentuk umum untuk semua munafik agar tak menyebut sasaran secara terang, seperti sabda Nabi ﷺ \"mengapa ada kaum menetapkan syarat yang tak ada dalam Kitab Allah\", yang dimaksud ialah bekas pemilik Barirah ketika hendak menjualnya kepada 'Aisyah dan mensyaratkan wala' untuknya. Ayat dimulai dengan mendustakan orang yang hendak didustakan dalam pengakuan imannya akan kebenaran Rasul ﷺ walau itu bukan maksud utama, sebagai isyarat bahwa Allah menyingkapkan isi hati mereka kepada Rasul-Nya, dan itu pendahuluan bagi \"wallahu yasyhadu innal-munafiqina lakadzibun\" ⚠️ *(analisis beliau; hadits Barirah hanya dirujuk lewat beliau; belum saya cek; saya tak menilai derajatnya; saya relay saja)*."
 },
 {
 "t": "p",
-"x": "**Madaniyyah** menurut kesepakatan; sebelas ayat menurut kesepakatan para penghitung; urutan ke-102 dalam urutan nuzul menurut Jabir bin Zaid, sesudah Al-Hajj dan sebelum Al-Mujadilah. Yang shahih turun pada Perang Bani Al-Mushthaliq; At-Tirmidzi memuat dari Muhammad bin Ka'b Al-Quradzi bahwa ia turun pada Perang Tabuk. Bani Al-Mushthaliq tahun kelima, Tabuk tahun kesembilan. Ahli maghazi, Ibnul Arabi (*Al-'Aridhah*), dan Ibnu Katsir menguatkan Bani Al-Mushthaliq, dan itu yang lebih tampak: ucapan Abdullah bin Ubay \"yang mulia akan mengusir yang hina\" cocok dengan waktu ketika posisi munafik belum melemah, sedangkan pada Tabuk mereka sudah lemah. Karena itu turunnya sebelum Surah Al-Ahzab menurut pendapat yang paling kuat (penalaran Ibnu Asyur)."
+"x": "**\"Qalu nasyhadu\".** Boleh jadi ucapan mereka dihikayatkan menurut maknanya, karena mereka mengucap banyak ungkapan yang bermakna bersaksi bahwa ia Rasulullah, seperti melafalkan kalimat syahadat. Boleh pula mereka bersepakat atas satu kalimat itu tiap kali salah seorang mengumumkan Islam, dan ini lebih cocok dengan hikayat ucapan dengan kata \"qalu\", bukan misalnya \"za'amu\". \"Idza\" zharf masa lampau dengan petunjuk dua kalimatnya yang lampau, terkait pada \"qalu\" sebagai jawab \"idza\". Maknanya: engkau tahu bahwa mereka mengatakan \"nasyhadu innaka larasulullah\". \"Nasyhadu\" khabar yang ditegaskan, karena syahadah ialah kabar tentang perkara yang diyakini, berasal dari musyahadah (menyaksikan), dan menyaksikan adalah jalan ilmu yang terkuat; karena itu \"asyhadu\" dan semisalnya dari kata kerja keyakinan banyak dipakai bermakna sumpah dan dijawab seperti jawab sumpah, kata Ibnu 'Athiyyah. Maksudnya \"nasyhadu\" bukan insya'. Sebagian mufasir menjadikannya bentuk sumpah dan itu diriwayatkan dari Abu Hanifah ⚠️ *(nukilan Ibnu 'Athiyyah dan Abu Hanifah hanya dirujuk lewat beliau; belum saya cek; diperselisihkan; ini bukan fatwa; saya relay saja)*."
 },
 {
 "t": "p",
-"x": "**Sebab turun.** Ibnu Asyur menukil dari Zaid bin Arqam: dalam sebuah perang seorang Muhajirin memukul pantat seorang Juhani sekutu Anshar; Juhani berseru \"wahai Anshar\", Muhajirin berseru \"wahai Muhajirin\". Nabi ﷺ bersabda \"mengapa seruan jahiliyah? tinggalkanlah, itu busuk\". Abdullah bin Ubay mendengarnya lalu berkata: \"Demi Allah, bila kita kembali ke Madinah niscaya yang mulia akan mengusir yang hina\" dan \"jangan kalian nafkahi orang yang bersama Rasulullah sampai mereka bubar\". Zaid menyampaikannya kepada pamannya yang melapor ke Nabi; Abdullah bin Ubay dipanggil dan bersumpah tidak mengatakannya, sehingga Nabi tampak mendustakan Zaid dan membenarkan Abdullah; Zaid sangat sedih. Esoknya Nabi membaca Surah Al-Munafiqun dan bersabda kepada Zaid \"sesungguhnya Allah telah membenarkanmu\" (⚠️ hadits Al-Bukhari/At-Tirmidzi ditandai; Ibnu Asyur sendiri mencatat riwayatnya berbeda-beda: ada versi pemukulan dengan kayu; ahli sirah menyebut Muhajirin dari Ghifar bernama Jahjah, pekerja Umar, dan Juhani bernama Sinan, sekutu Ibnu Ubay)."
+"x": "**Tujuan memberi tahu.** Maksud \"wallahu yasyhadu innal-munafiqina lakadzibun\" ialah memberi tahu Nabi ﷺ dan kaum muslimin tentang golongan yang tak dirinci yang wataknya nifaq, agar mereka mengenali tanda-tandanya dan menguji keadaan mereka; kadang Nabi ﷺ menerima lewat wahyu penentuan mereka atau sebagian mereka. \"Al-munafiqun\" jamak munafiq, yaitu yang menampakkan iman dan menyembunyikan kufur, dan pembahasannya telah dirinci di Surah Ali 'Imran ⚠️ *(gambaran orang munafik penuturan tafsir; saya tak menilai keimanan siapa pun hari ini; saya relay saja)*."
 },
 {
 "t": "p",
-"x": "Ibnu Asyur menjelaskan kemungkinan satu kejadian atau dua kejadian dalam satu perang. Dari Al-Wahidi: Abdullah bin Ubay menyangkal \"demi yang menurunkan kitab kepadamu aku tak mengatakan apa pun dan Zaid berdusta\". Menurut Ibnu Asyur, ucapan pertama diucapkan Ibnu Ubay saat marah untuk membakar kaumnya, lalu ia takut kemunafikannya terbongkar maka mengingkari. Ucapan kedua dimasukkan Zaid ke dalam haditsnya, sedangkan Ibnu Ubay mengucapkannya dengan gaya penasihat (penjelasan di ayat 7–8)."
+"x": "**Kalimat sela dan penegasan.** Kalimat \"inna-ka larasuluhu\" penjelas bagi \"nasyhadu\". Kalimat \"wallahu ya'lamu innaka larasuluh\" i'tiradh di antara dua kalimat yang diathafkan; ia menolak sangkaan pendengar \"wallahu yasyhadu innal-munafiqina lakadzibun\" bahwa itu mendustakan \"innaka larasulullah\", karena kaum muslimin saat itu dikelilingi kelompok munafik yang tersebar di antara mereka dengan kebiasaan menimbulkan fitnah, sehingga situasi menuntut menolak sangkaan itu; itu bentuk ihtiras. Kata kerja \"ya'lamu\" digantung dari kerja karena adanya \"inna\" di awal kalimat; para ahli nahwu menghitung \"inna\" yang pada khabarnya ada lam ibtida' sebagai penggantung kata kerja hati, dan lam ibtida' pada hakikatnya lam jawab sumpah yang mestinya sebelum \"inna\" tetapi digeser karena tak disukai berkumpulnya dua penegas yang bersambung, diambil dari ucapan Sibawaih ⚠️ *(analisis nahwu beliau; saya relay saja)*."
 },
 {
 "t": "p",
-"x": "**Tujuan surah.** Ibnu Asyur: membongkar keadaan munafik dengan menyebut banyak isi batin mereka dan bagaimana sebagiannya melahirkan sebagian lain: dusta, mengkhianati sumpah Allah, kekacauan akidah, kerendahan jiwa dalam tubuh yang memikat, tekad berpaling dari kebenaran dan menghalangi manusia darinya. Setiap bagian ayat yang dibuka dengan *idza* diberi satu tujuan; ditutup dengan nasihat kepada orang beriman agar berinfak dan menabung untuk akhirat sebelum ajal tiba."
+"x": "**\"Wallahu yasyhadu\" dan makna dusta.** Kalimat ini diathafkan pada \"qalu nasyhadu\". Menyebut mubtada' di depan khabar berupa kata kerja untuk menguatkan hukum. Dipakai \"yasyhadu\" saat mengabarkan Allah mendustakan mereka demi musyakalah, sehingga pembatalan kabar mereka sebanding dengan kabar mereka. Dusta ialah kesesuaian kabar dengan kenyataan yang menyalahi isinya; maka makna munafik itu pendusta di sini ialah mereka pendusta dalam mengabarkan tentang diri mereka bahwa mereka bersaksi Muhammad ﷺ Rasulullah, karena kabar itu menyalahi isi hati mereka, sehingga mereka tak bersaksi dengannya dan ucapan mereka tak sesuai dengan jiwa mereka. Dengan itu batal hujjah An-Nazzham dengan lahir ayat ini atas pendapatnya bahwa dusta ialah menyalahi kabar terhadap keyakinan pengabar, karena ia lalai dari \"qalu nasyhadu\". Beliau menyebut Al-Qazwini dalam Talkhis Al-Miftah dan Al-Idhah telah mengisyaratkan bantahan ini. Kalimat \"inna al-munafiqina lakadzibun\" penjelas bagi \"yasyhadu\" seperti sebelumnya ⚠️ *(nukilan An-Nazzham dan Al-Qazwini hanya dirujuk lewat beliau; belum saya cek; diperselisihkan; saya relay saja; saya tak menilai keimanan siapa pun)*."
 }
 ],
-"notes": [
-"⚠️ Riwayat Zaid bin Arqam (At-Tirmidzi, Al-Bukhari), Ath-Thabarani via Abu Hurairah, Muhammad bin Ka'b, Al-Wahidi hanya ditandai.",
-"Pemilihan Bani Al-Mushthaliq dan analisis dua ucapan Ibnu Ubay adalah penalaran Ibnu Asyur."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Ayat 1 — \"Kami bersaksi engkau Rasulullah\" dan Allah bersaksi mereka berdusta",
-"ref": "Al-Munafiqun: 1 · hlm. 233–235 (page_id 9839–9841)",
+"title": "Ayat 2 — \"Ittakhadzu aimanahum junnatan fashaddu 'an sabilillah\": sumpah dijadikan perisai",
+"ref": "Al-Munafiqun (page_id 9842) · At-Tahrir wa at-Tanwir",
 "ayat": [
-"إِذَا جَاءَكَ الْمُنَافِقُونَ قَالُوا نَشْهَدُ إِنَّكَ لَرَسُولُ اللَّهِ وَاللَّهُ يَعْلَمُ إِنَّكَ لَرَسُولُهُ وَاللَّهُ يَشْهَدُ إِنَّ الْمُنَافِقِينَ لَكَاذِبُونَ (1)"
+"اتَّخَذُوا أَيْمَانَهُمْ جُنَّةً فَصَدُّوا عَنْ سَبِيلِ اللَّهِ إِنَّهُمْ سَاءَ مَا كَانُوا يَعْمَلُونَ (2)"
 ],
 "blocks": [
 {
 "t": "p",
-"x": "Ibnu Asyur: karena surah turun setelah perselisihan Muhajirin dan Anshar dan ucapan Ibnu Ubay, maksud ayat adalah sindiran akan dustanya dan kemunafikannya; kalimatnya dibuat umum untuk munafik agar tak menyebut langsung yang dimaksud, seperti sabda Nabi \"mengapa orang-orang menetapkan syarat yang tak ada dalam kitab Allah\" yang dimaksud mantan tuan Barirah (⚠️ hadits ditandai). Dimulai dengan mendustakan mereka dalam klaim membenarkan Rasul, walau itu bukan maksud, untuk menunjukkan Allah memberitahu Rasul-Nya isi batin mereka. Ucapan \"kami bersaksi\" bisa kisah dengan makna atau kesepakatan mereka tiap kali ada yang menampakkan Islam."
+"x": "**Sumpah sebagai perisai.** Menurut Ibnu Asyur, ayat ini istinaf bayani: Allah mendustakan ucapan mereka kepada Nabi ﷺ \"nasyhadu innaka larasulullah\", dan itu menimbulkan pertanyaan pada pendengar tentang sumpah-sumpah mereka di hadapan Nabi bahwa mereka beriman kepadanya dan tak menyimpan kebencian. Maka Allah mengabarkan bahwa mereka menjadikan sumpah mereka taqiyyah untuk melindungi diri, dan Allah menyifati mereka bersumpah palsu dalam banyak ayat Al-Qur'an. \"Al-junnah\" ialah yang dipakai berlindung dan menjaga diri, dan dari situ perisai dinamai junnah. Maksudnya: mereka menjadikan sumpah mereka seperti perisai untuk menolak gangguan yang menimpa. Karena sumpah diserupakan dengan perisai secara tasybih baligh, disusul menyerupakan bersumpah dengan memakai perisai, maka pada \"ittakhadzu\" ada isti'arah tab'iyyah ⚠️ *(analisis beliau; saya tak menilai keimanan siapa pun hari ini; saya relay saja)*."
 },
 {
 "t": "p",
-"x": "*Syahadah* berasal dari *musyahadah* (melihat langsung), pengetahuan terkuat; karena itu *asyhadu* sering dipakai dalam makna sumpah. Sebagian mufassir menjadikannya bentuk sumpah dan itu diriwayatkan dari Abu Hanifah (⚠️ penuturan; tidak saya periksa)."
+"x": "**Umum, bukan hanya Ibnu Ubay.** Beliau menegaskan ini tak khusus bagi sumpah 'Abdullah bin Ubay yang mengucapkan \"layukhrijannal-a'azzu minhal-adzall\" sebagaimana telah lalu dalam sebab turun, tetapi lebih umum. Maka yang tepat ialah dhamir jamak pada \"ittakhadzu aimanahum\" dibawa pada hakikatnya: seluruh munafik menjadikan sumpah mereka perisai, itulah taqiyyah mereka, dan itu kebiasaan yang dikenal pada mereka ⚠️ *(analisis beliau; penuturan tafsir; saya relay saja)*."
 },
 {
 "t": "p",
-"x": "**Kalimat sisipan.** \"Allah mengetahui engkau Rasul-Nya\" adalah *i'tiradh* untuk menolak dugaan bahwa pendustaan mereka (\"Allah bersaksi mereka berdusta\") berarti mendustakan syahadat \"engkau Rasulullah\". Kaum muslim saat itu dikelilingi banyak munafik; itu *ihtiras*. *Ya'lamu* ditahan dari beramal (*ta'liq*) oleh *inna*; Ibnu Asyur menyebut dalam hal ini pandangan Sibawaih tentang lam ibtida' yang digeser."
-},
-{
-"t": "p",
-"x": "**Makna dusta.** Menurut Ibnu Asyur, dusta adalah ketidakcocokan kabar dengan kenyataan; maksud \"kadzibun\" di sini mereka berdusta dalam kabar tentang diri mereka bahwa mereka bersaksi demikian, karena kabar itu menyelisihi batin mereka. Dengan itu ia membantah dalil An-Nazhzham bahwa dusta adalah ketidakcocokan dengan keyakinan penutur, sebab ia lalai terhadap kata \"qalu nasyhadu\" (⚠️ pendapat An-Nazhzham dan rujukan Al-Qazwini dinukil saja)."
-},
-{
-"t": "p",
-"x": "Maksud ayat: memberi tahu Nabi ﷺ dan kaum muslim tentang sekelompok samar yang berwatak munafik agar mereka mengamati dan menguji keadaannya; kadang Nabi menerima penentuan mereka lewat wahyu. *Munafik* ialah yang menampakkan iman dan menyembunyikan kekufuran, bahasannya rinci pada Ali Imran."
+"x": "**\"Fashaddu 'an sabilillah\".** Ini tafri' dari berpalingnya mereka dari jalan Allah atas sumpah palsu, karena sumpah palsu termasuk dosa besar sebab di dalamnya ada meremehkan sisi Allah, dan karena ketika mereka bersumpah dusta mereka mengira telah aman dari tuduhan kaum muslimin bahwa mereka munafik, sehingga mereka terus dalam kufur dan makar terhadap kaum muslimin; itu berpaling dari jalan Allah, yakni berpaling dari amal-amal yang Allah perintahkan untuk ditempuh. Kata kerja \"shaddu\" di sini lazim, yang kiasnya mudhari'nya \"yashiddu\" dengan kasrah shad. Kalimat \"innahum sa'a ma kanu ya'malun\" tadzyil untuk menggambarkan buruknya keadaan mereka bagi pendengar. \"Sa'a\" termasuk kata kerja celaan yang dihubungkan dengan \"bi'sa\" dengan mengubah bentuk dari fa'ala menjadi fa'ula demi celaan sekaligus takjub, sebagaimana diingatkan penulis Al-Kasysyaf dan diisyaratkan penulis At-Tashil ⚠️ *(analisis nahwu beliau; nukilan Al-Kasysyaf dan At-Tashil hanya dirujuk lewat beliau; belum saya cek; saya relay saja)*."
 }
 ],
-"notes": [
-"⚠️ Hadits 'mengapa orang menetapkan syarat' (kasus Barirah) hanya ditandai.",
-"Penyangkalan dalil An-Nazhzham adalah argumen Ibnu Asyur; saya meringkasnya."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Ayat 2–3 — Sumpah sebagai perisai; beriman lalu kafir lalu dikunci hatinya",
-"ref": "Al-Munafiqun: 2–3 · hlm. 236–238 (page_id 9842–9844)",
+"title": "Ayat 3 — \"Dzalika bi-annahum amanu tsumma kafaru fathuba'a 'ala qulubihim\": sebab hati terkunci",
+"ref": "Al-Munafiqun (page_id 9843–9844) · At-Tahrir wa at-Tanwir",
 "ayat": [
-"اتَّخَذُوا أَيْمَانَهُمْ جُنَّةً فَصَدُّوا عَنْ سَبِيلِ اللَّهِ إِنَّهُمْ سَاءَ مَا كَانُوا يَعْمَلُونَ (2)",
 "ذَلِكَ بِأَنَّهُمْ آمَنُوا ثُمَّ كَفَرُوا فَطُبِعَ عَلَى قُلُوبِهِمْ فَهُمْ لَا يَفْقَهُونَ (3)"
 ],
 "blocks": [
 {
 "t": "p",
-"x": "**Ayat 2.** Penjelasan: ketika Allah mendustakan mereka, muncul pertanyaan tentang sumpah mereka kepada Nabi bahwa mereka beriman dan tak menyimpan kebencian; maka Dia memberitakan mereka menjadikan sumpah sebagai *taqiyyah* (pelindung), dan Allah menyifati mereka bersumpah palsu di banyak ayat. *Al-junnah*: yang dipakai berlindung, dari situ perisai dinamai *junnah*; tasybih baligh yang dilanjutkan *isti'arah tab'iyyah* pada kata *ittakhadzu*. Ibnu Asyur menolak menyempitkan pada sumpah Ibnu Ubay saja: yang tepat ialah memahaminya umum, kebiasaan yang dikenal pada mereka."
+"x": "**Sebab keburukan amal.** Menurut Ibnu Asyur, kalimat ini berkedudukan 'illah bagi isi \"ittakhadzu aimanahum junnatan\" (ayat 2). Isyarat \"dzalika\" menunjuk isi \"innahum sa'a ma kanu ya'malun\": sebab mereka berani melakukan amal buruk yang mengherankan keburukannya ialah meremehkan sumpah dan mengulang-ulang kufur berkali-kali, sehingga kufur menancap di jiwa mereka, jiwa mereka berani berbuat jahat dan terbiasa dengannya, sampai hati mereka seperti dicap sehingga kebaikan tak sampai kepadanya. \"Bi-annahum amanu\" khabar bagi isim isyarat, dan \"ba'\" bermakna sebab. \"Tsumma\" menunjukkan jarak tingkat, karena membatalkan kufur sambil menampakkan iman lebih besar daripada kufur terang-terangan, dan kufur mereka lebih menancap daripada tampaknya iman mereka. Boleh juga dimaksud bersama itu jarak waktu ⚠️ *(analisis beliau; gambaran hati terkunci penuturan tafsir; saya tak menilai keimanan siapa pun hari ini; saya relay saja)*."
 },
 {
 "t": "p",
-"x": "\"Maka mereka menghalangi dari jalan Allah\": akibat sumpah palsu; sumpah palsu termasuk dosa besar karena melecehkan Allah, dan karena dengan bersumpah mereka merasa aman dari tuduhan munafik sehingga terus pada kekufuran dan makar terhadap kaum muslim; itu menghalangi dari jalan Allah (*shadda* di sini fi'il lazim). \"Sungguh amat buruk apa yang mereka kerjakan\" adalah *tadzyil*; *sa'a* termasuk fi'il dzamm yang disamakan dengan *bi'sa*, dengan perubahan sighat dari fa'ala ke fa'ula, mengandung makna dzamm dan ta'ajjub."
+"x": "**\"Amanu\" dalam arti hakiki dan majaz.** Menyandarkan \"amanu\" kepada mereka padahal sebelumnya mereka dikabarkan pendusta dalam \"nasyhadu innaka larasulullah\" dipakai dalam arti hakiki dan majaz, karena tingkat orang munafik berbeda-beda dalam nifaq dan beratnya kufur. Di antara mereka ada yang beriman ketika mendengar ayat-ayat Al-Qur'an atau tampak baginya cahaya dari Nabi ﷺ tetapi tak menetap di hati, lalu kembali kafir karena celaan kawan-kawan atau karena mereka melemparkan keraguan ke dalam jiwanya; Ibnu 'Athiyyah berkata hal ini pernah ada. Beliau berkata barangkali yang bertobat dan baik Islamnya dari golongan ini, maka penyandaran iman kepada mereka hakiki. Di antara mereka ada yang terlintas pada hatinya bisikan iman lalu ragu dan nyaris beriman kemudian mundur, sehingga awal keadaan mereka serupa keadaan kaum mukminin ketika iman terlintas di hati. Di antara mereka ada yang menampakkan iman dengan dusta, dan itu golongan terbanyak; yang mereka tampakkan sama sekali bukan iman. Allah berfirman tentang semisal mereka \"wa kafaru ba'da islamihim\" (At-Taubah ayat 74), maka menyebutnya Islam dan bukan iman. Di antara mereka juga yang Allah firmankan \"qalatil-a'rabu amanna qul lam tu'minu wa lakin qulu aslamna\" (Al-Hujurat ayat 14). Menyebut nama iman untuk golongan semacam ini majaz karena alaqah bentuk, seperti penyandaran \"yahdzaru\" dalam \"yahdzarul-munafiquna an tunazzala 'alaihim surah\" di Surah Bara'ah ayat 64 ⚠️ *(pembagian golongan dan nukilan Ibnu 'Athiyyah hanya dirujuk lewat beliau; belum saya cek; ayat sebagaimana beliau kutip; saya tak menilai keimanan siapa pun hari ini; saya relay saja)*."
 },
 {
 "t": "p",
-"x": "**Ayat 3.** Alasan bagi isi ayat 2: sebab mereka berani berbuat buruk ialah meremehkan sumpah dan berulang kali kembali kepada kekufuran sehingga kekufuran mengakar, jiwa berani berbuat dosa dan terbiasa, sampai hati mereka seperti dicap sehingga kebaikan tak sampai. *Ba* sebab; *tsumma* menunjukkan *tarakhi ruthbi* (kekufuran sesudah menampakkan iman lebih besar dari kekufuran terang-terangan), dan boleh juga tarakhi waktu."
-},
-{
-"t": "p",
-"x": "**Siapa yang \"beriman\"?** Ibnu Asyur menyatakan tingkatan munafik berbeda-beda, maka kata *amanu* dipakai dalam arti hakiki dan majazi: (a) sebagian beriman ketika mendengar ayat atau melihat cahaya dari Nabi tetapi tak menetap, lalu kembali kafir karena cercaan teman atau keraguan yang dilemparkan (disebut Ibnu Athiyyah); Ibnu Asyur menduga sebagian dari mereka bertobat dan baik Islamnya, maka bagi mereka *iman* hakiki. (b) Sebagian terbersit iman, ragu, hampir beriman lalu berbalik. (c) Sebagian terbesar menampakkan iman dengan dusta, dan yang mereka tampakkan sama sekali bukan iman; Allah menyebutnya *Islam*, bukan *iman*, dalam At-Taubah 74, dan seperti Al-Hujurat 14 \"kami telah beriman\" → \"kamu belum beriman, tetapi katakan 'kami telah tunduk'\". Penyebutan iman pada kelompok ini majaz karena kemiripan bentuk (seperti *yahdzaru* pada At-Taubah 64). Bila dimaksud seorang saja (Ibnu Ubay), boleh jadi ia beriman lalu kafir."
-},
-{
-"t": "p",
-"x": "\"Maka mereka tidak memahami (*la yafqahun*)\": akibat kufur setelah iman menurut jalur-jalur itu menjadi sebab buruknya amal (*ba* sebab) dan sebab hilangnya kemampuan memahami hakikat nazhariyyah (fa' tafri'). *Fiqh* ialah memahami hakikat tersembunyi; maksudnya mereka tak mengerti dalil-dalil iman sampai tahu kebenarannya."
+"x": "**Satu orang tertentu dan \"la yafqahun\".** Beliau menyebut bila \"al-munafiqun\" dibawa pada satu orang tertentu, yaitu 'Abdullah bin Ubay, boleh jadi Ibnu Ubay pernah beriman lalu kafir, sehingga penyandaran \"amanu\" hakiki dan \"tsumma\" bermakna jarak waktu. Tafri' \"fahum la yafqahun\" atas \"amanu tsumma kafaru\": kufur mereka sesudah iman dalam semua kemungkinan tadi menjadi sebab buruknya amal mereka dengan makna ba' sababiyyah, dan menjadi sebab hilangnya pemahaman mereka atas hakikat-hakikat nazhari dengan makna fa' tafri'. \"Al-fiqh\" ialah memahami hakikat yang tersembunyi. Maksudnya mereka tak memahami dalil-dalil iman sehingga mengetahui kebenarannya ⚠️ *(analisis beliau; gambaran orang munafik penuturan tafsir; saya relay saja)*."
 }
 ],
-"notes": [
-"Pembagian tingkatan munafik (tiga golongan) adalah analisis Ibnu Asyur berdasarkan perbedaan makna kata 'beriman'.",
-"Pernyataan tentang nasib golongan tertentu (bertobat atau tidak) hanya dugaannya ('la'alla')."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Ayat 4 — Tubuh yang memikat, ucapan yang manis, kayu yang disandarkan",
-"ref": "Al-Munafiqun: 4 · hlm. 238–242 (page_id 9844–9848)",
+"title": "Ayat 4 — \"Wa idza ra'aitahum tu'jibuka ajsamuhum\": tubuh yang memikat, hati yang kosong",
+"ref": "Al-Munafiqun (page_id 9844–9846) · At-Tahrir wa at-Tanwir",
 "ayat": [
 "وَإِذَا رَأَيْتَهُمْ تُعْجِبُكَ أَجْسَامُهُمْ وَإِنْ يَقُولُوا تَسْمَعْ لِقَوْلِهِمْ كَأَنَّهُمْ خُشُبٌ مُسَنَّدَةٌ يَحْسَبُونَ كُلَّ صَيْحَةٍ عَلَيْهِمْ هُمُ الْعَدُوُّ فَاحْذَرْهُمْ قَاتَلَهُمُ اللَّهُ أَنَّى يُؤْفَكُونَ (4)"
 ],
 "blocks": [
 {
 "t": "p",
-"x": "Ibnu Asyur: peralihan menjelaskan keadaan yang tak mereka tampakkan saat datang kepada Nabi tetapi tampak dari pengamatan; pembukaan pertama \"idza ja'aka\", ini \"idza ra'aytahum\". Kalimatnya berposisi *ihtiras* dan *tatmim* untuk menolak anggapan orang yang tertipu bentuk mereka. Ibnu Asyur menyebut syair Hassan \"jisim bighal wa ahlam 'ashafir\" (tubuh bagal, akal burung pipit) sebagai kemiripan, mungkin diambil dari ayat ini (dugaan beliau)."
+"x": "**Menyingkap keadaan yang tampak.** Menurut Ibnu Asyur, ayat ini berpindah menyingkap sebagian keadaan mereka yang tak mereka tampakkan ketika datang kepada Nabi ﷺ tetapi tampak dari pengamatan mereka. Penyingkapan pertama dibuka dengan \"idza ja'akal-munafiqun\" (ayat 1), dan yang ini dengan \"idza ra'aitahum\". Kalimat \"wa idza ra'aitahum\" diathafkan pada \"fahum la yafqahun\" sebagai ihtiras dan tatmim agar tak tertipu oleh bentuk lahiriah mereka, karena itu tubuh yang kosong dari kesempurnaan jiwa. Beliau menyebut syair Hassan yang barangkali mengambilnya dari ayat ini; syairnya tak saya salin ⚠️ *(analisis beliau; penisbatan syair kepada Hassan hanya dirujuk lewat beliau; syair tak saya salin; saya relay saja)*."
 },
 {
 "t": "p",
-"x": "Pembuka dengan huruf athaf menandakan dua sifat itu (tubuh dan fasih) tampak sebagai kesempurnaan padahal kekurangan karena tidak serasi dengan kesempurnaan yang semestinya; keindahan jiwa seperti keindahan bentuk hanya lahir dari keserasian. Khitab ayat ini kepada siapa pun yang melihat mereka, bukan Nabi ﷺ, karena Allah sudah memperlihatkan keadaan mereka kepada beliau (seperti Al-Kahfi 18). Kemungkinan yang dimaksud satu orang tertentu atau beberapa orang saja, karena tak mungkin semua munafik berparas indah. Ibnu Abbas: Ibnu Ubay gemuk, sehat, tampan, fasih; Al-Kalbi: Ibnu Ubay, Al-Jidd bin Qais, dan Mu'tab bin Qusyair; *Al-Kasysyaf*: para pemuka Madinah seperti Ibnu Ubay (⚠️ atsar ditandai)."
+"x": "**Dua sifat yang tampak kesempurnaan.** Beliau memilih athaf agar menunjukkan dua sifat ini disangka kesempurnaan padahal kekurangan, karena tak serasi dengan apa yang semestinya menjadi kesempurnaan; keindahan jiwa seperti keindahan bentuk hanya terwujud dengan keserasian antara kebaikan-kebaikan, kalau tidak, kadang yang baik berbalik menjadi sebab cela. Seruan dalam ayat ini untuk orang tak tertentu, mencakup siapa saja yang melihat mereka dari yang mungkin tertipu bentuk mereka, sehingga tak mencakup Nabi ﷺ karena Allah telah memberitahukan keadaan mereka dan menentukan siapa mereka, seperti seruan dalam Surah Al-Kahfi ayat 18 \"lawittala'ta 'alaihim lawallaita minhum firaran...\" ⚠️ *(analisis beliau; ayat sebagaimana beliau kutip; saya relay saja)*."
 },
 {
 "t": "p",
-"x": "\"Jika mereka berkata, engkau mendengarkan ucapan mereka\": *tasma'* mengandung makna *tushgi* (mendengarkan dengan teliti) karena kefasihan dan manis maknanya yang menyamarkan keadaan mereka. \"Seakan-akan mereka kayu yang disandarkan\": *isti'naf bayani* atas pertanyaan karena sifat itu tampak pujian; *khushub* jamak langka dari *khasyabah*; qira'at: jumhur dhammah dua kali, Qunbul dari Ibnu Katsir, Abu Amr, Al-Kisa'i, Ya'qub dengan sukun. *Musannadah* kayu yang disandarkan pada dinding: tebal, panjang, kuat, tetapi tak dipakai untuk atap atau menyangga dinding. Itu tasybih tamtsil: bagus dipandang, tak berguna; bila dilihat disangka ahli akal, keberanian, ilmu; bila diuji berbeda."
+"x": "**Siapa yang dimaksud.** Yang tampak, dhamir jamak bermaksud satu orang tertentu atau jumlah terbatas, karena sulit dibayangkan seluruh munafik berbentuk paling elok. Dari Ibnu 'Abbas: Ibnu Ubay bertubuh besar, sehat, tampan, dan fasih. Al-Kalbi berkata yang dimaksud Ibnu Ubay, Al-Jidd bin Qais, dan Mu'attib bin Qusyair, yang punya tubuh, penampilan, dan kefasihan. Dalam Al-Kasysyaf: dan sekelompok munafik semisal sifat Ibnu Ubay, para pemuka Madinah. \"Ajsam\" jamak \"jism\", yaitu yang dimaksud ketika ditunjuk atau yang punya panjang, lebar, dan dalam; telah lalu pada \"wa zadahu basthatan fil-'ilmi wal-jism\" di Surah Al-Baqarah ayat 247 ⚠️ *(riwayat Ibnu 'Abbas, nukilan Al-Kalbi, nama-nama tokoh, dan nukilan Al-Kasysyaf hanya dirujuk lewat beliau; belum saya cek; saya tak menilai derajatnya; saya tak menilai keimanan atau akhlak siapa pun hari ini; saya relay saja)*."
 },
 {
 "t": "p",
-"x": "**\"Mereka mengira setiap teriakan ditujukan kepada mereka.\"** Ibnu Asyur: *badal ba'dh* dari isi kalimat sebelumnya: batin mereka yang buruk menyelisihi lahir yang dipoles; pengecut dalam rupa pemberani. Karena niat jahat terhadap muslim, mereka selalu khawatir terbongkar, sehingga bila mendengar teriakan dalam sengketa atau pengumuman barang hilang, mereka takut itu serbuan terhadap mereka. *Kullu* di sini bermakna 'kebanyakan'; \"'alayhim\" adalah maf'ul kedua *yahsabun*, bukan berkaitan dengan *shayhah*. Ibnu Asyur mengutip syair an-Nabighah dan Al-Mutanabbi (\"jika buruk perbuatan seseorang, buruk pula prasangkanya\")."
+"x": "**\"Wa in yaqulu tasma' liqaulihim\".** Kalimat ini i'tiradh di antara \"wa idza ra'aitahum\" dan \"ka'annahum khusyubun musannadah\". Yang dimaksud mendengar di sini ialah mendengarkan dengan seksama karena bagusnya penjelasan mereka dan fasihnya ucapan mereka, disertai memperdaya dengan manisnya makna mereka untuk menutupi keadaan mereka di hadapan kaum muslimin. Lam pada \"liqaulihim\" mengandung makna \"tushghi\" (engkau mendengarkan): tanpa makna mendengarkan itu tak ada faedah mengabarkan mendengar ucapan ⚠️ *(analisis beliau; saya relay saja)*."
 },
 {
 "t": "p",
-"x": "**\"Merekalah musuh, maka waspadailah mereka.\"** Boleh isti'naf bayani (mengapa mereka takut? karena mereka musuh bebuyutan yang menilai muslim dengan cermin diri sendiri), boleh alasan, boleh isti'naf ibtida'i. *Al-'aduww* dengan *al* jinsiyyah menunjukkan kesempurnaan hakikat permusuhan pada mereka; musuh paling berbahaya yang menampakkan loyalitas. Maksud waspada: jangan tertipu lahir mereka sehingga kaum muslim membuka rahasia atau menerima nasihat mereka karena takut tipu daya; khitab untuk Nabi agar disampaikan kepada kaum muslim."
+"x": "**\"Ka'annahum khusyubun musannadah\".** Kalimat ini istinaf bayani, jawab atas pertanyaan yang muncul dari penyebutan bagusnya tubuh dan fasihnya ucapan mereka, karena itu bentuk pujian dan tak cocok dengan celaan sebelumnya, sehingga pendengar menunggu yang datang sesudahnya. Boleh pula ia hal dari dhamir dua orang ketiga pada \"ra'aitahum tu'jibuka ajsamuhum\". Maknanya: bagusnya bentuk mereka tak bermanfaat bagi diri mereka maupun kaum muslimin. \"Khusyub\" dengan dhammah pada kha dan syin jamak \"khasyabah\", jamak yang langka. Dikatakan juga \"khusyb\" dengan dhammah lalu sukun, jamak \"khasyabah\" pula seperti \"budn\" jamak \"badanah\". Jumhur membacanya dengan dua dhammah; Qunbul dari Ibnu Katsir, Abu 'Amr, Al-Kisa'i, dan Ya'qub dengan dhammah lalu sukun ⚠️ *(penisbatan qira'at hanya dirujuk lewat beliau; belum saya cek; saya relay saja)*."
 },
 {
 "t": "p",
-"x": "**\"Qatalahumullah anna yu'fakun.\"** *Tadzyil*; kalimat itu asalnya doa kebinasaan, tetapi lazim dipakai untuk takjub atas keburukan keadaan, seperti *tsakilat-hu ummuh*, *tarabat yaminuh* (majaz mursal berlapis, kinayah ramziyyah). *Anna* istifham tempat yang di sini bermakna *kayfa* dan dipakai ta'ajjub; *yu'fakun*: dipalingkan (*afaka*) dari petunjuk, yakni bagaimana mereka atau penyesat mereka bisa memalingkan diri dari petunjuk padahal dalilnya jelas; serupa dengan At-Taubah."
+"x": "**Kayu yang disandarkan.** \"Al-musannadah\" ialah yang disandarkan ke dinding atau semisalnya, yakni dimiringkan kepadanya, sehingga tebal, panjang, dan kuat tetapi tak bermanfaat bagi atap maupun untuk menopang dinding. Mereka diserupakan dengan kayu yang disandarkan sebagai tasybih tamtsil dalam bagusnya pemandangan dan sia-sianya, menunjukkan bahwa tubuh yang mengagumkan dan ucapan yang didengarkan sama-sama kosong dari manfaat seperti kosongnya kayu yang disandarkan dari faedah. Bila kalian melihat mereka, kalian mengira mereka punya akal, keberanian, ilmu, dan pengetahuan; bila kalian menguji mereka, kalian mendapati sebaliknya, maka jangan terlalu memperhatikan mereka ⚠️ *(analisis beliau; gambaran orang munafik penuturan tafsir; saya tak menilai keimanan atau akhlak siapa pun hari ini; saya relay saja)*."
+},
+{
+"t": "p",
+"x": "**\"Yahsabuna kulla shaihatin 'alaihim\".** Kalimat ini kedudukannya seperti badal ba'dh dari isi \"ka'annahum khusyubun musannadah\", yakni menyalahi batin mereka yang buruk dengan lahir yang dipoles: mereka penakut dalam rupa pemberani. Ini termasuk yang dibongkar surah ini dari isi hati mereka, dan walau cara susunannya beragam, semuanya sama dalam mengingatkan rahasia mereka. \"Ash-shaihah\" satu kali teriakan. Karena buruknya yang mereka sembunyikan berupa permusuhan kepada kaum muslimin, mereka selalu was-was takut urusan mereka terbongkar di hadapan kaum muslimin, sehingga mereka dalam takut dan gelisah; bila mendengar teriakan dalam pertengkaran atau pengumuman barang hilang, mereka khawatir itu serbuan kaum muslimin untuk menimpakan sesuatu kepada mereka. Kata \"kulla\" di sini bermakna kebanyakan, karena mereka hanya was-was takut dari teriakan yang tak mereka ketahui sebabnya, seperti dipakai An-Nabighah dalam satu syair yang tak saya salin. \"'Alaihim\" zharf mustaqirr, maf'ul kedua dari \"yahsabuna\", bukan terkait pada \"shaihah\" ⚠️ *(analisis beliau; penisbatan syair An-Nabighah hanya dirujuk lewat beliau; syair tak saya salin; gambaran orang munafik penuturan tafsir; saya tak menilai keimanan siapa pun hari ini)*."
+},
+{
+"t": "p",
+"x": "**\"Humul-'aduwwu fahdzarhum\".** Boleh ia istinaf bayani yang lahir dari \"yahsabuna kulla shaihatin 'alaihim\", karena kalimat itu karena anehnya menimbulkan pertanyaan tentang sebab gelisah dan takut mereka dari semua yang dibayangkan sebagai kekuatan kaum muslimin; maka dijawab: karena mereka musuh keras bagi kaum muslimin, melihat kaum muslimin dengan cermin jiwa mereka sendiri. Sebagaimana mereka menunggu-nunggu bencana menimpa kaum muslimin dan berharap menimpakan kerugian kepada mereka sambil menampakkan kasih, begitu pula mereka menyangka kaum muslimin menunggu-nunggu dan menyimpan serangan terhadap mereka, seperti kata Abu Ath-Thayyib dalam satu syair yang tak saya salin. Boleh juga kalimat itu seperti 'illah bagi \"yahsabuna kulla shaihatin 'alaihim\", atau istinaf ibtida'i yang menyebut satu keadaan mereka yang penting diketahui kaum muslimin agar mereka mengambil tafri' \"fahdzarhum\". Dalam semua kemungkinan susunan kalimat memenuhi tujuan membongkar isi hati mereka ⚠️ *(analisis beliau; penisbatan syair kepada Abu Ath-Thayyib hanya dirujuk lewat beliau; syair tak saya salin; saya relay saja)*."
+},
+{
+"t": "p",
+"x": "**\"Al-'aduww\" dan perintah waspada.** Ta'rif pada \"al-'aduww\" ta'rif jins yang menunjukkan penetapan kesempurnaan hakikat musuh pada mereka, karena musuh yang paling memusuhi ialah musuh yang menampakkan loyalitas padahal di balik rusuknya ada penyakit menahun. Atas makna itu perintah waspada disusun. \"Al-'aduww\" nama yang dipakai untuk satu dan banyak. Yang dimaksud ialah waspada dari tertipu penampilan luar mereka yang memikat, supaya kaum muslimin tak membukakan rahasia kepada mereka dan tak menerima nasihat mereka karena takut tipu daya. Seruannya kepada Nabi ﷺ agar menyampaikannya kepada kaum muslimin sehingga mereka waspada ⚠️ *(analisis beliau; saya tak menilai keimanan atau akhlak siapa pun hari ini; saya relay saja)*."
+},
+{
+"t": "p",
+"x": "**\"Qatalahumullah anna yu'fakun\".** Ini tadzyil, karena menghimpun secara ringkas yang mencukupkan dari menghitung celaan mereka seperti \"ulaika alladzina ya'lamullahu ma fi qulubihim\" (An-Nisa' ayat 63), dibawa untuk membuat takjub atas keadaan mereka yang jauh terbenam dalam kesesatan dan kebodohan karena menyimpang dari yang benar. Maka takjub dibuka dengan kalimat yang asalnya doa kebinasaan dan pemusnahan, tetapi yang dominan ialah pemakaiannya untuk takjub atau membuat takjub dari buruknya keadaan yang ditarik pemiliknya untuk dirinya sendiri, seperti banyak kata yang berbentuk doa buruk dipakai untuk takjub atas perbuatan atau ucapan tercela, misalnya \"tsakilat-hu ummuh\", \"wailu ummih\", dan \"taribat yamin-uh\". Pemakaian itu majaz mursal karena keterkaitan antara sampainya keadaan pada keburukan dan mendoakan kebinasaan pemiliknya, sebab tak ada manfaat baginya dan bagi manusia dalam keberadaannya; lalu keterkaitan antara doa kebinasaan dan takjub atas buruknya keadaan. Maka itu keterkaitan dua tingkat, yaitu kinayah ramziyyah. \"Anna\" di sini isim istifham tentang tempat, asalnya zharf makna tempat dan banyak dimuat makna istifham, kadang untuk tempat majazi sehingga ditafsirkan \"kaifa\" seperti \"anna hadza\" di Surah Ali 'Imran ayat 165 dan \"anna lahumudz-dzikra\" di Surah Ad-Dukhan ayat 13. Istifham di sini dipakai untuk takjub secara majaz mursal, karena hal yang menakjubkan lazimnya ditanyakan bagaimana terjadinya. Kalimat \"anna yu'fakun\" penjelas takjub global dari \"qatalahumullah\" ⚠️ *(analisis beliau; ucapan \"qatalahumullah\" sebagai kinayah penuturan beliau bukan seruan kekerasan; ayat sebagaimana beliau kutip; saya relay saja)*."
+},
+{
+"t": "p",
+"x": "**\"Yu'fakun\".** Maknanya dipalingkan; dikatakan \"afakahu\" bila memalingkan dan menjauhkannya. Yang dimaksud: dipalingkan dari petunjuk, yakni bagaimana mungkin mereka memalingkan diri dari petunjuk, atau bagaimana mungkin yang menyesatkan mereka memalingkan mereka dari petunjuk padahal dalilnya jelas. Ayat serupa telah lalu di Surah Bara'ah ⚠️ *(analisis beliau; saya relay saja)*."
 }
 ],
-"notes": [
-"⚠️ Atsar Ibnu Abbas dan Al-Kalbi tentang rupa munafik hanya ditandai; saya tidak menyebut nama lain di luar yang disebut Ibnu Asyur.",
-"Penilaian tentang kelompok yang dimaksud 'satu orang atau beberapa' adalah dugaan Ibnu Asyur ('yazhhar').",
-"Bagian syair dan nahwu diringkas."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Ayat 5–6 — Diseru memohon ampun, mereka memalingkan kepala; kamu mohonkan atau tidak sama saja",
-"ref": "Al-Munafiqun: 5–6 · hlm. 243–246 (page_id 9849–9852)",
+"title": "Ayat 5 — \"Wa idza qila lahum ta'alau yastaghfir lakum rasulullah lawwau ru'usahum\": mereka memalingkan kepala",
+"ref": "Al-Munafiqun (page_id 9849–9850) · At-Tahrir wa at-Tanwir",
 "ayat": [
-"وَإِذَا قِيلَ لَهُمْ تَعَالَوْا يَسْتَغْفِرْ لَكُمْ رَسُولُ اللَّهِ لَوَّوْا رُءُوسَهُمْ وَرَأَيْتَهُمْ يَصُدُّونَ وَهُمْ مُسْتَكْبِرُونَ (5)",
+"وَإِذَا قِيلَ لَهُمْ تَعَالَوْا يَسْتَغْفِرْ لَكُمْ رَسُولُ اللَّهِ لَوَّوْا رُءُوسَهُمْ وَرَأَيْتَهُمْ يَصُدُّونَ وَهُمْ مُسْتَكْبِرُونَ (5)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Keadaan ketiga.** Menurut Ibnu Asyur, ini keadaan mereka dalam membangkang, menjauhi Rasul ﷺ, dan berpaling dari merenungkan akhirat, apalagi bersiap meraih kemenangan di dalamnya. \"Ta'alau\" permintaan agar yang diseru hadir di sisi pemintanya; asalnya kata perintah dari \"at-ta'ali\", yakni memaksakan diri meninggi atau naik, lalu makna itu dilupakan dan hanya berarti meminta hadir, sehingga menetap pada satu keadaan dan menjadi isim fi'il; telah lalu pada \"qul ta'alau atlu ma harrama rabbukum 'alaikum\" di Surah Al-An'am ayat 151. Permintaan ini menunjukkan itu keadaan ketika mereka menyendiri di tengah jamaah mereka. Maka ia tujuan ketiga dari penjelasan beragam keadaan itu, dan dibuka dengan \"idza\" seperti dua tujuan sebelumnya, \"idza ja'akal-munafiqun\" (ayat 1) dan \"idza ra'aitahum tu'jibuka ajsamuhum\" (ayat 4) ⚠️ *(analisis beliau; ayat sebagaimana beliau kutip; saya relay saja)*."
+},
+{
+"t": "p",
+"x": "**Siapa yang berkata.** Yang mengatakan itu kepada mereka boleh jadi sebagian kaum muslimin yang menasihati mereka, boleh jadi sebagian dari mereka sendiri yang telah mendapat petunjuk dan ingin kembali. Dikatakan pula yang diajak bicara ialah 'Abdullah bin Ubay bin Salul, seperti yang telah lalu tentang penyebutan munafik dalam bentuk jamak pada \"idza ja'akal-munafiqun\". Maknanya: pergilah kepada Rasulullah dan mintalah istighfar untuk kalian. Ini menunjukkan secara iqtidha' bahwa yang dimaksud: bertobatlah dari nifaq, ikhlaskan iman, dan mintalah Rasulullah memohonkan ampun atas yang terlanjur dari kalian; maka yang mengatakan itu mengetahui kemunafikan mereka, seperti \"wa idza qila lahum aminu kama amanan-nas qalu anu'minu kama amanas-sufaha'\" di Surah Al-Baqarah ayat 13. Yang dimaksud istighfar bukan memaafkan ucapan 'Abdullah bin Ubay \"layukhrijannal-a'azzu minhal-adzall\", karena Ibnu Ubay pergi kepada Rasulullah ﷺ dan berlepas dari mengucapkannya, dan karena tak serasi dengan \"lan yaghfirallahu lahum\" (ayat 6) ⚠️ *(analisis beliau; saya tak menilai keimanan siapa pun hari ini; saya relay saja)*."
+},
+{
+"t": "p",
+"x": "**\"Lawwau ru'usahum\".** Memalingkan kepala ialah memiringkannya ke arah selain hadapan pembicara sebagai berpaling dari ucapannya, yakni mereka enggan memohon ampun karena tetap di atas nifaq, atau karena tak mau menarik ucapan keji yang mereka ucapkan terhadap kaum muslimin, atau agar tak dipaksa mengakui kemunafikan yang dituduhkan kepada mereka. Jumhur membaca \"lawwau\" dengan tasydid waw pertama, bentuk mubalaghah dari \"lawa\" yang menunjukkan banyaknya memalingkan, yakni banyak dari mereka memalingkan kepala. Nafi' dan Rauh dari Ya'qub membaca dengan meringankan waw pertama, cukup dengan menyandarkan kata kerja kepada dhamir jamak. Seruan pada \"wa ra'aitahum\" untuk orang tak tertentu, yakni wahai siapa pun yang melihat mereka saat itu. Kalimat \"wa hum mustakbirun\" hal dari dhamir \"yashuddun\", yakni berpaling seperti orang sombong dari meminta istighfar ⚠️ *(penisbatan qira'at hanya dirujuk lewat beliau; belum saya cek; saya relay saja)*."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 6 — \"Sawa'un 'alaihim astaghfarta lahum am lam tastaghfir lahum\": sama saja bagi mereka",
+"ref": "Al-Munafiqun (page_id 9850–9851) · At-Tahrir wa at-Tanwir",
+"ayat": [
 "سَوَاءٌ عَلَيْهِمْ أَسْتَغْفَرْتَ لَهُمْ أَمْ لَمْ تَسْتَغْفِرْ لَهُمْ لَنْ يَغْفِرَ اللَّهُ لَهُمْ إِنَّ اللَّهَ لَا يَهْدِي الْقَوْمَ الْفَاسِقِينَ (6)"
 ],
 "blocks": [
 {
 "t": "p",
-"x": "**Ayat 5.** Ibnu Asyur: keadaan ketiga dari keadaan mereka yang dibuka dengan *idza*, yaitu pembangkangan dan menjauhi Rasul serta enggan memikirkan akhirat. *Ta'alaw* ajakan hadir; asalnya fi'il amr dari *ta'ali* (mengangkat diri), kemudian dilupakan asalnya dan jadi ism fi'il (seperti Al-An'am 151). Siapa yang berkata kepada mereka? Boleh sebagian muslim yang menasihati, boleh sebagian dari mereka yang sudah mendapat petunjuk. Ibnu Asyur memahami ajakan: bertobatlah dari kemunafikan, ikhlaskan iman, lalu mintalah Rasulullah memohonkan ampun. Ia menjelaskan permintaan ampun di sini bukan agar memaafkan ucapan Ibnu Ubay (\"yang mulia akan mengusir yang hina\") karena ia sudah menyangkalnya dan itu tak selaras dengan ayat 6 \"tak akan Allah mengampuni mereka\"."
+"x": "**Kalimat sela.** Menurut Ibnu Asyur, \"sawa'un 'alaihim astaghfarta lahum am lam tastaghfir lahum\" kalimat i'tiradh di antara hikayat keadaan mereka, yang lahir karena kaitan dengan \"wa idza qila lahum ta'alau yastaghfir lakum rasulullah lawwau ru'usahum\". Susunan \"sawa'un 'alaihi akadza am kadza\" dan semacamnya telah menjadi seperti perumpamaan, sehingga kata-kata ini dipakai bersama dhamir yang sesuai dari yang dikabarkan; maknanya samanya dua perkara bagi yang dikenai huruf \"'ala\", karena itu disusul kalimat yang menerangkan arah kesamaan itu, seperti \"lan yaghfirallahu lahum\" dan \"la yu'minun\" di Surah Al-Baqarah ayat 6, serta \"sawa'un 'alaihim a-andzartahum am lam tundzirhum la yu'minun\" di Surah Yasin ayat 10. Adapun bait yang dinisbatkan kepada Butsainah dalam meratapi Jamil bin Ma'mar, beliau tak mengira riwayatnya sahih; baitnya tak saya salin ⚠️ *(analisis nahwu beliau; penisbatan syair kepada Butsainah hanya dirujuk lewat beliau; syair tak saya salin; saya relay saja)*."
 },
 {
 "t": "p",
-"x": "*Lawwaw ru'usahum* (memalingkan kepala) adalah menolak bicara: enggan memohon ampun karena tetap pada kemunafikan, tak mau menarik kata-kata buruk tentang muslim, atau agar tak dituntut mengakui kemunafikan. Qira'at: jumhur tasydid *lawwaw* (banyak yang memalingkan), Nafi' dan Rauh dari Ya'qub dengan takhfif. Khitab \"ra'aytahum\" untuk siapa pun. \"Padahal mereka sombong\" adalah hal dari *yashuddun*."
+"x": "**Hamzah taswiyah dan makna \"'ala\".** \"Sawa'\" isim bermakna \"musawin\", umumnya diperlakukan seperti benda mati sehingga khabarnya tak berubah: \"huma sawa'\", \"hum sawa'\"; janggal ucapan \"sawa'ain\". \"'Ala\" pada \"'alaihim\" bermakna tetapnya sifat, jadi maknanya \"sawa'un fihim\". Hamzah pada \"astaghfarta lahum\" asalnya hamzah istifham: sama saja bagi mereka pertanyaan si penanya tentang terjadinya istighfar untuk mereka dan pertanyaan tentang tak terjadinya. Itu istifham majazi yang dipakai kinayah untuk sedikitnya perhatian pada kedua keadaan, dengan petunjuk lafaz \"sawa'\", maka ahli nahwu menamai hamzah ini hamzah taswiyah. Telah lalu pada \"inna alladzina kafaru sawa'un 'alaihim a-andzartahum am lam tundzirhum\" di Surah Al-Baqarah ayat 6, yakni sama saja bagi mereka istighfarmu untuk mereka dan tidaknya. \"'Ala\" untuk isti'la' majazi, yakni tamakkun dan talabbus, kembali ke makna \"'inda\", seperti \"sawa'un 'alayya aradhitu am ghadhibtu\" dan \"sawa'un 'alaina awa'azhta am lam takum minal-wa'izhin\" di Surah Asy-Syu'ara' ayat 136 ⚠️ *(analisis nahwu beliau; ayat sebagaimana beliau kutip; saya relay saja)*."
 },
 {
 "t": "p",
-"x": "**Ayat 6.** Kalimat sisipan: \"sama saja bagi mereka, engkau mohonkan ampun atau tidak\". Rangkaian *sawa'un 'alayhi a-...am* seperti peribahasa; menunjukkan kesamaan dua perkara bagi yang disebut dengan *'ala*, lalu diikuti kalimat yang menjelaskan sisi kesamaan (*lan yaghfirallahu lahum*, seperti *la yu'minun* di Al-Baqarah 6 dan Yasin 10). *Hamzah istighfar* asalnya hamzah istifham yang dipakai untuk tasiwiyyah, kinayah dari sedikitnya perhatian pada kedua keadaan; *'ala* berarti tamakkun (menetap) dan kembali ke makna 'inda (seperti Asy-Syu'ara 136). Ibnu Asyur menyebut syair yang dinisbahkan kepada Butsainah dan menyangsikan keabsahan riwayatnya."
+"x": "**\"Lan yaghfirallahu lahum\".** Kalimat ini i'tiradh di antara \"sawa'un 'alaihim\" dan \"humul-ladzina yaqulun\" (ayat 7); ia ancaman bagi mereka dan balasan atas peremehan mereka terhadap istighfar Rasulullah ﷺ. Lalu \"lan yaghfirallahu lahum, innallaha la yahdil-qaumal-fasiqin\" kalimat istinaf ibtida'i tentang satu keadaan mereka. Kalimat \"innallaha la yahdil-qaumal-fasiqin\" menjadi 'illah tidak diampuninya mereka, karena Allah murka kepada mereka sehingga menghalangi mereka dari kelembutan dan perhatian ⚠️ *(analisis beliau; ancaman dan ketiadaan ampunan penuturan tafsir; saya tak menilai keimanan siapa pun hari ini; saya relay saja)*."
 },
 {
 "t": "p",
-"x": "\"Tak akan Allah mengampuni mereka\" adalah ancaman dan balasan atas sikap meremehkan istighfar Rasulullah ﷺ; \"Allah tidak memberi petunjuk kaum fasik\" adalah alasan: Allah murka sehingga menghalangi mereka dari kelembutan dan perhatian-Nya. (Ibnu Asyur menyebut ayat ini tentang kaum munafik tertentu pada masa itu; saya tidak memperluasnya.)"
-},
-{
-"t": "p",
-"x": "[Catatan: Ibnu Asyur tidak membahas rincian hadits ayat-ayat istighfar untuk munafik di bagian ini; saya hanya menyampaikan yang ada di halaman.]"
+"x": "**Kelanjutan alasan tak diampuni.** Beliau menegaskan bahwa \"innallaha la yahdil-qaumal-fasiqin\" menjadi sebab tak diampuninya mereka: Allah murka kepada mereka sehingga menghalangi mereka dari kelembutan dan perhatian ⚠️ *(ucapan beliau; ancaman penuturan tafsir; saya tak menilai keimanan siapa pun hari ini; saya relay saja)*."
 }
 ],
-"notes": [
-"Pemahaman ajakan 'bertobat lalu minta didoakan' dan alasan bahwa istighfar ini bukan terkait ucapan Ibnu Ubay adalah ijtihad Ibnu Asyur.",
-"Syair Butsainah dan pembahasan tasiwiyyah diringkas."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Ayat 7–8 — \"Jangan nafkahi yang bersama Rasulullah\" dan \"yang mulia akan mengusir yang hina\"",
-"ref": "Al-Munafiqun: 7–8 · hlm. 246–250 (page_id 9852–9856)",
+"title": "Ayat 7 — \"Humul-ladzina yaqulun la tunfiqu 'ala man 'inda rasulillah hatta yanfaddu\": jangan berinfak sampai mereka bubar",
+"ref": "Al-Munafiqun (page_id 9852–9854) · At-Tahrir wa at-Tanwir",
 "ayat": [
-"هُمُ الَّذِينَ يَقُولُونَ لَا تُنْفِقُوا عَلَى مَنْ عِنْدَ رَسُولِ اللَّهِ حَتَّى يَنْفَضُّوا وَلِلَّهِ خَزَائِنُ السَّمَاوَاتِ وَالْأَرْضِ وَلَكِنَّ الْمُنَافِقِينَ لَا يَفْقَهُونَ (7)",
+"هُمُ الَّذِينَ يَقُولُونَ لَا تُنْفِقُوا عَلَى مَنْ عِنْدَ رَسُولِ اللَّهِ حَتَّى يَنْفَضُّوا وَلِلَّهِ خَزَائِنُ السَّمَاوَاتِ وَالْأَرْضِ وَلَكِنَّ الْمُنَافِقِينَ لَا يَفْقَهُونَ (7)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Ucapan di perkumpulan mereka.** Menurut Ibnu Asyur, ini juga termasuk ucapan mereka di perkumpulan mereka, yang mereka katakan kepada saudara-saudara mereka yang dahulu berinfak kepada fakir kaum muslimin demi berpura-pura Islam, seakan sebagian berkata kepada sebagian: tampakkan Islam tanpa berinfak, seperti ucapan mereka kepada yang berkata \"ta'alau yastaghfir lakum rasulullah\" (ayat 5), karena itu ayat ini diikutkan setelahnya. Dalam hadits-hadits sahih disebut bahwa yang mengucapkannya 'Abdullah bin Ubay bin Salul, sebagaimana telah lalu di awal tafsir surah ini, sehingga penyandaran ucapan kepada dhamir munafik karena mereka menerimanya darinya sebab ia pemimpin munafik, atau ucapan itu tersebar di kalangan munafik lalu mereka menyebarkannya di antara kaum muslimin ⚠️ *(penilaian riwayat sahih hanya dirujuk lewat beliau; belum saya cek; saya tak menilai keimanan atau akhlak siapa pun hari ini; saya relay saja)*."
+},
+{
+"t": "p",
+"x": "**Kedudukan kalimat dan bentuk dhamir.** Kalimat ini istinaf ibtida' yang mengungkap makar dan buruknya batin mereka, berpindah dari menggambarkan berpalingnya mereka ketika mendekat kepada Rasul ﷺ kepada warna lain dari kufur mereka, yaitu makar terhadap agama dalam rupa nasihat. Kalimat dibuka dengan dhamir jelas \"hum\", tak cukup dengan yang tersembunyi pada \"yaqulun\", sebagai memperlakukan mereka dengan kebalikan maksud mereka: mereka menutupi makar dengan menampakkan maksud menasihati, maka Allah membongkarnya dengan terang tambahan, seakan dikatakan \"Aku tahu kalian mengatakan ini\". Menampakkan dhamir juga sindiran teguran seperti \"antum qaddamtumuhu lana fabi'sal-qarar\" (Shad ayat 60), agar kalimat ismiyyah menunjukkan tetapnya kabar, agar isim maushul menunjukkan bahwa mereka dikenal dengan shilah ini, dan bentuk mudhari' pada \"yaqulun\" menunjukkan ucapan itu terulang dari mereka untuk disebarkan ⚠️ *(analisis beliau; ayat sebagaimana beliau kutip; saya relay saja)*."
+},
+{
+"t": "p",
+"x": "**\"Man 'inda rasulillah\" dan riwayat Al-Bukhari.** Yang dimaksud ialah yang berada dalam tanggungan beliau seperti Ahlush-Shuffah dan orang-orang miskin dari kalangan badui yang bergabung ke Madinah, atau sekelompok badui yang dibiayai Rasulullah ﷺ dalam perang Bani Al-Mushthaliq. Al-Bukhari meriwayatkan dari Zaid bin Arqam: kami keluar bersama Nabi ﷺ dalam suatu perjalanan yang menimpa orang-orang kesulitan, lalu 'Abdullah bin Ubay berkata jangan berinfak kepada yang di sisi Rasulullah sampai mereka bubar dari sekelilingnya. Beliau menilai itu ucapan makar, karena lahirnya bermaksud mengasihani Rasulullah ﷺ dari beban membiayai orang badui yang singgah kepada beliau, sedangkan batinnya ingin menjauhkan orang badui dari menerima bimbingan kenabian atau dari menguatnya kaum muslimin dengan mereka, atau membubarkan fakir Muhajirin agar melemahkan sebagian kekuatan kaum muslimin. Beliau menyebut riwayat-riwayat hadits Zaid saling bercampur. Lafaz \"rasulillah\" menunjukkan itu keluar dari 'Abdullah bin Ubay dan yang bersamanya dengan lafaz ini bila mereka mengucapkannya terang-terangan di hadapan khalayak kaum muslimin, karena saat itu mereka berpura-pura Islam ⚠️ *(riwayat Al-Bukhari dan perincian hanya dirujuk lewat beliau; belum saya cek; saya tak menilai derajatnya; konteks sejarah; saya relay saja)*."
+},
+{
+"t": "p",
+"x": "**\"Hatta yanfaddu\".** \"Hatta\" dipakai untuk ta'lil secara majaz mursal, karena makna \"hatta\" berakhirnya perbuatan yang disebut sebelumnya, dan akhir perbuatan membuat pelaku berhenti bila sampai padanya, sehingga ia sebab berhenti dan 'illahnya; maksudnya bukan \"bila mereka bubar maka berinfaklah kepada mereka\". \"Al-infidhadh\" berarti bercerai-berai dan menjauh ⚠️ *(analisis beliau; saya relay saja)*."
+},
+{
+"t": "p",
+"x": "**\"Wa lillahi khazainus-samawati wal-ardh\".** Kalimat ini diathafkan pada \"humul-ladzina yaqulun la tunfiqu 'ala man 'inda rasulillah\" sebagai pembatalan makar munafik pada yang mereka maksud dari ucapan mereka yang berpura-pura menasihati kaum muslimin. Maksudnya: andai tipu daya mereka berjalan atas kaum muslimin sehingga mereka dan sebagian muslimin menahan infak untuk orang badui dan yang berlindung kepada Rasulullah dari orang-orang yang membutuhkan, Rasulullah ﷺ tetap tak memutus infak kepada mereka, dan itu kebiasaan beliau, sebagaimana ditunjukkan hadits Umar bin Al-Khaththab: seorang laki-laki datang kepada Rasulullah ﷺ meminta pemberian, beliau menjawab tak ada apa-apa pada beliau tetapi belilah atas tanggunganku, bila datang sesuatu kepadaku aku melunasinya. Umar berkata bahwa Allah tak membebanimu yang tak mampu kau lakukan, dan Nabi tak suka ucapan Umar. Seorang Anshar berkata, \"berinfaklah wahai Rasulullah dan jangan takut kekurangan dari Pemilik 'Arsy\". Rasulullah tersenyum dan tampak kegembiraan di wajah beliau karena ucapan orang Anshar, lalu bersabda, \"dengan inilah aku diperintah\". Itu riwayat At-Tirmidzi dalam kitab Asy-Syama'il. Beliau menilai ini jawaban dengan cara naqdh atas ucapan mereka menurut istilah adab bahts ⚠️ *(hadits riwayat At-Tirmidzi hanya dirujuk lewat beliau; belum saya cek; saya tak menilai derajatnya; saya relay saja)*."
+},
+{
+"t": "p",
+"x": "**\"Khazain\" dan pembatasan.** \"Khazain\" jamak \"khizanah\" dengan kasrah kha, yaitu rumah tempat menyimpan makanan; Allah berfirman \"qalaj'alni 'ala khazainil-ardh\" di Surah Yusuf ayat 55. Dipakai juga untuk peti besar penyimpan harta dan, secara perluasan, untuk rumah-rumah buku dan peti-petinya; dari sini ada dalam hadits sharf di Al-Muwaththa' \"sampai bendaharaku datang dari Al-Ghabah\". \"Khazainus-samawat\" tempat-tempat sebab datangnya rezeki: hujan, sinar matahari, angin yang baik, sehingga membuahkan melimpahnya buah dan biji-bijian, suburnya padang gembala, dan bertambahnya ternak. Adapun \"khazainul-ardh\" ialah lumbung, gudang bawah tanah, dan harta karun, serta negeri-negeri yang Allah bukakan bagi Rasul-Nya ﷺ dan yang diberikan Allah sebagai fai' dari penduduk kampung. Lam pada \"lillah\" lam milik, yakni pengelolaan semua itu milik Allah. Karena berinfak kepada fakir kaum muslimin membantu tegaknya agama yang Allah utus Rasul-Nya dengannya, mengabarkan bahwa gudang-gudang milik Allah merupakan kinayah dari Allah memudahkan bagi Rasul-Nya hasil yang beliau infakkan darinya, sebagaimana ditunjukkan sabda beliau ketika orang Anshar berkata, \"dengan inilah aku diperintah\", melalui zakat kaum muslimin, ghanimah peperangan, negeri-negeri yang dibukakan Allah dengan kebaikannya, dan fai' tanpa perang ⚠️ *(perincian beliau; hadits Al-Muwaththa' hanya dirujuk lewat beliau; belum saya cek; gambaran rezeki penuturan tafsir; saya relay saja)*."
+},
+{
+"t": "p",
+"x": "**\"Wa lakinnal-munafiqina la yafqahun\".** Mendahulukan majrur pada \"wa lillahi khazainus-samawati wal-ardh\" menunjukkan qashr qalb, yaitu membalik konsekuensi ucapan mereka, bukan ucapan terangnya. Ketika munafik berkata \"la tunfiqu 'ala man 'inda rasulillah\", mereka mengira bila memutus infak kepada yang di sisi Rasulullah maka Rasul tak punya bahan berinfak kepada mereka; maka Allah memberi tahu Rasul-Nya secara langsung dan memberi tahu mereka secara mengikuti bahwa rezeki di sisi Allah lebih besar dan lebih luas. Istidrak \"wa lakinnal-munafiqina la yafqahun\" menghapus sangkaan bahwa ucapan mereka lahir dari penglihatan batin dan keyakinan bahwa terputusnya infak mereka kepada yang berlindung pada Rasul memutus rezeki mereka sehingga mereka bubar, dengan dasar bahwa kemampuan berinfak terbatas pada mereka sebagai pemilik harta; mereka lalai dari banyaknya sebab kaya dan sebab miskin. Maknanya: mereka tak menangkap perincian dan kehalusan hal-hal yang dapat dipahami. Maf'ul \"yafqahun\" dibuang, yakni mereka tak memahami itu, yaitu isi \"wa lillahi khazainus-samawati wal-ardh\", atau kata kerja diperlakukan lazim sebagai mubalaghah dalam meniadakan pemahaman segala sesuatu dari mereka dalam setiap keadaan ⚠️ *(analisis beliau; saya tak menilai keimanan siapa pun hari ini; saya relay saja)*."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 8 — \"Yaqulun la'in raja'na ilal-madinati layukhrijannal-a'azzu minhal-adzall\": ucapan tentang yang lebih mulia dan yang hina",
+"ref": "Al-Munafiqun (page_id 9855) · At-Tahrir wa at-Tanwir",
+"ayat": [
 "يَقُولُونَ لَئِنْ رَجَعْنَا إِلَى الْمَدِينَةِ لَيُخْرِجَنَّ الْأَعَزُّ مِنْهَا الْأَذَلَّ وَلِلَّهِ الْعِزَّةُ وَلِرَسُولِهِ وَلِلْمُؤْمِنِينَ وَلَكِنَّ الْمُنَافِقِينَ لَا يَعْلَمُونَ (8)"
 ],
 "blocks": [
 {
 "t": "p",
-"x": "**Ayat 7.** Ibnu Asyur: ini juga ucapan mereka dalam pertemuan mereka kepada saudara-saudara yang memberi nafkah kepada fakir muslim sebagai kepura-puraan Islam; seolah mereka berkata: tampakkan Islam tanpa berinfak. Dalam hadits-hadits shahih penuturnya Abdullah bin Ubay (seperti di awal surah), dan penyandarannya kepada kata ganti munafik karena mereka menerimanya dari pemimpin mereka atau menyebar di antara mereka lalu disebarkan kepada muslim (⚠️ penilaian dan hadits ditandai). Kalimat ini pembuka baru yang menyingkap makar dan buruknya niat; kata ganti *hum* disebut jelas agar membongkar tipu daya yang tersembunyi di balik pura-pura menasihati dan sebagai ejekan; sighat mudhari' menunjukkan mereka mengulang ucapan itu untuk menyebarkannya."
+"x": "**Ucapan Ibnu Ubay.** Menurut Ibnu Asyur, ini istinaf kedua dengan gaya penghitungan dan pengulangan, karena itu tak diathafkan, dan yang seperti ini banyak di tempat teguran. Ini gambaran buruknya niat mereka: mereka ingin mengancam dan merusak ketulusan serta persaudaraan Anshar dengan Muhajirin dengan melemparkan bisikan itu ke jiwa Anshar sebagai benih fitnah dan perpecahan, memanfaatkan pertikaian kecil antara dua orang dari sekutu dua pihak. Ucapan yang dihikayatkan di sini keluar dari 'Abdullah bin Ubay bin Salul ketika sekutu Muhajirin memukul sekutu Anshar, sebagaimana telah lalu dalam sebab turun surah ini dan pada \"humul-ladzina yaqulun la tunfiqu\" (ayat 7), maka penyandaran ucapan kepada dhamir munafik di sini sama seperti di sana. Bentuk mudhari' dalam hikayat ucapan ini untuk menghadirkan keadaan yang mengherankan, seperti \"yujadilunna fi qaumi Luth\" di Surah Hud ayat 74. \"Al-madinah\" ialah kota mereka yang dikenal, yaitu Yatsrib ⚠️ *(penentuan peristiwa dan tokoh hanya dirujuk lewat beliau; belum saya cek; konteks sejarah; saya tak menilai keimanan atau akhlak siapa pun hari ini; saya relay saja)*."
 },
 {
 "t": "p",
-"x": "\"Man 'inda rasulillah\": yang berada dalam tanggungan Rasul seperti Ahlush Shuffah, orang Arab badui yang bergabung ke Madinah, atau sekelompok Arab badui yang beliau beri bekal pada Perang Bani Al-Mushthaliq. Ibnu Asyur mengutip hadits Zaid bin Arqam di *Al-Bukhari*: mereka dalam perjalanan yang sulit, lalu Ibnu Ubay berkata \"jangan beri nafkah yang bersama Rasulullah sampai mereka bubar\" (⚠️ hadits ditandai; Ibnu Asyur mencatat riwayat Zaid saling bercampur). Ucapan itu makar: lahirnya meringankan beban Nabi memberi nafkah badui; batinnya menjauhkan badui dari bimbingan Nabi dan memecah fakir Muhajirin agar kekuatan muslim melemah. *Hatta* di sini dipakai untuk alasan (majaz mursal): akhir dari perbuatan menjadi sebab berhenti."
+"x": "**\"Al-a'azz\" dan jawaban Al-Qur'an.** \"Al-a'azz\" ialah yang kuat izzahnya, yaitu yang tak dikalahkan dan tak diungguli, dengan tingkat berbeda karena izzah perkara nisbi; izzah diperoleh dengan banyaknya jumlah, luasnya harta, dan perlengkapan. Yang ia maksud dengan \"al-a'azz\" ialah golongan Anshar, karena mereka penduduk Madinah dan pemilik harta dan lebih banyak daripada Muhajirin, maka maksudnya \"Anshar akan mengusir dari kota mereka siapa yang datang kepadanya dari Muhajirin\". Allah membatalkan ucapan mereka dengan \"wa lillahil-'izzatu wa lirasulihi wa lil-mu'minin\", jawaban dengan cara yang dinamai \"al-qaul bil-mujab\" dalam ilmu jadal, yaitu taslim jadali dalam adab bahts. Maknanya: bila yang lebih mulia mengusir yang hina, maka kaum mukminin golongan yang lebih mulia, dan kemuliaan mereka karena Rasul ﷺ ada di tengah mereka dan Allah menguatkan Rasul-Nya serta para wali-Nya, karena izzah Allah ialah izzah yang benar dan mutlak, sedangkan izzah selain-Nya kurang, sehingga pasti para wali Allah tak terkalahkan bila Allah menghendaki dan menjanjikan kemenangan mereka. Bila ada pengusiran dari Madinah, yang diusir dari sana adalah kalian wahai ahli nifaq ⚠️ *(analisis beliau; gambaran kemuliaan dan penghinaan penuturan tafsir, konteks sejarah; ayat sebagaimana beliau kutip; saya tak menilai keimanan atau akhlak siapa pun hari ini; saya relay saja)*."
 },
 {
 "t": "p",
-"x": "\"Dan milik Allah perbendaharaan langit dan bumi, tetapi munafik tidak memahami\": membantah makar mereka. Seandainya muslim berhenti berinfak, Nabi tak akan menghentikan nafkah, itu kebiasaannya; Ibnu Asyur mengutip hadits Umar di *Asy-Syama'il* At-Tirmidzi tentang lelaki yang meminta, Nabi bersabda \"berutanglah atas namaku\", Umar berkata \"Allah tak membebanimu yang tak mampu\", Nabi tak menyukai ucapan Umar, lalu Anshari berkata \"berinfaklah dan jangan takut kekurangan dari Pemilik 'Arsy\", Nabi tersenyum dan bersabda \"dengan inilah aku diperintah\" (⚠️ ditandai). *Khaza'in* gudang; *khaza'in as-samawat* pusat sebab rezeki: hujan, sinar matahari, angin; *khaza'in al-ardh*: lumbung dan harta terpendam serta apa yang Allah bukakan bagi Rasul-Nya dari negeri dan *fai'*. Pendahuluan jar-majrur menunjukkan *qashr qalb*. \"Walakinna al-munafiqina la yafqahun\" menghapus dugaan bahwa mereka berkata dengan keyakinan, mereka lalai terhadap banyaknya sebab kaya dan miskin."
+"x": "**Pembatasan izzah.** Menurut Ibnu Asyur, mendahulukan musnad atas musnad ilaih pada \"wa lillahil-'izzah\" bermaksud qashr, yaitu qashr qalb: kemuliaan milik Allah, Rasul-Nya, dan kaum mukminin, bukan milik kalian seperti yang kalian sangka. Mengulang lam pada \"wa lirasulihi\" padahal huruf athaf sudah cukup, untuk menegaskan kemuliaan Rasul ﷺ dan bahwa itu karena kemuliaan Allah dan janji-Nya kepada beliau. Mengulang lam pada \"wa lil-mu'minin\" juga untuk menegaskan, karena kemuliaan mereka kadang tak tampak sebab kebanyakan mereka dalam keadaan sedikit dan butuh ⚠️ *(analisis beliau; saya relay saja)*."
 },
 {
 "t": "p",
-"x": "**Ayat 8.** Ibnu Asyur: pembuka kedua dalam gaya penyebutan dan pengulangan, tanpa athaf, lazim pada situasi teguran. Mereka bermaksud mengancam dan merusak keikhlasan Anshar dan persaudaraan mereka dengan Muhajirin, menanam benih fitnah dan perpecahan, memanfaatkan sengketa sepele antara dua mawali kedua kubu. Ucapan ini keluar dari Abdullah bin Ubay ketika sekutu Muhajirin memukul sekutu Anshar. Mudhari' menghadirkan keadaan yang mengherankan (seperti Hud 74). *Al-A'azz*: yang kuat; maksud Ibnu Ubay: Anshar, karena merekalah penduduk dan pemilik harta dan lebih banyak; *al-adzall*: Muhajirin. Allah menolak dengan \"milik Allah-lah 'izzah, dan milik Rasul-Nya dan orang-orang beriman\", jawaban dengan *al-qawl bil-mujab* (taslim jadali): bila yang paling mulia mengusir yang hina, maka orang beriman adalah yang paling mulia, karena Rasul bersama mereka dan Allah menguatkan; jadi bila ada yang diusir, justru kalian wahai munafik."
-},
-{
-"t": "p",
-"x": "Pendahuluan khabar menunjukkan *qashr qalb* (kemuliaan bagi Allah, Rasul, orang beriman, bukan bagi kalian); pengulangan lam pada \"wa lirasulihi\" dan \"wa lil-mu'minin\" untuk menegaskan, sebab kemuliaan orang beriman bisa tampak tersembunyi ketika mereka sedikit dan butuh. Beda dengan ayat 7, di sini yang dinafikan *al-'ilm*: celaan atas buruknya penelaahan tanda-tanda kemenangan dan kemunduran, padahal tampak: kekuatan muslim bertambah dan musuh berkurang sejak Badar (penalaran Ibnu Asyur)."
+"x": "**\"Wa lakinnal-munafiqina la ya'lamun\".** Pembahasan istidrak ini sama dengan yang tadi pada \"wa lakinnal-munafiqina la yafqahun\" (ayat 7). Beralih dari dhamir ke isim zhahir padahal nama mereka sudah disebut pada yang semisalnya sebelum ini, agar kalimat ini berdiri sendiri maknanya dan berjalan seperti perumpamaan. Di sini dinafikan ilmu dari mereka sebagai pembodohan atas buruknya mereka merenungkan tanda-tanda kemenangan dan kemunduran, sehingga mereka tak menyadari kemajuan keadaan kaum muslimin dan bertambahnya kekuasaan mereka hari demi hari serta berkurangnya kekuatan musuh mereka. Itu hal yang tampak, maka bagaimana munafik mengira izzah mereka lebih kuat daripada izzah kabilah-kabilah Arab yang jatuh di tangan kaum muslimin setiap kali mereka memerangi, sejak hari Badar dan sesudahnya ⚠️ *(analisis beliau; penilaian sejarah penuturan beliau; konteks sejarah, bukan seruan kekerasan atau kebencian; saya tak menilai keimanan atau akhlak siapa pun hari ini; saya relay saja)*."
 }
 ],
-"notes": [
-"⚠️ Hadits Zaid bin Arqam (Al-Bukhari) dan hadits Umar (Asy-Syama'il At-Tirmidzi) hanya ditandai.",
-"Pemahaman Ibnu Asyur bahwa 'al-a'azz' = Anshar adalah penafsiran dari konteks ucapan Ibnu Ubay.",
-"Jawaban 'al-qawl bil-mujab' adalah analisis balaghah Ibnu Asyur."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Ayat 9 — Jangan biarkan harta dan anak melalaikan dari mengingat Allah",
-"ref": "Al-Munafiqun: 9 · hlm. 250–252 (page_id 9856–9858)",
+"title": "Ayat 9 — \"Ya ayyuhalladzina amanu la tulhikum amwalukum wa la awladukum 'an dzikrillah\": jangan lalai karena harta dan anak",
+"ref": "Al-Munafiqun (page_id 9856–9858) · At-Tahrir wa at-Tanwir",
 "ayat": [
 "يَاأَيُّهَا الَّذِينَ آمَنُوا لَا تُلْهِكُمْ أَمْوَالُكُمْ وَلَا أَوْلَادُكُمْ عَنْ ذِكْرِ اللَّهِ وَمَنْ يَفْعَلْ ذَلِكَ فَأُولَئِكَ هُمُ الْخَاسِرُونَ (9)"
 ],
 "blocks": [
 {
 "t": "p",
-"x": "Ibnu Asyur: peralihan dari mengungkap munafik untuk berhati-hati dari mereka kepada menyapa orang beriman: larangan dari hal yang biasanya menyibukkan dari mengingat perintah dan larangan Allah, lalu perintah berinfak di jalan kebaikan, kemaslahatan muslim, dan membantu perorangan, agar mereka tak terbujuk ucapan munafik \"jangan beri nafkah ...\" (ayat 7), serta bersegera sebelum maut datang, yang menjadi pengantar ayat 10. Harta didahulukan daripada anak karena lebih penting menurut konteks."
+"x": "**Berpindah kepada kaum mukminin.** Menurut Ibnu Asyur, ayat ini perpindahan dari membongkar keadaan munafik, yang dimaksud agar waspada dan diperingatkan dari sifat-sifat mereka, kepada menghadap seruan kepada kaum mukminin dengan melarang mereka dari apa yang lazimnya menyibukkan dari mengingat yang Allah perintahkan dan larang, lalu memerintahkan berinfak di jalan kebaikan, di jalan Allah, untuk kemaslahatan kaum muslimin dan jamaah mereka, serta menolong individu mereka, supaya mereka tak terpikat ucapan munafik \"la tunfiqu 'ala man 'inda rasulillah\" (ayat 7). Juga agar bergegas sebelum datang kematian yang waktunya tak diketahui, ketika seseorang berandai ajalnya ditunda agar menambah amal saleh, padahal berandai tak bermanfaat. Ini pendahuluan bagi \"wa anfiqu mimma razaqnakum\" (ayat 10). Kaitan perpindahan ini ialah hikayat ucapan munafik; karena itu harta didahulukan dari anak karena lebih penting menurut konteks ⚠️ *(analisis beliau; ayat sebagaimana beliau kutip; saya relay saja)*."
 },
 {
 "t": "p",
-"x": "Mereka diseru dengan isim mawshul agar menunjukkan perhatian terhadap pelaksanaan larangan. Harta dikhususkan karena paling sering diurus dan dipikirkan untuk dicari, sehingga waktu untuknya lebih banyak daripada waktu untuk anak; ia juga melalaikan dengan menimbun sehingga lupa perintah menafkahkannya. Anak disebut sebagai *idmaj*: mengurus, menyayangi, dan bergaul dengan mereka membuat orang lupa perintah dan larangan di banyak waktu."
+"x": "**Mengapa harta dan anak.** Mereka diseru dengan isim maushul karena shilah menunjukkan kesungguhan menaati larangan. Harta dan anak dikhususkan sebagai sasaran larangan sibuk yang melalaikan dari dzikrullah karena orang banyak menghadap untuk menumbuhkan dan memikirkan cara memperoleh harta sehingga waktu menyibukkannya lebih banyak daripada waktu sibuk dengan anak, dan karena sebagaimana harta menyibukkan dari dzikrullah dengan menghabiskan waktu untuk mencari dan mengembangkannya, ia juga menyibukkan dengan mengingat menimbunnya sehingga terlupa yang diserukan Allah berupa menginfakkannya. Adapun menyebut anak ialah idmaj, karena sibuk dengan anak, sayang kepada mereka, mengatur urusan mereka, dan menghabiskan waktu bercengkerama dengan mereka lazimnya melupakan dari mengingat perintah dan larangan Allah di banyak waktu, sehingga kesibukan dengan keduanya lebih banyak daripada selainnya ⚠️ *(analisis beliau; saya relay saja)*."
 },
 {
 "t": "p",
-"x": "Larangan ditujukan pada harta dan anak tetapi yang dimaksud pemiliknya, penggunaan yang dikenal; qarinahnya \"siapa yang melakukan itu, merekalah yang merugi\". Asalnya majaz 'aqli, menyerupakan penyebab kelalaian dengan pelalai (mirip Al-A'raf 27). *La* pada \"wala awladukum\" adalah nafi 'athifah. *Dzikrullah* dipakai dalam makna hakiki dan majazi: dzikir lisan (shalat, tilawah) dan *tadzakkur* (merenungi sifat-sifat-Nya, mengingat perintah-Nya). Ibnu Asyur menukil Umar: yang lebih utama dari dzikir lisan ialah mengingat Allah saat perintah dan larangan-Nya (⚠️ atsar ditandai)."
+"x": "**Bentuk larangan.** Kalimat dituang dalam bentuk mengarahkan larangan melalaikan kepada harta dan anak padahal yang dimaksud ialah melarang pemiliknya, dan itu pemakaian yang dikenal; petunjuknya di sini \"wa man yaf'al dzalika fa ulaika humul-khasirun\". Asalnya majaz 'aqli sebagai mubalaghah dalam melarang pemiliknya dari kesibukan karenanya sampai melupakan dzikrullah, sehingga sebab melalaikan diperlakukan seperti yang melalaikan karena keterkaitan keduanya, dan itu banyak dalam Al-Qur'an dan selainnya seperti \"ya bani Adama la yaftinannakumusy-syaithan\" (Al-A'raf ayat 27) dan ucapan \"la a'rifannaka taf'alu kadza\". \"La\" pada \"wa la awladukum\" nafiyah yang menghubungkan \"awladukum\" pada \"amwalukum\", dan yang diathafi masuk dalam \"la\" nahiyah karena larangan mengandung penafian, sebab ia tuntutan tak melakukan; maka \"la\" nahiyah asalnya \"la\" nafiyah yang dimasuki makna larangan ketika dimaksud melarang sehingga menjazmkan kata kerja, dibawa pada lawan makna lam amr. Maka larangan sibuk dengan anak ditegaskan dengan huruf nafi agar kesibukan dengan anak punya bagian seperti bagian harta ⚠️ *(analisis nahwu dan balaghah beliau; ayat sebagaimana beliau kutip; saya relay saja)*."
 },
 {
 "t": "p",
-"x": "Pelajaran lain: kesibukan dengan harta dan anak yang tidak melalaikan dari dzikir tidak tercela dan punya tingkatan. Kalimat \"siapa berbuat demikian maka merekalah orang merugi\" menurut Ibnu Asyur adalah dalil dari perkataan ahli ushul \"larangan adalah tuntutan menahan diri dari perbuatan\". *Dzalika* menunjuk pada lalai dari dzikir (misalnya meninggalkan shalat pada waktunya dan meninggalkan *tadzakkur* perintah dan larangan); jika kelalaian karena selain harta dan anak, lebih layak kena larangan dan ancaman. Dhamir fashl menunjukkan *qashr* idda'i: seakan kerugian orang lain tak dihitung dibanding kerugian mereka."
+"x": "**\"Dzikrullah\".** Dipakai dalam dua makna, hakiki dan majazi, sehingga mencakup dzikir dengan lisan seperti shalat dan tilawah Al-Qur'an, dan mengingat dengan akal seperti merenungkan sifat-sifat-Nya dan menghadirkan pelaksanaan perintah-Nya. Beliau menukil Umar bin Al-Khaththab: lebih utama daripada dzikrullah dengan lisan ialah mengingat Allah ketika perintah dan larangan-Nya. Di dalamnya ada isyarat bahwa kesibukan dengan harta dan anak yang tak melalaikan dari dzikrullah tidak tercela dan bertingkat-tingkat ⚠️ *(ucapan Umar hanya dirujuk lewat beliau; belum saya cek; saya tak menilai derajatnya; saya relay saja)*."
+},
+{
+"t": "p",
+"x": "**\"Wa man yaf'al dzalika fa ulaika humul-khasirun\".** Beliau menyatakan ini dalil atas ucapan ulama ushul fiqh bahwa larangan menuntut menahan diri dari perbuatan. Isyarat \"dzalika\" menunjuk lalai dari dzikrullah karena harta dan anak, yakni siapa yang dilalaikan dari dzikrullah, yaitu meninggalkan dzikrullah yang diwajibkan seperti shalat pada waktunya dan meninggalkan mengingat Allah, yakni menjaga perintah dan larangan-Nya. Bila kelalaian dari dzikrullah karena sibuk dengan selain harta dan anak, maka lebih patut kena hukum larangan dan ancaman. Dhamir fashl pada \"fa ulaika humul-khasirun\" membatasi sifat rugi pada yang melakukan yang dilarang, qashr iddi'a'i sebagai mubalaghah dalam sifat rugi mereka seakan kerugian selain mereka tak terhitung rugi dibanding kerugian mereka. Isyarat \"fa ulaika\" mengingatkan bahwa mereka berhak mendapat yang sesudah isim isyarat karena yang disebut sebelumnya, yaitu lalai dari dzikrullah ⚠️ *(analisis beliau; istidlal ushul penuturan beliau; ancaman penuturan tafsir; ini bukan fatwa; saya tak menilai keimanan siapa pun hari ini; saya relay saja)*."
 }
 ],
-"notes": [
-"⚠️ Atsar Umar tentang 'dzikir saat perintah dan larangan' hanya ditandai.",
-"Penerapan 'larangan = tuntutan menahan' sebagai dalil ushul adalah komentar Ibnu Asyur.",
-"Ibnu Asyur tidak menyebut hukum; ayat ini dibahas dari sisi makna dan balaghah."
-]
+"notes": []
 },
 {
 "type": "segment",
-"title": "Ayat 10–11 — Berinfaklah sebelum maut; ajal tak ditunda",
-"ref": "Al-Munafiqun: 10–11 · hlm. 252–257 (page_id 9858–9863)",
+"title": "Ayat 10 — \"Wa anfiqu mimma razaqnakum min qabli an ya'tiya ahadakumul-maut\": berinfaklah sebelum mati datang",
+"ref": "Al-Munafiqun (page_id 9858–9859) · At-Tahrir wa at-Tanwir",
 "ayat": [
-"وَأَنْفِقُوا مِنْ مَا رَزَقْنَاكُمْ مِنْ قَبْلِ أَنْ يَأْتِيَ أَحَدَكُمُ الْمَوْتُ فَيَقُولَ رَبِّ لَوْلَا أَخَّرْتَنِي إِلَى أَجَلٍ قَرِيبٍ فَأَصَّدَّقَ وَأَكُنْ مِنَ الصَّالِحِينَ (10)",
+"وَأَنْفِقُوا مِنْ مَا رَزَقْنَاكُمْ مِنْ قَبْلِ أَنْ يَأْتِيَ أَحَدَكُمُ الْمَوْتُ فَيَقُولَ رَبِّ لَوْلَا أَخَّرْتَنِي إِلَى أَجَلٍ قَرِيبٍ فَأَصَّدَّقَ وَأَكُنْ مِنَ الصَّالِحِينَ (10)"
+],
+"blocks": [
+{
+"t": "p",
+"x": "**Membatalkan makar munafik.** Menurut Ibnu Asyur, ayat ini pembatalan dan penolakan atas tipu daya munafik ketika mereka berkata \"la tunfiqu 'ala man 'inda rasulillah\" (ayat 7), dan mencakup infak kepada yang berkumpul di sekitar Rasulullah ﷺ dan kepada selain mereka, sehingga kalimat ini seperti tadzyil. Kata kerja \"anfiqu\" dipakai untuk tuntutan yang mencakup wajib dan sunnah, karena makna bentuk \"if'al\" ialah tuntutan mutlak, yaitu bagian bersama antara wajib dan sunnah ⚠️ *(analisis beliau; istidlal ushul penuturan beliau; ini bukan fatwa; saya relay saja)*."
+},
+{
+"t": "p",
+"x": "**\"Mimma razaqnakum\" dan jenis infak.** Pada \"mimma razaqnakum\" ada isyarat bahwa infak yang diperintahkan ialah syukur kepada Allah atas rezeki yang diberikan kepada pemberi infak, karena syukur ialah hamba menggunakan nikmat Allah pada apa yang untuknya nikmat itu diciptakan, dan itu diketahui dari syariat. \"Min\" tab'idhiyyah, yakni sebagian dari yang Kami rezekikan; itu kelapangan dari Allah bagi hamba-hamba-Nya. Sebagian itu ada yang jelas ukurannya seperti ukuran zakat dan zakat fitrah. Ada yang tertentu karena wajibnya menutup kebutuhan sesuai kemampuan pemberi seperti nafkah haji, jihad, ribath, nafkah tanggungan yang wajib, dan nafkah kemaslahatan kaum muslimin yang darurat dan yang dibutuhkan. Ada yang tertentu karena sebabnya seperti kafarat. Ada yang diserahkan kepada manusia menentukannya dari infak yang tak wajib, yaitu diserahkan pada keinginan mereka meraih pahala, dan itu pintu besar pendekatan kepada rida Allah. Beliau menyebut hadits \"sedekah memadamkan dosa seperti air memadamkan api\" ⚠️ *(rincian beliau; hadits hanya dirujuk lewat beliau; belum saya cek; saya tak menilai derajatnya; ini bukan fatwa; saya relay saja)*."
+},
+{
+"t": "p",
+"x": "**Sebelum terlambat.** Allah mengingatkan kaum mukminin tentang kebaikan infak: hendaknya mereka memperbanyaknya selagi mampu sebelum terlewat, yakni sebelum tak mungkin lagi berinfak dan beramal saleh, yaitu ketika seseorang merasakan keadaan yang memberi tanda dekatnya mati dan kekuatannya terkalahkan, lalu ia memohon Allah menunda matinya dan menyembuhkannya agar ia mengerjakan banyak kebaikan yang ia lalaikan, dengan harapan dikabulkan. Bila dalam ajalnya ada penundaan, semoga Allah mengabulkannya; bila tak ada penundaan atau Allah tak menakdirkan pengabulan, maka itu pun kebaikan yang banyak ⚠️ *(analisis beliau; gambaran saat kematian penuturan tafsir; saya relay saja)*."
+},
+{
+"t": "p",
+"x": "**\"Lau la akhkhartani ila ajalin qarib\".** \"Lau la\" huruf tahdhidh, yaitu tuntutan mendesak yang sangat dibutuhkan; \"lau la\" dipakai juga untuk 'ardh, tawbikh, tanadim, dan tamanni secara majaz atau kinayah, seperti pada \"falau la kanat qaryatun amanat\" di Surah Yunus ayat 98. Menurut asal, kata kerja sesudahnya mudhari', tetapi di sini madhi untuk menegaskan terjadinya dalam doa pendoa sehingga seakan sudah terwujud, seperti \"ata amrullah\" (An-Nahl ayat 1); petunjuknya ialah urutan \"fa ashshaddaqa wa akun minash-shalihin\" atasnya. Maknanya: mukmin memohon kepada Tuhannya dengan sungguh-sungguh agar mewujudkan penundaan matinya sampai ajal yang di dalamnya ia menebus yang ia sibuk darinya dari infak dan amal saleh. Menyifati ajal dengan \"qarib\" pendahuluan untuk memperoleh pengabulan, berdasarkan kebiasaan manusia bahwa perkara yang ringan lebih diharapkan dikabulkan oleh yang dimintai, sehingga itu menguasai perasaan mereka saat memohon kepada Allah, dan jiwa mereka terbawa kepada yang mereka kenal. Karena itu datang hadits \"jangan seorang dari kalian berkata: ya Allah ampunilah aku bila Engkau menghendaki, hendaklah ia mantap dalam meminta, karena tak ada yang memaksa-Nya\", sebagai peringatan atas sangkaan ini; Al-Qur'an menghikayatkan dari manusia apa yang dominan dalam ucapan mereka ⚠️ *(analisis beliau; hadits hanya dirujuk lewat beliau; belum saya cek; saya tak menilai derajatnya; ayat sebagaimana beliau kutip; saya relay saja)*."
+},
+{
+"t": "p",
+"x": "**\"Fa assaddaqa wa akun\" dan qira'at.** Kata kerja \"fa assaddaqa\" dinashabkan dengan \"an\" mashdariyyah yang wajib disembunyikan dalam jawab tuntutan. Adapun \"wa akun\", para qari berbeda. Jumhur membacanya majzum dengan sukun di akhir, dianggap jawab tuntutan secara langsung karena tak ada fa' sababiyyah, dan waw dianggap menghubungkan kalimat dengan kalimat, bukan kata dengan kata, agar kalimat mengandung makna syarat di samping makna sebab, sehingga jazm mencukupi dari kata kerja syarat. Takdirnya: \"in tu'akhkhirni ila ajalin qaribin akun minash-shalihin\", menghimpun sebab yang ditunjukkan fa' dan ta'liq syarat yang ditunjukkan jazm. Karena kata kerja pertama yang berpengaruh pada dua kata kerja, yang satu sesudah fa' sababiyyah dan yang lain sesudah waw yang menghubungkannya, kalimat memberi sebab dan ta'liq pada keduanya, dan itu kembali pada muhassin ihtibak. Di antara kehalusan pemakaian ini, penanya itu setelah mendesak permintaannya menyusulnya dengan menyatakan hal itu mungkin: \"in tu'akhkhirni ila ajalin qaribin ashshaddaq wa akun minash-shalihin\", dan beliau menilainya termasuk keindahan pemakaian Al-Qur'an demi keringkasan dan melimpahnya makna. Abu 'Ali Al-Farisi dan Az-Zajjaj mengarahkan qira'at jumhur dengan menjadikan \"wa akun\" diathafkan pada mahal \"fa assaddaqa\". Abu 'Amr sendirian di antara sepuluh qari membaca \"wa akuna\" dengan nashab; qira'at itu riwayat mutawatir walau menyalahi rasm mushaf-mushaf mutawatir, dan dikatakan rasm mushaf Ubay bin Ka'b dan mushaf Ibnu Mas'ud sesuai dengannya. Al-Hasan, Al-A'masy, dan Ibnu Muhaishin dari qira'at tak masyhur membacanya demikian, dan diriwayatkan dari Malik bin Dinar, Ibnu Jubair, dan Abu Raja', yang kurang masyhur. Abu 'Amr beralasan tentang menyalahi mushaf bahwa waw dibuang dalam tulisan demi ringkas, yakni mereka membuang bentuk isyba' dhammah, yaitu waw, dengan bersandar pada lafaz pembaca, seperti alif dibuang demi ringkas pada banyak mushaf. Para qari Arab berkata kadang waw gugur dalam sebagian ejaan seperti mereka menggugurkan alif dari \"Sulaiman\" dan semisalnya, yakni seperti menggugurkan waw kedua dari \"Dawud\" yang banyak ditulis \"Dawud\". Al-Farra' berkata ia melihat di mushaf-mushaf 'Abdullah \"fa qula\" tanpa waw. Beliau menilai semua itu tak diperlukan, karena Al-Qur'an diterima dengan tawatur, bukan dengan ejaan mushaf; mushaf hanya membantu menghafal ⚠️ *(seluruh penisbatan qira'at dan rasm, nama-nama qari dan mushaf, hanya dirujuk lewat beliau; belum saya cek; qira'at dan rasm tak saya nilai; diperselisihkan, saya relay saja)*."
+}
+],
+"notes": []
+},
+{
+"type": "segment",
+"title": "Ayat 11 — \"Wa lan yu'akhkhirallahu nafsan idza ja'a ajaluha\": ajal tak diundur",
+"ref": "Al-Munafiqun (page_id 9861–9863) · At-Tahrir wa at-Tanwir",
+"ayat": [
 "وَلَنْ يُؤَخِّرَ اللَّهُ نَفْسًا إِذَا جَاءَ أَجَلُهَا وَاللَّهُ خَبِيرٌ بِمَا تَعْمَلُونَ (11)"
 ],
 "blocks": [
 {
 "t": "p",
-"x": "**Ayat 10.** Ibnu Asyur: pembatalan dan penolakan terhadap makar munafik ketika mereka berkata \"jangan nafkahi yang bersama Rasulullah\"; perintah ini mencakup infak kepada yang berkumpul di sekitar Rasul dan kepada yang lain, sehingga kalimatnya seperti *tadzyil*. Kata kerja *anfiqu* dipakai dalam tuntutan yang mencakup wajib dan sunnah, sebab sighat *if'al* bermakna tuntutan mutlak, yaitu bagian bersama wajib dan nadb. \"Min ma razaqnakum\" menunjukkan infak adalah syukur atas rezeki (syukur: menggunakan nikmat pada tujuan penciptaannya, dikenal lewat syariat). *Min* tab'idh: sebagian rezeki, dan itu keluasan dari Allah. Sebagiannya jumlahnya tertentu (zakat, zakat fitrah); sebagian tertentu karena menutup kebutuhan yang wajib dengan kemampuan pemberi (nafkah haji, jihad, ribath, nafkah keluarga yang wajib, kemaslahatan muslim yang dharuri dan hajiy); sebagian tertentu karena sebabnya (kaffarah); sebagian diserahkan kepada keinginan manusia mencari pahala. Hadits \"sedekah memadamkan kesalahan seperti air memadamkan api\" (⚠️ ditandai)."
+"x": "**Pengingat ajal.** Menurut Ibnu Asyur, kalimat ini i'tiradh di akhir ucapan, maka waw i'tiradhiyyah, mengingatkan kaum mukminin tentang ajal bagi setiap ruh ketika ia menempati jasad, ketika malaikat yang meniupkan ruh diperintah dan ditulis ajal, amal, rezeki, dan celaka atau bahagianya. Maka ajal ialah masa tertentu bagi hidupnya yang tak diundur dari batasnya; bila kematian datang, doa mukmin kepada Allah agar mengundurkan ajalnya bukan doa yang dikabulkan, karena Allah telah menakdirkan ajal-ajal. Itu rahasia besar yang tak ada yang mengetahui hikmah penentuannya selain Allah ⚠️ *(penuturan beliau tentang malaikat peniup ruh dan penulisan ajal sebagai gambaran malaikat penuturan tafsir, hanya dirujuk lewat beliau; belum saya cek; sifat Allah penuturan beliau; saya relay saja)*."
 },
 {
 "t": "p",
-"x": "Allah mengingatkan agar memperbanyak selama mampu sebelum luput: \"sebelum maut mendatangi salah seorang kalian lalu ia berkata, 'Wahai Rabbku, mengapa tidak Engkau tunda aku sampai waktu dekat sehingga aku bersedekah dan menjadi orang saleh'\". *Law la* di sini *tahdhidh* (permintaan sangat mendesak); fi'il lampau untuk menegaskan seakan sudah terjadi (seperti An-Nahl 1). Sifat *qarib* pada ajal untuk memudahkan terkabul, karena manusia biasanya mengira perkara kecil lebih mungkin dikabulkan; Ibnu Asyur mengutip hadits \"jangan seorang pun berkata 'ya Allah ampuni aku jika Engkau mau', hendaklah bersungguh-sungguh meminta, sebab tak ada yang memaksa-Nya\" (⚠️ ditandai)."
+"x": "**\"An-nafs\" dan \"ajaluha\".** \"An-nafs\" ialah ruh, dinamai nafs berasal dari \"an-nafas\" dengan fathah fa', yaitu udara yang keluar dari hidung dan mulut setiap hewan berparu-paru, sehingga nafs dinamai demikian karena nafas lahir darinya, sebagaimana padanan nafs dinamai ruh karena diambil dari \"ar-rawh\" dengan fathah ra', karena ruh dengannya. Itu ucapan Abu Bakar Ibnul-Anbari, sebagaimana beliau nukil. \"Ajaluha\" ialah waktu yang ditetapkan bagi tinggalnya ruh dalam raga manusia. Boleh pula yang dimaksud \"an-nafs\" ialah zat, yakni pribadi manusia, dan itu salah satu makna nafs seperti pada \"annan-nafsa bin-nafs\" di Surah Al-Ma'idah ayat 45; ajalnya ialah waktu yang ditentukan kadarnya bagi tetapnya kehidupan. \"Lan\" menegaskan penafian pengunduran, dan keumuman \"nafsan\" dalam konteks penafian mencakup jiwa kaum mukminin dan selain mereka ⚠️ *(nukilan Ibnul-Anbari hanya dirujuk lewat beliau; belum saya cek; saya relay saja)*."
 },
 {
 "t": "p",
-"x": "**Bahasa.** *Fa-ashshaddaqa* manshub dengan *an* tersembunyi pada jawab permintaan. Qira'at \"wa akun\": jumhur dengan jazm, sebagai jawab permintaan langsung karena tak ada fa' (athaf kalimat atas kalimat, dengan makna syarat: \"jika Engkau menundaku ... aku menjadi orang saleh\"), dan Ibnu Asyur menyebut ini *ihtibak* dan bagian dari kehalusan penggunaan Al-Qur'an; Abu Ali Al-Farisi dan Az-Zajjaj: athaf pada mahall *fa-ashshaddaqa*. Abu Amr sendiri di antara sepuluh qari: \"wa akuna\" dengan nashab; qira'at mutawatir walau berbeda dengan rasm mushaf mutawatir; dikatakan cocok dengan mushaf Ubay dan Ibnu Mas'ud; dibaca juga oleh Al-Hasan, Al-A'masy, Ibnu Muhaisin (qira'at tak masyhur). Abu Amr beralasan waw dihilangkan dalam tulisan sebagai ringkasan; Ibnu Asyur menilai semua itu tak perlu karena Al-Qur'an diterima dengan tawatur, bukan dengan ejaan mushaf."
+"x": "**Persiapan menghadapi mati.** Datangnya ajal ialah tibanya waktu yang ditetapkan bagi bertautnya ruh dan jasad, yaitu yang Allah ketahui dari kemampuan badan untuk tetap hidup sesuai kekuatan dan keselamatannya dari penyebab yang membinasakan. Ini petunjuk Allah bagi kaum mukminin agar siap menghadapi mati setiap waktu, sehingga mereka tak menunda amal yang penting bagi mereka demi meminta pahalanya, karena tak seorang pun menunda amal yang ia senang mengerjakannya dan mendapat pahalanya kecuali ia terancam didatangi mati dalam waktu dekat atau mendadak. Maka hendaknya ia sangat menjaga diri dari kelalaian ini setiap waktu dan keadaan, sebab mungkin ia tak sempat menebus karena mendadaknya kehilangan atau lemahnya kemampuan. Bila jiwanya tak taat mengerjakan amal saleh sebelum terlambat, bagaimana ia berandai ajal yang pasti diundur ⚠️ *(analisis beliau; bukan fatwa; saya relay saja)*."
 },
 {
 "t": "p",
-"x": "**Ayat 11.** Kalimat sisipan di akhir: mengingatkan setiap ruh memiliki ajal sejak ditiupkan; \"Allah sekali-kali tidak menunda (kematian) seseorang apabila telah datang ajalnya\". Ibnu Asyur menjelaskan *nafs* = ruh, dinamai dari *nafas*; boleh juga zat/orang. *Lan* menegaskan penafian, dan *nafsan* dalam konteks penafian bersifat umum: mukmin dan lainnya. \"Ajalnya\" waktu yang ditetapkan bagi keberadaannya di tubuh. Ibnu Asyur menyebut ini 'rahasia besar yang hikmah penetapannya hanya diketahui Allah'. Ayat ini petunjuk agar orang beriman bersiap menghadapi maut kapan saja dan tidak menunda amal yang ingin dilakukan."
+"x": "**\"Wallahu khabirun bima ta'malun\".** Kalimat ini diathafkan pada \"la tulhikum amwalukum wa la awladukum\" (ayat 9), atau tadzyil dengan waw i'tiradhiyyah. Bentuk kalimat ismiyyah memberi kepastian pengetahuan Allah tentang amal kaum mukminin. Karena kaum mukminin tak ragu akan itu, penegasan kembali pada konsekuensi kabar, yaitu janji dan ancaman, dan konteksnya konteks keduanya, karena infak yang diperintahkan ada yang wajib dan ada yang sunnah; mengerjakan keduanya berhak atas janji, dan meninggalkan yang pertama berhak atas ancaman. Dipilihnya sifat \"khabir\" bukan \"'alim\" karena makna dasar \"khabir\" ialah pengetahuan hal-hal tersembunyi, agar menunjukkan Allah mengetahui amal yang tampak dan yang batin seperti amal hati berupa tekad dan niat. Menempatkan kalimat ini setelah menyebut yang terputus oleh kematian dari bertambahnya amal saleh ialah isyarat bahwa yang mungkin terputus oleh kematian dari tekad beramal, bila waktu yang ditentukan syariat baginya panjang seperti umur untuk haji bagi yang mampu yang tak menduga datangnya penghalang, dan seperti waktu pilihan untuk shalat-shalat, maka terhalangnya kematian dari menyempurnakannya tak membuat mukmin kehilangan pahalanya, karena mukmin bila membiasakan wirid atau bertekad melakukan amal saleh lalu ada yang menghalanginya, Allah memberinya pahala. Termasuk jenis ini: siapa berniat kebaikan lalu tak mengerjakannya, Allah menulisnya di sisi-Nya satu kebaikan sempurna, sebagaimana dalam hadits sahih ⚠️ *(penentuan hukum haji dan pahala niat, serta hadits sahih hanya dirujuk lewat beliau; belum saya cek; saya tak menilai derajatnya; bukan fatwa; saya relay saja)*."
 },
 {
 "t": "p",
-"x": "\"Dan Allah Maha Mengetahui apa yang kalian kerjakan\": athaf kepada ayat 9 atau *tadzyil*; jumlah ismiyyah menegaskan pengetahuan Allah dan lazimnya janji dan ancaman. Dipilih *khabir* daripada *'alim* karena mengisyaratkan pengetahuan hal tersembunyi (amal hati: tekad dan niat). Ibnu Asyur menyimpulkan dari penempatannya setelah menyebut amal yang terputus oleh maut: orang beriman yang bertekad pada amal salih atau terbiasa mengerjakannya lalu terhalang maut tetap diberi pahala, sejalan dengan hadits shahih \"siapa berniat melakukan kebaikan dan tidak melakukannya, Allah menuliskannya satu kebaikan penuh\" (⚠️ hadits ditandai; saya tidak menetapkan rincian hukum). Qira'at: jumhur *ta'malun* (kalian), Abu Bakr dari Ashim *ya'malun* (kata ganti kembali ke *nafs* yang bersifat umum)."
+"x": "**Qira'at \"ta'malun\".** Jumhur membaca \"bima ta'malun\" dengan ta' fawqiyyah (kalian). Abu Bakr dari 'Ashim membacanya dengan ya' tahtiyyah (mereka), sehingga dhamir gaib kembali kepada \"nafsan\" yang terletak dalam konteks penafian karena umum, sehingga maknanya berhukum jamak ⚠️ *(penisbatan qira'at hanya dirujuk lewat beliau; belum saya cek; saya relay saja)*."
 }
 ],
-"notes": [
-"⚠️ Hadits 'sedekah memadamkan kesalahan', 'jangan berkata ampuni aku jika Engkau mau', dan 'niat baik tak dikerjakan ditulis satu kebaikan' hanya ditandai.",
-"Pembagian jenis infak (wajib, tertentu karena sebab, sunnah) adalah rincian Ibnu Asyur; bukan fatwa.",
-"Kesimpulan tentang pahala amal yang terputus maut adalah deduksi Ibnu Asyur dari penempatan ayat."
-]
+"notes": []
 },
 {
 "type": "verify",
@@ -328,18 +419,13 @@
 "blocks": [
 {
 "t": "p",
-"x": "⚠️ Offset = page_id − 9606. Saya membaca page_id 9837–9863 (seluruh surah). Nahwu/balaghah/qira'at diringkas; sejumlah syair dan perbandingan nahwu tidak dimuat."
+"x": "⚠️ Pembacaan Al-Munafiqun (halaman 9837–9863) ini draf; sebab turun (riwayat Zaid bin Arqam, At-Tirmidzi, Al-Bukhari, Al-Wahidi, nama-nama tokoh), hadits Ath-Thabarani, hadits Barirah, hadits Umar tentang infak dan orang Anshar, hadits Al-Muwaththa', hadits sedekah dan niat kebaikan, penisbatan qira'at dan rasm, nukilan Ibnu 'Athiyyah, Al-Kasysyaf, Ibnul-Anbari, An-Nazzham, Al-Qazwini, serta urutan turun hanya dirujuk lewat Ibnu Asyur; belum saya cek dan saya tak menilai derajatnya. Bagian fiqh dan ushul bukan fatwa; gambaran orang munafik dan akhirat penuturan tafsir, konteks sejarah, bukan seruan kekerasan atau kebencian, dan saya tak menilai keimanan atau akhlak siapa pun hari ini."
 },
 {
 "t": "p",
-"x": "⚠️ Riwayat/atsar hanya ditandai (tidak dinilai): hadits Zaid bin Arqam (Al-Bukhari, At-Tirmidzi) dengan variannya; riwayat Ath-Thabarani dari Abu Hurairah; Muhammad bin Ka'b; Al-Wahidi; hadits Barirah; atsar Ibnu Abbas dan Al-Kalbi; Umar ('dzikir saat perintah dan larangan'); hadits Umar di Asy-Syama'il; hadits 'sedekah memadamkan kesalahan'; 'jangan berkata ampuni aku jika Engkau mau'; hadits niat baik."
-},
-{
-"t": "p",
-"x": "⚠️ Ijtihad Ibnu Asyur sendiri: kronologi dua ucapan Ibnu Ubay; pemilihan Bani Al-Mushthaliq; tingkatan munafik pada kata 'beriman'; maksud istighfar ayat 5; al-a'azz = Anshar; analisis balaghah (qashr, al-qawl bil-mujab). Pembagian jenis infak adalah penuturannya, bukan fatwa."
+"x": "Keganjilan sumber untuk Ustadz: syair An-Nabighah, Abu Ath-Thayyib, Hassan, Qais bin Al-Khathim (atau 'Amr bin Al-Harits), dan Butsainah tak saya salin; Ibnu Asyur sendiri meragukan riwayat bait Butsainah; riwayat sebab turun beliau sebut saling bercampur dan menduga ada dua peristiwa; halaman 9863 hanya berisi satu paragraf qira'at sebelum awal Surah At-Taghabun."
 }
 ]
 }
-],
-"id": "063"
+]
 }
