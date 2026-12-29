@@ -145,6 +145,7 @@ function gchip(s, long) {
     : 'Menurut keterangan Ibnu Asyur dalam pengantar surat' + (b ? ' (' + b + ')' : '');
   return `<span class="gc g-${s.g}" title="${esc(tip)}">${GL[s.g]}${long && b ? ' · ' + b : ''}</span>`;
 }
+const juzTxt = (s) => 'Juz ' + (s.je && s.je !== s.j ? s.j + '–' + s.je : s.j);
 const arName = (s) => s.ar.replace(/^سُورَةُ\s*|^سورة\s*/, '');
 const hs = { tab: 'surat', g: '', juz: '', q: '' };
 
@@ -158,7 +159,7 @@ async function viewHome() {
   const totalSegs = idx.reduce((a, s) => a + s.segs, 0);
   const card = (s) => `<a class="sc" href="#/s/${s.id}"><span class="no">${s.n}</span>${gchip(s)}
     <span class="ar" lang="ar">${arName(s)}</span><span class="nm">${esc(s.name)}</span>
-    <span class="mt">Juz ${s.j} · ${s.segs} segmen${s.kind === 'adaptif' ? ' · naratif' : ''}</span></a>`;
+    <span class="mt">${juzTxt(s)} · ${s.segs} segmen${s.kind === 'adaptif' ? ' · naratif' : ''}</span></a>`;
   const row = (s) => `<a class="rc" href="#/s/${s.id}"><span class="no">م</span>
     <span class="nm">${esc(s.name)}<small>${s.segs} segmen · bahasa ringan</small></span><span class="ara" lang="ar">${s.ar}</span></a>`;
   const hrow = ([t, sub, id, i]) => `<a class="rc" href="#/s/${id}/${i}"><span class="no">→</span>
@@ -197,7 +198,7 @@ async function viewHome() {
     $('#juz').value = hs.juz; $('#juz').classList.toggle('on', !!hs.juz);
     fs.hidden = !v;
     if (v) fs.textContent = `Cari “${hs.q.trim()}” di isi tafsir  ⌕`;
-    const S = surat.filter((s) => (!hs.g || s.g === hs.g) && (!hs.juz || s.j === +hs.juz) && match(v, s.name, s.ar, s.n));
+    const S = surat.filter((s) => (!hs.g || s.g === hs.g) && (!hs.juz || (+hs.juz >= s.j && +hs.juz <= (s.je || s.j))) && match(v, s.name, s.ar, s.n));
     const P = peng.filter((s) => match(v, s.name, s.ar, ''));
     const H = HAJI.filter(([t, sub]) => !v || (t + ' ' + sub).toLowerCase().includes(v));
     const showS = v || hs.tab === 'surat', showP = v || hs.tab === 'pengantar', showH = v || hs.tab === 'haji';
@@ -242,7 +243,7 @@ async function viewSurah(id, seg, q) {
 
   const chips = [];
   if (meta.g) chips.push(gchip(meta, true));
-  if (meta.j) chips.push(`<span class="pl">Juz ${meta.j}</span>`);
+  if (meta.j) chips.push(`<span class="pl">${juzTxt(meta)}</span>`);
   chips.push(`<span class="pl">${segs.length} segmen</span>`);
   if (s.kind === 'muqaddimat') { chips.length = 0; chips.push('<span class="pl">Pengantar kitab</span>', `<span class="pl">${segs.length} segmen</span>`); }
   let h = `<div class="hero s"><div class="wrap">
@@ -429,7 +430,7 @@ function viewAbout() {
   <h2>Golongan surat (Makkiyah / Madaniyah)</h2>
   <p>Label pada kartu surat mengikuti keterangan Ibnu Asyur di pengantar tiap surat, sebagaimana diringkas di aplikasi ini; bukan daftar baku dari sumber lain. "Disepakati" dan "menurut jumhur" mengikuti kata-kata pengantar itu. Surat yang pengantarnya memaparkan perbedaan pendapat tanpa memenangkan satu sisi diberi label <b>Diperselisihkan</b>. Banyak surat punya ayat yang dikecualikan; rinciannya ada di bagian "Pengantar surat". Pengelompokan ini saya susun dengan membaca ringkasan tersebut dan belum diperiksa Ustadz.</p>
   <h2>Juz</h2>
-  <p>Angka juz adalah juz tempat <b>ayat pertama</b> surat berada menurut pembagian 30 juz pada mushaf standar (Hafs). Ini bukan dari kitab Ibnu Asyur, yang jilidnya dibagi sendiri, dan belum dicek ke mushaf cetak. Surat yang panjang melintasi beberapa juz, tetapi hanya juz awalnya yang ditampilkan.</p></div>`;
+  <p>Angka juz menunjukkan juz tempat ayat pertama sampai ayat terakhir surat berada (misalnya "Juz 1–3" untuk Al-Baqarah), menurut pembagian 30 juz pada mushaf standar (Hafs). Penyaring juz menampilkan semua surat yang menyentuh juz itu. Ini bukan dari kitab Ibnu Asyur, yang jilidnya dibagi sendiri, dan belum dicek ke mushaf cetak. Batas juz di tengah surat tidak ditampilkan.</p></div>`;
 }
 
 // ---------- pengaturan ----------
